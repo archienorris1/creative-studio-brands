@@ -1,0 +1,4 @@
+{
+ "_what": "Ben's camera correction, applied before the AB look. Empty = the look was fitted on Ben's camera.",
+ "_status": "live: no fix needed (the look was fitted on Ben's camera), so Ben's footage uses grade.py with no --source"
+}

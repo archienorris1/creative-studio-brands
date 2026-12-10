@@ -1,0 +1,416 @@
+{
+ "name": "carousel-ref-01",
+ "account": "raycfu",
+ "code": "DgWKEQDFWIw",
+ "url": "https://www.instagram.com/p/DgWKEQDFWIw/",
+ "date": "November 29, 2026",
+ "likes": "1,061",
+ "comments": "1,763",
+ "slides_captured": 10,
+ "grounds": [
+  "#ECDFD7",
+  "#EEE1D9"
+ ],
+ "text_led_slides": 10,
+ "median_margins_pct_of_width": {
+  "left": 8.3,
+  "right": 9.4,
+  "top": 10.0,
+  "bottom": 11.7
+ },
+ "per_slide": [
+  {
+   "slide": "slide_01.png",
+   "ground": "#ECDFD7",
+   "flat_ground_share": 0.8,
+   "text_led": true,
+   "margins_pct_of_width": {
+    "left": 9.4,
+    "right": 6.7,
+    "top": 10.0,
+    "bottom": 11.7
+   },
+   "brightness": 208,
+   "palette": [
+    [
+     "#EEE1D9",
+     0.21
+    ],
+    [
+     "#F2E5DD",
+     0.19
+    ],
+    [
+     "#EBDFD7",
+     0.17
+    ],
+    [
+     "#B57C6D",
+     0.16
+    ],
+    [
+     "#EADDD4",
+     0.14
+    ],
+    [
+     "#E5DCD4",
+     0.13
+    ]
+   ]
+  },
+  {
+   "slide": "slide_02.png",
+   "ground": "#ECDFD7",
+   "flat_ground_share": 0.58,
+   "text_led": true,
+   "margins_pct_of_width": {
+    "left": 8.3,
+    "right": 9.4,
+    "top": 10.0,
+    "bottom": 11.7
+   },
+   "brightness": 229,
+   "palette": [
+    [
+     "#EDE0D8",
+     0.44
+    ],
+    [
+     "#FBF8FB",
+     0.23
+    ],
+    [
+     "#F2E7E0",
+     0.16
+    ],
+    [
+     "#FCFAFC",
+     0.08
+    ],
+    [
+     "#C7BBB4",
+     0.07
+    ],
+    [
+     "#FCF3EE",
+     0.02
+    ]
+   ]
+  },
+  {
+   "slide": "slide_03.png",
+   "ground": "#ECDFD7",
+   "flat_ground_share": 0.57,
+   "text_led": true,
+   "margins_pct_of_width": {
+    "left": 8.3,
+    "right": 9.4,
+    "top": 10.0,
+    "bottom": 11.7
+   },
+   "brightness": 227,
+   "palette": [
+    [
+     "#FBF9FB",
+     0.23
+    ],
+    [
+     "#EEE1D9",
+     0.22
+    ],
+    [
+     "#EBDFD7",
+     0.22
+    ],
+    [
+     "#F2E7E0",
+     0.17
+    ],
+    [
+     "#F7F5F3",
+     0.08
+    ],
+    [
+     "#C4B8B1",
+     0.08
+    ]
+   ]
+  },
+  {
+   "slide": "slide_04.png",
+   "ground": "#ECDFD7",
+   "flat_ground_share": 0.63,
+   "text_led": true,
+   "margins_pct_of_width": {
+    "left": 8.3,
+    "right": 9.4,
+    "top": 10.0,
+    "bottom": 11.7
+   },
+   "brightness": 227,
+   "palette": [
+    [
+     "#FCF9FB",
+     0.23
+    ],
+    [
+     "#F0E6DF",
+     0.22
+    ],
+    [
+     "#EEE1D9",
+     0.22
+    ],
+    [
+     "#EBDFD7",
+     0.21
+    ],
+    [
+     "#C6BAB3",
+     0.08
+    ],
+    [
+     "#F6F4F4",
+     0.04
+    ]
+   ]
+  },
+  {
+   "slide": "slide_05.png",
+   "ground": "#ECDFD7",
+   "flat_ground_share": 0.58,
+   "text_led": true,
+   "margins_pct_of_width": {
+    "left": 8.3,
+    "right": 9.4,
+    "top": 10.0,
+    "bottom": 11.7
+   },
+   "brightness": 229,
+   "palette": [
+    [
+     "#FBF9FB",
+     0.3
+    ],
+    [
+     "#EFE2DA",
+     0.24
+    ],
+    [
+     "#ECDFD7",
+     0.24
+    ],
+    [
+     "#F3E8E2",
+     0.13
+    ],
+    [
+     "#C6BAB3",
+     0.06
+    ],
+    [
+     "#F8F9F9",
+     0.03
+    ]
+   ]
+  },
+  {
+   "slide": "slide_06.png",
+   "ground": "#ECDFD7",
+   "flat_ground_share": 0.59,
+   "text_led": true,
+   "margins_pct_of_width": {
+    "left": 8.3,
+    "right": 9.4,
+    "top": 10.0,
+    "bottom": 11.7
+   },
+   "brightness": 227,
+   "palette": [
+    [
+     "#ECDFD7",
+     0.24
+    ],
+    [
+     "#EFE1D9",
+     0.23
+    ],
+    [
+     "#FCF9FB",
+     0.19
+    ],
+    [
+     "#F1E7E0",
+     0.14
+    ],
+    [
+     "#F7F4F0",
+     0.11
+    ],
+    [
+     "#C5B9B2",
+     0.08
+    ]
+   ]
+  },
+  {
+   "slide": "slide_07.png",
+   "ground": "#ECDFD7",
+   "flat_ground_share": 0.63,
+   "text_led": true,
+   "margins_pct_of_width": {
+    "left": 8.3,
+    "right": 9.4,
+    "top": 10.0,
+    "bottom": 11.7
+   },
+   "brightness": 227,
+   "palette": [
+    [
+     "#EBDFD8",
+     0.26
+    ],
+    [
+     "#F0E6DF",
+     0.2
+    ],
+    [
+     "#EFE1D9",
+     0.2
+    ],
+    [
+     "#FCF9FB",
+     0.16
+    ],
+    [
+     "#F6F4F1",
+     0.11
+    ],
+    [
+     "#C7BBB4",
+     0.07
+    ]
+   ]
+  },
+  {
+   "slide": "slide_08.png",
+   "ground": "#ECDFD7",
+   "flat_ground_share": 0.58,
+   "text_led": true,
+   "margins_pct_of_width": {
+    "left": 8.3,
+    "right": 9.4,
+    "top": 10.0,
+    "bottom": 11.7
+   },
+   "brightness": 228,
+   "palette": [
+    [
+     "#ECDFD7",
+     0.25
+    ],
+    [
+     "#FBF9FB",
+     0.23
+    ],
+    [
+     "#EFE1D9",
+     0.22
+    ],
+    [
+     "#F1E7E1",
+     0.13
+    ],
+    [
+     "#F7F4F1",
+     0.09
+    ],
+    [
+     "#C7BBB4",
+     0.07
+    ]
+   ]
+  },
+  {
+   "slide": "slide_09.png",
+   "ground": "#ECDFD7",
+   "flat_ground_share": 0.58,
+   "text_led": true,
+   "margins_pct_of_width": {
+    "left": 8.3,
+    "right": 9.4,
+    "top": 10.0,
+    "bottom": 11.7
+   },
+   "brightness": 229,
+   "palette": [
+    [
+     "#ECDFD7",
+     0.25
+    ],
+    [
+     "#EEE1D9",
+     0.2
+    ],
+    [
+     "#FCF9FB",
+     0.18
+    ],
+    [
+     "#F1E7E0",
+     0.16
+    ],
+    [
+     "#F7F4F0",
+     0.15
+    ],
+    [
+     "#CBBFB8",
+     0.06
+    ]
+   ]
+  },
+  {
+   "slide": "slide_10.png",
+   "ground": "#EEE1D9",
+   "flat_ground_share": 0.83,
+   "text_led": true,
+   "margins_pct_of_width": {
+    "left": 0.0,
+    "right": 15.6,
+    "top": 10.0,
+    "bottom": 11.7
+   },
+   "brightness": 215,
+   "palette": [
+    [
+     "#EEE2D9",
+     0.21
+    ],
+    [
+     "#ECDFD7",
+     0.21
+    ],
+    [
+     "#F3E7DF",
+     0.18
+    ],
+    [
+     "#EADDD5",
+     0.15
+    ],
+    [
+     "#BB978A",
+     0.13
+    ],
+    [
+     "#F1E4DC",
+     0.12
+    ]
+   ]
+  }
+ ],
+ "stills": "/Users/archienorris/Coding/Upper Floor/creative-studio/.runtime/ref-study/AB Systems/carousel-v3/DgWKEQDFWIw",
+ "measured_with": "upper-floor carousel skill scripts/still_study.py, 2026-12-01",
+ "note": "Animated slides are captured mid-animation; a few stills show partial lines."
+}

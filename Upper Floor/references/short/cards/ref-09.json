@@ -1,0 +1,208 @@
+{
+ "name": "ref-09",
+ "brand": "Upper Floor",
+ "form": "short",
+ "source": "ref-09.mp4",
+ "studied_from": 0.0,
+ "studied_seconds": 60.0,
+ "original": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration": 78.73,
+  "shape": "vertical"
+ },
+ "cuts": {
+  "threshold": 0.45,
+  "method": "share of lit pixels changed, 10 fps",
+  "whole": {
+   "count": 18,
+   "per_10s": 3.0,
+   "average_shot": 3.16,
+   "longest_hold": 7.7,
+   "at": [
+    4.0,
+    4.7,
+    10.3,
+    12.7,
+    14.9,
+    16.9,
+    20.8,
+    22.8,
+    24.1,
+    28.1,
+    30.7,
+    34.0,
+    38.7,
+    46.4,
+    48.5,
+    51.3,
+    54.1,
+    55.0
+   ]
+  },
+  "top_half": {
+   "count": 18,
+   "per_10s": 3.0,
+   "average_shot": 3.16,
+   "longest_hold": 7.7,
+   "at": [
+    4.0,
+    4.7,
+    6.2,
+    10.3,
+    12.7,
+    14.9,
+    16.9,
+    20.9,
+    22.8,
+    24.1,
+    28.1,
+    30.7,
+    34.0,
+    38.7,
+    46.4,
+    48.5,
+    51.3,
+    54.1
+   ]
+  },
+  "bottom_half": {
+   "count": 18,
+   "per_10s": 3.0,
+   "average_shot": 3.16,
+   "longest_hold": 8.0,
+   "at": [
+    4.0,
+    4.7,
+    12.7,
+    14.9,
+    16.9,
+    20.8,
+    22.8,
+    24.1,
+    27.5,
+    30.7,
+    34.0,
+    38.7,
+    45.1,
+    46.4,
+    48.5,
+    51.3,
+    54.1,
+    55.0
+   ]
+  },
+  "soft_whole": {
+   "threshold": 0.12,
+   "note": "any visible picture change, incl. inset graphics and big gestures",
+   "count": 32,
+   "per_10s": 5.33,
+   "average_shot": 1.82,
+   "longest_hold": 5.8,
+   "at": [
+    0.1,
+    1.0,
+    4.0,
+    4.7,
+    6.2,
+    10.3,
+    12.7,
+    14.9,
+    16.9,
+    17.2,
+    18.2,
+    20.8,
+    21.1,
+    22.8,
+    24.1,
+    27.5,
+    28.1,
+    28.5,
+    29.2,
+    30.2,
+    30.7,
+    34.0,
+    38.7,
+    39.3,
+    45.1,
+    46.4,
+    47.2,
+    47.9,
+    48.2,
+    51.3,
+    54.1,
+    55.0
+   ]
+  }
+ },
+ "colors": {
+  "from": 0.0,
+  "to": 60.0,
+  "palette": [
+   {
+    "hex": "#080808",
+    "share": 25.7
+   },
+   {
+    "hex": "#A87858",
+    "share": 16.4
+   },
+   {
+    "hex": "#383838",
+    "share": 14.4
+   },
+   {
+    "hex": "#F8F8F8",
+    "share": 13.6
+   },
+   {
+    "hex": "#C8A888",
+    "share": 7.6
+   },
+   {
+    "hex": "#785848",
+    "share": 7.4
+   },
+   {
+    "hex": "#787878",
+    "share": 4.0
+   },
+   {
+    "hex": "#78B8F8",
+    "share": 3.4
+   },
+   {
+    "hex": "#C8C8C8",
+    "share": 3.3
+   },
+   {
+    "hex": "#88A8B8",
+    "share": 1.8
+   }
+  ],
+  "accents": [
+   {
+    "hex": "#70BAF8",
+    "share": 1.04
+   },
+   {
+    "hex": "#77C1FB",
+    "share": 0.19
+   },
+   {
+    "hex": "#ED936F",
+    "share": 0.04
+   },
+   {
+    "hex": "#CA6E4D",
+    "share": 0.04
+   }
+  ],
+  "brightness_median": 105,
+  "dark_share": 33.9,
+  "light_share": 16.2
+ },
+ "account": "aiwithremy",
+ "url": "https://www.instagram.com/reel/Df95W5ERIfI/"
+}

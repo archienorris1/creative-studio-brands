@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The map of how Creative Studio is built</title>
+<style>
+  @font-face {
+    font-family: "Plex Sans";
+    src: local("IBM Plex Sans");
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #191A19;
+    background-image:
+      radial-gradient(circle at 50% 0%, rgba(43,60,241,0.18), transparent 60%);
+    color: #F3F0E9;
+    font-family: "Plex Sans", "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    padding: 32px 20px 56px;
+    line-height: 1.5;
+  }
+  .wrap { max-width: 560px; margin: 0 auto; }
+  .kicker {
+    font-family: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
+    color: #2B3CF1;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin: 0 0 8px;
+  }
+  h1 {
+    font-size: 30px;
+    line-height: 1.2;
+    margin: 0 0 10px;
+    font-weight: 600;
+  }
+  .sub {
+    color: #cfccc2;
+    font-size: 15px;
+    margin: 0 0 32px;
+  }
+  .chain {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .step {
+    position: relative;
+    display: flex;
+    gap: 16px;
+    padding-bottom: 28px;
+  }
+  .step:last-child { padding-bottom: 0; }
+  .step:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    left: 19px;
+    top: 42px;
+    bottom: 0;
+    width: 2px;
+    background: rgba(243,240,233,0.18);
+  }
+  .num {
+    flex: 0 0 40px;
+    height: 40px;
+    border-radius: 12px;
+    background: #F3F0E9;
+    color: #191A19;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "IBM Plex Mono", Menlo, monospace;
+    font-weight: 600;
+    font-size: 16px;
+    z-index: 1;
+  }
+  .step.accent .num {
+    background: #2B3CF1;
+    color: #F3F0E9;
+  }
+  .card {
+    flex: 1;
+    background: rgba(243,240,233,0.05);
+    border: 1px solid rgba(243,240,233,0.12);
+    border-radius: 16px;
+    padding: 16px 18px;
+  }
+  .card h2 {
+    font-size: 17px;
+    margin: 0 0 6px;
+    font-weight: 600;
+  }
+  .card p {
+    margin: 0;
+    font-size: 14px;
+    color: #d9d6cc;
+  }
+  .card .tag {
+    display: inline-block;
+    margin-top: 10px;
+    font-family: "IBM Plex Mono", Menlo, monospace;
+    font-size: 11px;
+    color: #2B3CF1;
+    background: rgba(43,60,241,0.14);
+    border-radius: 8px;
+    padding: 3px 8px;
+  }
+  .loop {
+    margin-top: 36px;
+    text-align: center;
+    font-family: "IBM Plex Mono", Menlo, monospace;
+    font-size: 13px;
+    color: #cfccc2;
+    border: 1px dashed rgba(243,240,233,0.25);
+    border-radius: 14px;
+    padding: 14px 16px;
+  }
+  .loop strong { color: #F3F0E9; }
+  footer {
+    margin-top: 48px;
+    text-align: center;
+    font-size: 13px;
+    color: #8f8c82;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="kicker">&gt; how it's built</p>
+  <h1>One engine. Every video, the same way.</h1>
+  <p class="sub">This is the loop Creative Studio runs on every video we post, start to finish.</p>
+
+  <div class="chain">
+    <div class="step">
+      <div class="num">1</div>
+      <div class="card">
+        <h2>Drop in the footage</h2>
+        <p>The camera recording and the screen recording go in. Nothing else to prepare by hand.</p>
+      </div>
+    </div>
+
+    <div class="step accent">
+      <div class="num">2</div>
+      <div class="card">
+        <h2>It builds the first cut</h2>
+        <p>Captions, colour grade and sound pass all run in our own style, automatically, on the first pass.</p>
+        <span class="tag">captions · grade · sound</span>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="num">3</div>
+      <div class="card">
+        <h2>Pause and note</h2>
+        <p>Watching it back, pause at the exact second and type what needs to change. No timecodes, no scrubbing.</p>
+      </div>
+    </div>
+
+    <div class="step accent">
+      <div class="num">4</div>
+      <div class="card">
+        <h2>Make these changes</h2>
+        <p>One button. The notes get applied to the cut, in place, without starting again from scratch.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="num">5</div>
+      <div class="card">
+        <h2>A new version comes back</h2>
+        <p>Ready to watch again. Repeat the loop until it's right, then it's done.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="loop">
+    Off the shelf tools make you work <strong>their</strong> way.<br>
+    A custom one works <strong>yours</strong>.
+  </div>
+
+  <footer>AB Systems</footer>
+</div>
+</body>
+</html>

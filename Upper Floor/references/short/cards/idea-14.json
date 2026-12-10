@@ -1,0 +1,133 @@
+{
+ "name": "idea-14",
+ "brand": "Upper Floor",
+ "form": "short",
+ "source": "idea-14.mp4",
+ "studied_from": 0.0,
+ "studied_seconds": 55.29,
+ "original": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration": 55.27,
+  "shape": "vertical"
+ },
+ "cuts": {
+  "threshold": 0.45,
+  "method": "share of lit pixels changed, 10 fps",
+  "whole": {
+   "count": 0,
+   "per_10s": 0.0,
+   "average_shot": 55.3,
+   "longest_hold": 55.3,
+   "at": []
+  },
+  "top_half": {
+   "count": 0,
+   "per_10s": 0.0,
+   "average_shot": 55.3,
+   "longest_hold": 55.3,
+   "at": []
+  },
+  "bottom_half": {
+   "count": 0,
+   "per_10s": 0.0,
+   "average_shot": 55.3,
+   "longest_hold": 55.3,
+   "at": []
+  },
+  "soft_whole": {
+   "threshold": 0.12,
+   "note": "any visible picture change, incl. inset graphics and big gestures",
+   "count": 14,
+   "per_10s": 2.53,
+   "average_shot": 3.69,
+   "longest_hold": 6.3,
+   "at": [
+    4.6,
+    6.0,
+    12.2,
+    13.8,
+    19.0,
+    20.4,
+    22.6,
+    28.6,
+    30.0,
+    35.2,
+    37.2,
+    43.5,
+    46.1,
+    50.2
+   ]
+  }
+ },
+ "colors": {
+  "from": 0.0,
+  "to": 55.29,
+  "palette": [
+   {
+    "hex": "#A8A898",
+    "share": 51.2
+   },
+   {
+    "hex": "#685848",
+    "share": 16.1
+   },
+   {
+    "hex": "#C8C8C8",
+    "share": 12.6
+   },
+   {
+    "hex": "#482828",
+    "share": 7.4
+   },
+   {
+    "hex": "#887878",
+    "share": 4.9
+   },
+   {
+    "hex": "#180808",
+    "share": 2.6
+   },
+   {
+    "hex": "#F8F8F8",
+    "share": 1.4
+   },
+   {
+    "hex": "#D8A898",
+    "share": 1.0
+   },
+   {
+    "hex": "#F8D8C8",
+    "share": 0.5
+   },
+   {
+    "hex": "#B87878",
+    "share": 0.3
+   }
+  ],
+  "accents": [
+   {
+    "hex": "#AF68F6",
+    "share": 0.17
+   },
+   {
+    "hex": "#4EC96A",
+    "share": 0.12
+   },
+   {
+    "hex": "#A65DF1",
+    "share": 0.08
+   },
+   {
+    "hex": "#F68E09",
+    "share": 0.07
+   }
+  ],
+  "brightness_median": 157,
+  "dark_share": 11.7,
+  "light_share": 11.1
+ },
+ "account": "tim.techhustles",
+ "url": "https://www.instagram.com/reel/DeaOP75qMMF/"
+}

@@ -1,0 +1,146 @@
+{
+  "name": "ref-12",
+  "brand": "AB Systems",
+  "form": "short",
+  "source": "ref-12.mp4",
+  "studied_from": 0.0,
+  "studied_seconds": 56.31,
+  "original": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "duration": 56.28,
+    "shape": "vertical"
+  },
+  "cuts": {
+    "threshold": 0.45,
+    "method": "share of lit pixels changed, 10 fps",
+    "whole": {
+      "count": 11,
+      "per_10s": 1.95,
+      "average_shot": 4.69,
+      "longest_hold": 13.2,
+      "at": [
+        4.1,
+        13.1,
+        15.1,
+        19.6,
+        24.2,
+        26.3,
+        39.5,
+        40.7,
+        44.4,
+        47.0,
+        50.8
+      ]
+    },
+    "top_half": {
+      "count": 10,
+      "per_10s": 1.78,
+      "average_shot": 5.12,
+      "longest_hold": 13.2,
+      "at": [
+        4.1,
+        13.1,
+        15.1,
+        24.2,
+        26.3,
+        39.5,
+        40.7,
+        44.4,
+        47.0,
+        50.8
+      ]
+    },
+    "bottom_half": {
+      "count": 15,
+      "per_10s": 2.66,
+      "average_shot": 3.52,
+      "longest_hold": 11.3,
+      "at": [
+        1.1,
+        2.6,
+        4.1,
+        15.1,
+        19.6,
+        24.2,
+        26.3,
+        28.2,
+        39.5,
+        40.7,
+        44.4,
+        47.0,
+        50.8,
+        52.2,
+        54.3
+      ]
+    }
+  },
+  "colors": {
+    "from": 0.0,
+    "to": 56.31,
+    "palette": [
+      {
+        "hex": "#787878",
+        "share": 44.3
+      },
+      {
+        "hex": "#181818",
+        "share": 24.8
+      },
+      {
+        "hex": "#B89888",
+        "share": 9.1
+      },
+      {
+        "hex": "#F8F8F8",
+        "share": 9.0
+      },
+      {
+        "hex": "#484848",
+        "share": 6.6
+      },
+      {
+        "hex": "#B8C8D8",
+        "share": 3.8
+      },
+      {
+        "hex": "#785848",
+        "share": 1.1
+      },
+      {
+        "hex": "#8898A8",
+        "share": 0.4
+      },
+      {
+        "hex": "#A87858",
+        "share": 0.2
+      },
+      {
+        "hex": "#584808",
+        "share": 0.1
+      }
+    ],
+    "accents": [
+      {
+        "hex": "#CEB54E",
+        "share": 0.03
+      },
+      {
+        "hex": "#8A700B",
+        "share": 0.02
+      },
+      {
+        "hex": "#AB9534",
+        "share": 0.02
+      },
+      {
+        "hex": "#2D8AF5",
+        "share": 0.01
+      }
+    ],
+    "brightness_median": 112,
+    "dark_share": 25.6,
+    "light_share": 10.3
+  }
+}

@@ -1,0 +1,124 @@
+{
+ "name": "carousel-ref-05",
+ "account": "aiwithremy",
+ "code": "Df58IfRERQv",
+ "url": "https://www.instagram.com/p/Df58IfRERQv/",
+ "date": "November 18, 2026",
+ "likes": "548",
+ "comments": "2,298",
+ "slides_captured": 3,
+ "grounds": [
+  "#4D433C",
+  "#554339",
+  "#87857D"
+ ],
+ "text_led_slides": 0,
+ "median_margins_pct_of_width": null,
+ "per_slide": [
+  {
+   "slide": "slide_01.png",
+   "ground": "#4D433C",
+   "flat_ground_share": 0.1,
+   "text_led": false,
+   "margins_pct_of_width": null,
+   "brightness": 113,
+   "palette": [
+    [
+     "#B6B1B5",
+     0.22
+    ],
+    [
+     "#211A19",
+     0.21
+    ],
+    [
+     "#463F3B",
+     0.19
+    ],
+    [
+     "#9A9595",
+     0.19
+    ],
+    [
+     "#705A51",
+     0.1
+    ],
+    [
+     "#CCCED1",
+     0.08
+    ]
+   ]
+  },
+  {
+   "slide": "slide_03.png",
+   "ground": "#87857D",
+   "flat_ground_share": 0.03,
+   "text_led": false,
+   "margins_pct_of_width": null,
+   "brightness": 149,
+   "palette": [
+    [
+     "#E3C6C0",
+     0.29
+    ],
+    [
+     "#342C27",
+     0.23
+    ],
+    [
+     "#D7C0BB",
+     0.16
+    ],
+    [
+     "#6C6A63",
+     0.14
+    ],
+    [
+     "#B09F9A",
+     0.11
+    ],
+    [
+     "#E9DAD7",
+     0.06
+    ]
+   ]
+  },
+  {
+   "slide": "slide_04.png",
+   "ground": "#554339",
+   "flat_ground_share": 0.04,
+   "text_led": false,
+   "margins_pct_of_width": null,
+   "brightness": 126,
+   "palette": [
+    [
+     "#201919",
+     0.22
+    ],
+    [
+     "#BEBCBF",
+     0.19
+    ],
+    [
+     "#A8A2A3",
+     0.19
+    ],
+    [
+     "#554641",
+     0.15
+    ],
+    [
+     "#84756E",
+     0.14
+    ],
+    [
+     "#EBEEEE",
+     0.1
+    ]
+   ]
+  }
+ ],
+ "stills": "/Users/archienorris/Coding/Upper Floor/creative-studio/.runtime/ref-study/AB Systems/carousel-v3/Df58IfRERQv",
+ "measured_with": "upper-floor carousel skill scripts/still_study.py, 2026-12-01",
+ "note": "Animated slides are captured mid-animation; a few stills show partial lines."
+}

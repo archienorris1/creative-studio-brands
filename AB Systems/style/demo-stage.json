@@ -1,0 +1,117 @@
+{
+  "name": "AB Systems stage demo layout",
+  "status": "Default demo layout for AB Systems screen and demo beats. From short ref 11 (kallawaymarketing), approved by Archie 1 Dec 2026. Built with tools/demo_stage.py.",
+  "source_ref": "references/short/cards/ref-11.md",
+  "fps": 30,
+  "font": "Plex",
+  "accent_font": null,
+  "accent_note": "AB has no serif in this layout: the accent word is Cobalt, not italic.",
+  "fonts": [
+    {
+      "family": "Plex",
+      "file": "fonts/ibm-plex-sans-600n-latin.woff2",
+      "weight": 600
+    },
+    {
+      "family": "Plex",
+      "file": "fonts/ibm-plex-sans-700n-latin.woff2",
+      "weight": 700
+    },
+    {
+      "family": "Plex Mono",
+      "file": "fonts/ibm-plex-mono-600n-latin.woff2",
+      "weight": 600,
+      "caption_family": "Plex Mono"
+    },
+    {
+      "family": "Plex Mono",
+      "file": "fonts/ibm-plex-mono-700n-latin.woff2",
+      "weight": 700,
+      "caption_family": "Plex Mono"
+    },
+    {
+      "family": "Plex",
+      "file": "fonts/ibm-plex-sans-600n-latin.woff2",
+      "weight": 600,
+      "caption_family": "Plex"
+    },
+    {
+      "family": "Plex",
+      "file": "fonts/ibm-plex-sans-700n-latin.woff2",
+      "weight": 700,
+      "caption_family": "Plex"
+    }
+  ],
+  "mark": "logo-ab-joinery.png",
+  "colours": {
+    "stage": "#F3F0E9",
+    "grid": "rgba(25,26,25,0.06)",
+    "ink": "#191A19",
+    "accent": "#2B3CF1",
+    "strip": "#191A19",
+    "window": "#FFFFFF",
+    "dots": "#DEDAD0",
+    "face_ground": "#191A19"
+  },
+  "geometry": {
+    "_from_ref_11": "graphic stage 0 to 70% of the height, caption on the seam at about 65%, presenter strip 70 to 98% with about 4% side margins",
+    "grid": 48,
+    "title": {
+      "x": 90,
+      "w": 900,
+      "y": 420,
+      "mark_h": 120,
+      "gap": 44,
+      "size": 112,
+      "label_size": 58,
+      "label_gap": 34
+    },
+    "window": {
+      "x": 64,
+      "y": 400,
+      "w": 952,
+      "h": 701,
+      "r": 30,
+      "bar": 52
+    },
+    "strip": {
+      "x": 43,
+      "y": 1344,
+      "w": 994,
+      "h": 538,
+      "r": 36
+    },
+    "strip_face": {
+      "x": 291,
+      "y": 1364,
+      "size": 498,
+      "r": 30
+    },
+    "face_card": {
+      "x": 40,
+      "y": 140,
+      "size": 1000,
+      "r": 60
+    },
+    "caption_y_stage": 0.615,
+    "caption_y_face": 0.622,
+    "_caption_note": "0.615 keeps the stage captions above the 9:16 app UI band (bottom 35%) that the precheck draws; ref 11 sits at about 0.66, which would touch it | 1 Dec 2026: full-face captions moved under the face card (card 140 to 1140 px, captions centred at 62.2% = 1194 px) because close framing (Archie's camera) leaves no chest in the card, so 0.578 sat on the chin (rule 107). Still clear of the 9:16 app UI band at 65%."
+  },
+  "timing": {
+    "_note": "AB motion numbers (style/motion/SYSTEM.md): cards land power3.out 0.55 s from 60 px down at 0.92 scale",
+    "in_dur": 0.55,
+    "in_from_y": 60,
+    "in_scale": 0.92,
+    "face_push": 0.05
+  },
+  "when": "Use for any beat that shows a real screen or a tool doing the job (demos, build walkthroughs, command then result). Title beat for the hook only when the brief asks for a hook card (rule 105); otherwise open on full face with the spoken hook, screen beats for the proof, full face for the strongest 1 or 2 lines. Rotate with the other AB layouts (rule 104): never three of the same in a row.",
+  "caption_on_stage": {
+    "_note": "the stage is Ivory, so captions there are Ink with no shadow; the Cobalt prompt and boxed word stay",
+    "color": "#191A19",
+    "activeColor": "#191A19",
+    "cursorColor": "#191A19",
+    "shadow": "none",
+    "emphasisBoxText": "#F3F0E9"
+  },
+  "_fonts_note": "caption faces cover both the sans and the mono, so whichever captions.json names (terminal captions use Plex Mono) is loaded"
+}

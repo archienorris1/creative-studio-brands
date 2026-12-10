@@ -1,0 +1,4380 @@
+{
+ "round": "2026-11-30",
+ "brand": "Upper Floor",
+ "method": "Profile reels grids read in the browser without login (about 32 latest reels per account), views from the grid, multiple = views over that creator's median (posts under 3 days old left out of the median). Captions, likes and comments from each reel page. No Apify spend.",
+ "accounts": {
+  "byjoeym": {
+   "followers": "103K",
+   "groups": [
+    "ideas",
+    "editing"
+   ]
+  },
+  "numeri.studio": {
+   "followers": "33K",
+   "groups": [
+    "ideas"
+   ]
+  },
+  "bazouzii": {
+   "followers": "37K",
+   "groups": [
+    "ideas"
+   ]
+  },
+  "mobileeditingclub": {
+   "followers": "316K",
+   "groups": [
+    "ideas",
+    "carousels"
+   ]
+  },
+  "bymaximade": {
+   "followers": "65K",
+   "groups": [
+    "ideas"
+   ]
+  },
+  "kaye.creatives": {
+   "followers": "1M",
+   "groups": [
+    "ideas"
+   ]
+  },
+  "sega.cut": {
+   "followers": "55K",
+   "groups": [
+    "ideas"
+   ]
+  },
+  "opheliacanvas": {
+   "followers": "30K",
+   "groups": [
+    "ideas"
+   ]
+  },
+  "uixmax": {
+   "followers": "209K",
+   "groups": [
+    "ideas"
+   ]
+  },
+  "dash.directed": {
+   "followers": "30K",
+   "groups": [
+    "ideas",
+    "editing"
+   ]
+  },
+  "kolton.hustles": {
+   "followers": "3.9K",
+   "groups": [
+    "ideas"
+   ]
+  },
+  "tim.techhustles": {
+   "followers": "4.1K",
+   "groups": [
+    "ideas"
+   ]
+  },
+  "aiwithremy": {
+   "followers": "122K",
+   "groups": [
+    "editing"
+   ]
+  },
+  "kallawaymarketing": {
+   "followers": "278K",
+   "groups": [
+    "editing"
+   ]
+  },
+  "iamnotsrc": {
+   "followers": "214K",
+   "groups": [
+    "carousels"
+   ]
+  }
+ },
+ "reels": [
+  {
+   "code": "Df-5_52vJYy",
+   "views": 619000,
+   "date": "2026-11-21",
+   "age": 9,
+   "acc": "bazouzii",
+   "mult": 3821.0,
+   "url": "https://www.instagram.com/reel/Df-5_52vJYy/",
+   "likes": "34K",
+   "comments": "101",
+   "caption": "\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude02 my son will love this"
+  },
+  {
+   "code": "Dfxc-d8SFPG",
+   "views": 8300000,
+   "date": "2026-11-15",
+   "age": 15,
+   "acc": "sega.cut",
+   "mult": 745.2,
+   "url": "https://www.instagram.com/reel/Dfxc-d8SFPG/",
+   "likes": "736K",
+   "comments": "4,577",
+   "caption": "Write GTA and I\u2019ll send you all prompts! \ud83e\udd79\ud83e\udef6\n\n#ai #gta6 #aigta #aivideo #prompt"
+  },
+  {
+   "code": "Df5gBT4oRku",
+   "views": 66700,
+   "date": "2026-11-18",
+   "age": 12,
+   "acc": "dash.directed",
+   "mult": 366.5,
+   "url": "https://www.instagram.com/reel/Df5gBT4oRku/",
+   "likes": "3,373",
+   "comments": "297",
+   "caption": "Comment GENTLE and I\u2019ll send you full guide with prompts on spec ad for @gentlemonster \ud83d\udd25"
+  },
+  {
+   "code": "Dfmx0_NRlcq",
+   "views": 277000,
+   "date": "2026-11-11",
+   "age": 19,
+   "acc": "mobileeditingclub",
+   "mult": 267.4,
+   "url": "https://www.instagram.com/reel/Dfmx0_NRlcq/",
+   "likes": "5,885",
+   "comments": "136",
+   "caption": "Adobe just announced Firefly Graph \n\nIt\u2019s a new node-based canvas that lets you connect AI models and Adobe editing tools into one repeatable workflow.\n\nEach node is a step: add your references, generate images, apply edits and pass the result into the next step. You can compare different models, adjust individual parts and save the workflow to use again.\n\nThere\u2019s also a built-in AI Assistant to help you build and refine your workflow.\n\n#AdobeAmbassadorsAtMAX #AdobeFirefly #FireflyGraph"
+  },
+  {
+   "code": "Dft4VSpM0ra",
+   "views": 2400000,
+   "date": "2026-11-14",
+   "age": 16,
+   "acc": "sega.cut",
+   "mult": 215.5,
+   "url": "https://www.instagram.com/reel/Dft4VSpM0ra/",
+   "likes": "140K",
+   "comments": "1,539",
+   "caption": "Write GTA and I\u2019ll send you all prompts! \ud83e\udd79\ud83e\udef6\n\n#ai #gta6 #aigta #aivideo #prompt"
+  },
+  {
+   "code": "Df0bd1XvxYP",
+   "views": 2300000,
+   "date": "2026-11-16",
+   "age": 14,
+   "acc": "sega.cut",
+   "mult": 206.5,
+   "url": "https://www.instagram.com/reel/Df0bd1XvxYP/",
+   "likes": "191K",
+   "comments": "268",
+   "caption": "See you later \ud83e\udec2\n\nComment GTA and get all prompts!\n\n #aivideo #ai #prompt #gta6 #aigta"
+  },
+  {
+   "code": "DfxnbuBycm9",
+   "views": 1400000,
+   "date": "2026-11-15",
+   "age": 15,
+   "acc": "sega.cut",
+   "mult": 125.7,
+   "url": "https://www.instagram.com/reel/DfxnbuBycm9/",
+   "likes": "148K",
+   "comments": "1,499",
+   "caption": "Write GTA and I\u2019ll send you all prompts! \ud83e\udd79\ud83e\udef6\n\n#ai #gta6 #aigta #aivideo #prompt"
+  },
+  {
+   "code": "Dfx_JUUhyPy",
+   "views": 105000,
+   "date": "2026-11-15",
+   "age": 15,
+   "acc": "mobileeditingclub",
+   "mult": 101.4,
+   "url": "https://www.instagram.com/reel/Dfx_JUUhyPy/",
+   "likes": "1,851",
+   "comments": "4,255",
+   "caption": "\u27a1\ufe0f Comment \u201cproperty\u201d to get the workflow for free.\n\nTurn property images into a website visitors can explore. Select an apartment, fly towards it, look around the interior, navigate between spaces and preview different lighting.\n\nHere\u2019s how the workflow runs:\n\n\u2192 Define the experience: decide what visitors should be able to explore and how they\u2019ll move through the property.\n\n\u2192 Map the property: bring together your exterior images, apartment references, floor plan and brand guidelines.\n\n\u2192 Generate the views: connect an MCP to create matching close-ups, interior panoramas and lighting variations"
+  },
+  {
+   "code": "DfxdIb2SBaa",
+   "views": 1100000,
+   "date": "2026-11-15",
+   "age": 15,
+   "acc": "sega.cut",
+   "mult": 98.8,
+   "url": "https://www.instagram.com/reel/DfxdIb2SBaa/",
+   "likes": "118K",
+   "comments": "1,921",
+   "caption": "Write GTA and I\u2019ll send you all prompts! \ud83e\udd79\ud83e\udef6\n\n#ai #gta6 #aigta #aivideo #prompt"
+  },
+  {
+   "code": "Dflqa_UR6Ff",
+   "views": 61200,
+   "date": "2026-11-11",
+   "age": 19,
+   "acc": "mobileeditingclub",
+   "mult": 59.1,
+   "url": "https://www.instagram.com/reel/Dflqa_UR6Ff/",
+   "likes": "1,089",
+   "comments": "3",
+   "caption": "Adobe just announced MCP integrations for Photoshop, Illustrator, Premiere and After Effects \ud83d\udc40\n\nIn simple terms, MCP connects an AI assistant to other tools. These new integrations are designed to let agents work directly inside your Adobe project files on your computer.\n\nThink taking a brief from Google Docs, working on the project in Adobe, and sharing the result in Slack, all within one connected workflow.\n\nAnd your layers, vectors and video sequences stay editable, so you can jump in and fine-tune the work yourself.\n\nAdobe previewed this at MAX, with a private beta planned for early 2027.\n"
+  },
+  {
+   "code": "DdPkihhyprc",
+   "views": 130000,
+   "date": "2026-09-13",
+   "age": 78,
+   "acc": "opheliacanvas",
+   "mult": 58.8,
+   "url": "https://www.instagram.com/reel/DdPkihhyprc/",
+   "likes": "2,609",
+   "comments": "1,167",
+   "caption": "comment \u201cOPHELIA\u201d and I\u2019ll send you the exact prompt structure to make these for yourself \ud83d\udc47\n\nThe models have all caught up and your videos still look AI.\nit\u2019s not the model. it\u2019s the prompt. So we are here to help you!\n\neveryone keeps writing the same lazy one-liners, so everything still comes out plastic.\n\nThe people whose stuff looks real are writing structured, shot-by-shot prompts that tell the model exactly what to do.\n\ncomment \u201cOphelia\u201d and I\u2019ll send you the exact prompt structure I use to make my videos actually look real.\n\n#seedance #seedance25 #aivideo"
+  },
+  {
+   "code": "DgQwchuS5vB",
+   "views": 4900000,
+   "date": "2026-11-27",
+   "age": 3,
+   "acc": "kaye.creatives",
+   "mult": 45.4,
+   "url": "https://www.instagram.com/reel/DgQwchuS5vB/",
+   "likes": "174K",
+   "comments": "620",
+   "caption": "What goes around comes around \ud83e\udd14 \nComment \u201cKARMA\u201d for prompts and guide \ud83d\udc8c"
+  },
+  {
+   "code": "DgGgCqMB8rD",
+   "views": 7049,
+   "date": "2026-11-23",
+   "age": 7,
+   "acc": "dash.directed",
+   "mult": 38.7,
+   "url": "https://www.instagram.com/reel/DgGgCqMB8rD/",
+   "likes": "237",
+   "comments": "54",
+   "caption": "Your business could be my next ad. And yes, it\u2019s free.\n\nDay 1 starts with @knerolapae\u2019s barbershop.\n\nThe idea: a good haircut changes how you show up. So we made his barber appear right before the moments that demand confidence \u2014 a date, a fight, a mission and a performance.\n\nComment \u201cBUSINESS\u201d and I\u2019ll send you a full tutorial"
+  },
+  {
+   "code": "DftZvNZoFlN",
+   "views": 80000,
+   "date": "2026-11-14",
+   "age": 16,
+   "acc": "kolton.hustles",
+   "mult": 31.6,
+   "url": "https://www.instagram.com/reel/DftZvNZoFlN/",
+   "likes": "1,651",
+   "comments": "312",
+   "caption": "Wanna know how to create ads like these for your brand? \n\nComment UGC and I\u2019ll share access to the tool + prompts I use \ud83d\udd25"
+  },
+  {
+   "code": "DgN9-8Hoctb",
+   "views": 3300000,
+   "date": "2026-11-26",
+   "age": 4,
+   "acc": "kaye.creatives",
+   "mult": 30.6,
+   "url": "https://www.instagram.com/reel/DgN9-8Hoctb/",
+   "likes": "296K",
+   "comments": "1,189",
+   "caption": "pov: inside your fav childhood game \ud83c\udf70\ud83d\udc95\ncomment \u201cpurble\u201d for prompts \ud83d\udc9c"
+  },
+  {
+   "code": "DdjdiG8Kppw",
+   "views": 807000,
+   "date": "2026-09-21",
+   "age": 70,
+   "acc": "bymaximade",
+   "mult": 30.1,
+   "url": "https://www.instagram.com/reel/DdjdiG8Kppw/",
+   "likes": "18K",
+   "comments": "15K",
+   "caption": "I\u2019ve been testing GPT Astra with Higgsfield and honestly, the research part is pretty insane \ud83d\udc40\n\nIt goes through the competitors first, checks what\u2019s working, what people post about that product, and what they say in the comments. If people love one specific thing about it, it catches that and builds the whole angle around it.\n\nThen Higgsfield takes that angle and makes everything, and Astra can even test it for you.\n\nI mean, three or four years ago you needed a researcher, a data analyst and a content creator for this. Now it\u2019s one chat. And I\u2019m not exaggerating.\n\nComment ASTRA and I\u2019ll send y"
+  },
+  {
+   "code": "DdSKHyDSi0w",
+   "views": 66000,
+   "date": "2026-09-14",
+   "age": 77,
+   "acc": "opheliacanvas",
+   "mult": 29.8,
+   "url": "https://www.instagram.com/reel/DdSKHyDSi0w/",
+   "likes": "967",
+   "comments": "381",
+   "caption": "comment \u201cOPHELIA\u201d and I\u2019ll send you the exact prompt structure to make these for yourself \ud83d\udc47\n\nThe models have all caught up and your videos still look AI.\nit\u2019s not the model. it\u2019s the prompt. So we are here to help you!\n\neveryone keeps writing the same lazy one-liners, so everything still comes out plastic.\n\nThe people whose stuff looks real are writing structured, shot-by-shot prompts that tell the model exactly what to do.\n\ncomment \u201cOphelia\u201d and I\u2019ll send you the exact prompt structure I use to make my videos actually look real.\n\n#seedance #seedance25 #aivideo"
+  },
+  {
+   "code": "DfShffAPA32",
+   "views": 30800,
+   "date": "2026-11-03",
+   "age": 27,
+   "acc": "mobileeditingclub",
+   "mult": 29.7,
+   "url": "https://www.instagram.com/reel/DfShffAPA32/",
+   "likes": "319",
+   "comments": "298",
+   "caption": "\ud83e\udea9 Comment \u201cworkflow\u201c for the free editing workflow \n\nA new background, a different object or a change in colour can completely transform an image while keeping the person and styling consistent.\n\nThe key is telling the AI exactly what should change and what needs to stay. Define the new setting, then specify the facial features, outfit, pose, framing and lighting you want to preserve.\n\nStart with one focused edit, compare the result with your original and correct any details that drift before taking the image into motion.\n\nWe\u2019ve put together the workflow with prompts for replacing backgrounds,"
+  },
+  {
+   "code": "DgHewovPlhE",
+   "views": 324000,
+   "date": "2026-11-24",
+   "age": 6,
+   "acc": "sega.cut",
+   "mult": 29.1,
+   "url": "https://www.instagram.com/reel/DgHewovPlhE/",
+   "likes": "173",
+   "comments": "37",
+   "caption": "Comment \u00abBLACKFRIDAY\u00bb and I\u2019ll send you the link.\n\nThey came to rob the store. The price tag changed the plan \ud83d\ude05\nBlack Friday is days away. \n\nMade this in Dreamina Marketing Studio:\nmerchants can run the same template on their own product.\n\n#DreaminaMarketing  #GTA #BLACKFRIDAY"
+  },
+  {
+   "code": "DgLOghovJ7Z",
+   "views": 4543,
+   "date": "2026-11-25",
+   "age": 5,
+   "acc": "bazouzii",
+   "mult": 28.0,
+   "url": "https://www.instagram.com/reel/DgLOghovJ7Z/",
+   "likes": "57",
+   "comments": "20",
+   "caption": "How much does brand matter anymore? \n\nComment \u201cGROWTH\u201d to get my free guides or explore working together! -\n\n\ud83d\udc4bHey, I\u2019m Jordan Bazouzi. I own Nu Reach Media, a Full Stack Growth Partner for 7, 8 & 9 figure E-Commerce brands.\n\nBut, I actually was a welder for 4 years before starting my entrepreneurship journey.\n\nIn the last 7 years, we\u2019ve grown from just my wife and myself, to a team of 25+ across 11 countries. And have generated over $300 million in tracked revenue for our clients.\n\nNow, we continue to push the idea of what\u2019s possible for e-commerce brands through marketing and Al.\n\nI post abou"
+  },
+  {
+   "code": "DdPkR2lCHUA",
+   "views": 61000,
+   "date": "2026-09-13",
+   "age": 78,
+   "acc": "opheliacanvas",
+   "mult": 27.6,
+   "url": "https://www.instagram.com/reel/DdPkR2lCHUA/",
+   "likes": "476",
+   "comments": "41",
+   "caption": "comment \u201cOPHELIA\u201d and I\u2019ll send you the exact prompt structure to make these for yourself \ud83d\udc47\n\nThe models have all caught up and your videos still look AI.\nit\u2019s not the model. it\u2019s the prompt. So we are here to help you!\n\neveryone keeps writing the same lazy one-liners, so everything still comes out plastic.\n\nThe people whose stuff looks real are writing structured, shot-by-shot prompts that tell the model exactly what to do.\n\ncomment \u201cOphelia\u201d and I\u2019ll send you the exact prompt structure I use to make my videos actually look real.\n\n#seedance #seedance25 #aivideo"
+  },
+  {
+   "code": "DfL58cPR2jV",
+   "views": 64000,
+   "date": "2026-11-01",
+   "age": 29,
+   "acc": "kolton.hustles",
+   "mult": 25.3,
+   "url": "https://www.instagram.com/reel/DfL58cPR2jV/",
+   "likes": "1,169",
+   "comments": "259",
+   "caption": "Black Friday is coming\u2026 \ud83d\udc40 Is your ad game ready? \ud83d\udd25\n\nSteal these viral ad prompts before everyone else does. Comment ADS \ud83d\udc47"
+  },
+  {
+   "code": "DfgP4qzs-r5",
+   "views": 61900,
+   "date": "2026-11-09",
+   "age": 21,
+   "acc": "kolton.hustles",
+   "mult": 24.5,
+   "url": "https://www.instagram.com/reel/DfgP4qzs-r5/",
+   "likes": "1,652",
+   "comments": "222",
+   "caption": "If you want ads that actually bring sales/new leads, you NEED to try my top prompts.\n \nComment ADS and I will send it over absolutely for free \ud83d\udc47"
+  },
+  {
+   "code": "DfjCqYcNGrZ",
+   "views": 25100,
+   "date": "2026-11-10",
+   "age": 20,
+   "acc": "mobileeditingclub",
+   "mult": 24.2,
+   "url": "https://www.instagram.com/reel/DfjCqYcNGrZ/",
+   "likes": "160",
+   "comments": "201",
+   "caption": "\u2192 How to generate creative videos with Al\n\nStart with an idea, turn it into an image, then use that image as a reference to create your video.\n\nP.S. Comment \u201cworkflow\u201d and we\u2019ll send you the full workflow for free.\n\nHere\u2019s how:\n\n\u2192 Choose your subject and decide what you want people to notice. Start with one product, one message and a clear mood.\n\n\u2192 Collect a few visual references. Pick what you like about each: the lighting, colours, setting or composition.\n\n\u2192 Upload your references to Claude and develop a few creative directions. Choose your tavourite, then ask Claude to write the image promp"
+  },
+  {
+   "code": "DgJFl6LgmOP",
+   "views": 4130,
+   "date": "2026-11-24",
+   "age": 6,
+   "acc": "dash.directed",
+   "mult": 22.7,
+   "url": "https://www.instagram.com/reel/DgJFl6LgmOP/",
+   "likes": "109",
+   "comments": "33",
+   "caption": "What if @gentlemonster created its own monster?\nAn AI-made spec ad with an entirely unreasonable amount of ambition. My inbox is open.\nWant to create a video like this for next to nothing? Comment \u201cMONSTER\u201d and I\u2019ll send you the link"
+  },
+  {
+   "code": "DZQSR7LKleh",
+   "views": 595000,
+   "date": "2026-06-06",
+   "age": 177,
+   "acc": "bymaximade",
+   "mult": 22.2,
+   "url": "https://www.instagram.com/reel/DZQSR7LKleh/",
+   "likes": "9,981",
+   "comments": "13K",
+   "caption": "Comment \u201cAI\u201d for the full breakdown + all the prompts used in this video \u2705\n\nCrazy how far AI has come in just a few months.\n\nWhat sells it now is the small stuff older models smoothed out. Uneven skin tone, tiny freckles, soft peach fuzz around the nose.\n\nThe eye does it too. Real moisture, real depth in the iris.\n\nThis whole video was made inside arcads.ai with GPT 2, Nano Banana Pro, and Kling 3.0.\n\nComment \u201cAI\u201d and i\u2019ll send the breakdown + all the prompts \u2b07\ufe0f\n\n#aiprompts #aivideo #aicommunity #aitools #nanobananapro"
+  },
+  {
+   "code": "DgIgPJksaM3",
+   "views": 4016,
+   "date": "2026-11-24",
+   "age": 6,
+   "acc": "dash.directed",
+   "mult": 22.1,
+   "url": "https://www.instagram.com/reel/DgIgPJksaM3/",
+   "likes": "59",
+   "comments": "6",
+   "caption": "Would you stand by your values if it cost you a sale?\n\n@patagonia told people: \u201cDon\u2019t buy this jacket.\u201d Behind those words were years of decisions\u2014from rethinking climbing gear to helping customers repair what they already owned.\n\nThat\u2019s what makes a brand worth believing in. Your values have to show up in your decisions, especially the expensive ones.\n\nWhat would your business refuse to compromise on?\n\nComment \u201cGEAR\u201d and I\u2019ll send you the link"
+  },
+  {
+   "code": "DgGAqI7PrC1",
+   "views": 3523,
+   "date": "2026-11-23",
+   "age": 7,
+   "acc": "bazouzii",
+   "mult": 21.7,
+   "url": "https://www.instagram.com/reel/DgGAqI7PrC1/",
+   "likes": "36",
+   "comments": "44",
+   "caption": "1/10 vs 10/10 collection page, comment \u201cCRO\u201d for the 44 optimization checklist!\n\nHey, I\u2019m Jordan Bazouzi. I own Nu Reach Media,\nWe\u2019re a Full Stack Growth Partner for 7, 8 & 9-figure E-Commerce brands.\n\nBut, I actually was a welder for 4 years before starting my entrepreneurship journey.\n\nIn the last 7 years, we\u2019ve grown from just my wife and myself, to a team of 25+ across 11 countries.\nAnd have generated over $300 million in tracked revenue for our clients.\n\nNow, we continue to push the idea of what\u2019s possible for e-commerce brands through marketing and Al.\n\nI post about exactly what we\u2019re do"
+  },
+  {
+   "code": "Df6Ho3VSBXy",
+   "views": 2300000,
+   "date": "2026-11-19",
+   "age": 11,
+   "acc": "kaye.creatives",
+   "mult": 21.3,
+   "url": "https://www.instagram.com/reel/Df6Ho3VSBXy/",
+   "likes": "163K",
+   "comments": "1,895",
+   "caption": "What if dinosaurs never went extinct? And we actually had to live together with them? \ud83e\udd95 \u2604\ufe0f \n\nComment \u201cDINO\u201d for prompts and guide \ud83d\udc8c"
+  },
+  {
+   "code": "De_5mQ0R8PE",
+   "views": 1300000,
+   "date": "2026-10-27",
+   "age": 34,
+   "acc": "kallawaymarketing",
+   "mult": 20.3,
+   "url": "https://www.instagram.com/reel/De_5mQ0R8PE/",
+   "likes": "50K",
+   "comments": "16K",
+   "caption": "Here\u2019s how to write a hook so good it is scientifically impossible to skip.\u2028\nThis is called the Triple Hook Method.\n\nAnd if you do this right, it will hypnotize the viewer in a way where they physically cannot scroll away.\n\nNow to help you learn how to do this in practice, I\u2019ve got a video that breaks this down in more detail with a bunch of examples.\n\nOver 700,000 people have watched it.\n\nComment \u201chooks\u201d and I\u2019ll send it through so you can level up your hooks\n\nFollow @kallawaymarketing to learn how to grow faster on social media\n\n#marketing #socialmedia #contentcreator #contentstrategy #video"
+  },
+  {
+   "code": "DgJb2J7SSqU",
+   "views": 2000000,
+   "date": "2026-11-25",
+   "age": 5,
+   "acc": "kaye.creatives",
+   "mult": 18.5,
+   "url": "https://www.instagram.com/reel/DgJb2J7SSqU/",
+   "likes": "62K",
+   "comments": "601",
+   "caption": "Would you live here?\nComment \u201cLADDER\u201d to get the prompts \ud83d\udc8c\n\nTo watch my LIVE masterclass, also comment \u201cladder\u201d \ud83e\ude9c"
+  },
+  {
+   "code": "DfxyLtdzPMr",
+   "views": 58900,
+   "date": "2026-11-15",
+   "age": 15,
+   "acc": "byjoeym",
+   "mult": 17.7,
+   "url": "https://www.instagram.com/reel/DfxyLtdzPMr/",
+   "likes": "1,011",
+   "comments": "447",
+   "caption": "comment \u2018ads\u2019 for the full list and how to recreate these with ai"
+  },
+  {
+   "code": "DcrEsU6KyPb",
+   "views": 474000,
+   "date": "2026-08-30",
+   "age": 92,
+   "acc": "bymaximade",
+   "mult": 17.7,
+   "url": "https://www.instagram.com/reel/DcrEsU6KyPb/",
+   "likes": "9,873",
+   "comments": "518",
+   "caption": "2026 has changed AI content rapidly, especially AI influencers, because we all know that quantity and quality matter the same, and honestly a good system gets you both. \ud83e\udd16\n\nClaude is the main part of mine. I mean it\u2019s 2026, who\u2019s still doing everything by hand? Okay, of course it\u2019s true that some parts still need you, AI doesn\u2019t have the creativity a real person has, but that\u2019s why you let it take the slow work and keep the creative part.\n\nConnect it to MakeUGC and every model sits in one chat. Build a few skills, write really good instructions for every single one, and make them cover everythi"
+  },
+  {
+   "code": "DdXVp7Wiajy",
+   "views": 38700,
+   "date": "2026-09-16",
+   "age": 75,
+   "acc": "opheliacanvas",
+   "mult": 17.5,
+   "url": "https://www.instagram.com/reel/DdXVp7Wiajy/",
+   "likes": "306",
+   "comments": "23",
+   "caption": "comment \u201cOPHELIA\u201d and I\u2019ll send you the exact prompt structure to make these for yourself \ud83d\udc47\n\nThe models have all caught up and your videos still look AI.\nit\u2019s not the model. it\u2019s the prompt. So we are here to help you!\n\neveryone keeps writing the same lazy one-liners, so everything still comes out plastic.\n\nThe people whose stuff looks real are writing structured, shot-by-shot prompts that tell the model exactly what to do.\n\ncomment \u201cOphelia\u201d and I\u2019ll send you the exact prompt structure I use to make my videos actually look real.\n\n#seedance #seedance25 #aivideo"
+  },
+  {
+   "code": "DgQ_yJwBr9Q",
+   "views": 3070,
+   "date": "2026-11-28",
+   "age": 2,
+   "acc": "dash.directed",
+   "mult": 16.9,
+   "url": "https://www.instagram.com/reel/DgQ_yJwBr9Q/",
+   "likes": "32",
+   "comments": "60",
+   "caption": "Stop guessing what to post next.\n\nUse Claude to research your niche, break down successful Reels, and turn those insights into original scripts in your voice.\nThen build your content plan, write the captions and map out your week.\n\nComment \u201cINSTA\u201d and I\u2019ll send you the full setup guide"
+  },
+  {
+   "code": "Df95W5ERIfI",
+   "views": 32299,
+   "date": "2026-11-20",
+   "age": 10,
+   "acc": "aiwithremy",
+   "mult": 16.7,
+   "url": "https://www.instagram.com/reel/Df95W5ERIfI/",
+   "likes": "701",
+   "comments": "57",
+   "caption": "the \u201cI can make it better\u201d claude guy"
+  },
+  {
+   "code": "DgOiMWbulJE",
+   "views": 3011,
+   "date": "2026-11-27",
+   "age": 3,
+   "acc": "dash.directed",
+   "mult": 16.5,
+   "url": "https://www.instagram.com/reel/DgOiMWbulJE/",
+   "likes": "53",
+   "comments": "10",
+   "caption": "What happens when you give an umbrella the sneaker-brand treatment?\n\nMeet BAD WEATHER CLUB - a concept brand for people who walk everywhere. Rainy streets, styled outfits, caf\u00e9 stops and one unmistakable lime handle.\n\nI built the entire campaign with Claude + Higgsfield before making a single sample. A way to explore the brand before committing to production.\n\nBad weather. Good outfit.\n\nComment \u00abUMBRELLA\u00bb and I\u2019ll send you the tutorial"
+  },
+  {
+   "code": "DfgtFI_Pz-V",
+   "views": 54200,
+   "date": "2026-11-09",
+   "age": 21,
+   "acc": "byjoeym",
+   "mult": 16.3,
+   "url": "https://www.instagram.com/reel/DfgtFI_Pz-V/",
+   "likes": "977",
+   "comments": "3,204",
+   "caption": "i\u2019ve put together a bank of my most used creative skills for claude/chatgpt. comment \u2018skill\u2019 and I\u2019ll share the link"
+  },
+  {
+   "code": "DdPkV3XSoLW",
+   "views": 35400,
+   "date": "2026-09-13",
+   "age": 78,
+   "acc": "opheliacanvas",
+   "mult": 16.0,
+   "url": "https://www.instagram.com/reel/DdPkV3XSoLW/",
+   "likes": "437",
+   "comments": "24",
+   "caption": "comment \u201cOPHELIA\u201d and I\u2019ll send you the exact prompt structure to make these for yourself \ud83d\udc47\n\nThe models have all caught up and your videos still look AI.\nit\u2019s not the model. it\u2019s the prompt. So we are here to help you!\n\neveryone keeps writing the same lazy one-liners, so everything still comes out plastic.\n\nThe people whose stuff looks real are writing structured, shot-by-shot prompts that tell the model exactly what to do.\n\ncomment \u201cOphelia\u201d and I\u2019ll send you the exact prompt structure I use to make my videos actually look real.\n\n#seedance #seedance25 #aivideo"
+  },
+  {
+   "code": "DgAV0Ing3ua",
+   "views": 16400,
+   "date": "2026-11-21",
+   "age": 9,
+   "acc": "mobileeditingclub",
+   "mult": 15.8,
+   "url": "https://www.instagram.com/reel/DgAV0Ing3ua/",
+   "likes": "128",
+   "comments": "131",
+   "caption": "\u27a1\ufe0f Comment \u201cmodels\u201d for the full guide\n\nMost brands use AI to copy reality as closely as possible. But the most memorable content often does the opposite. It builds a world that could never be filmed, shot like a painting rather than a photo.\n\nEvery frame in this was generated with AI, styled as a moving oil painting. The portraits, the brushwork in the eye, the ship caught in the storm, the whole gallery of your brand. None of it exists, and that\u2019s exactly what makes people stop.\n\nThat\u2019s the part most people miss. AI isn\u2019t just a cheaper way to recreate a normal shoot. It lets you build a vis"
+  },
+  {
+   "code": "DePMyq4MepJ",
+   "views": 172000,
+   "date": "2026-10-08",
+   "age": 53,
+   "acc": "numeri.studio",
+   "mult": 15.0,
+   "url": "https://www.instagram.com/reel/DePMyq4MepJ/",
+   "likes": "2,257",
+   "comments": "909",
+   "caption": "Comment \u201cCAP\u201d to get full prompt in your DMs. \ud83d\udce9\n\nCreate luxury commercials ad with cinematic lighting and premium showroom environments using a single method.\n\n\ud83d\udee0\ufe0f Tool: @numeri.studio \n\n#ai #cinematic #luxury #seedance2 #numeri \nAI concept created for educational purposes. Not affiliated with the featured brand"
+  },
+  {
+   "code": "DgMGin_xewN",
+   "views": 2715,
+   "date": "2026-11-26",
+   "age": 4,
+   "acc": "dash.directed",
+   "mult": 14.9,
+   "url": "https://www.instagram.com/reel/DgMGin_xewN/",
+   "likes": "51",
+   "comments": "3",
+   "caption": "Your next ad idea might already be trending.\n\nTake a moment people care about and connect it to your product. For skincare? \nA bank heist. Same masks, different intentions.\n\nThat\u2019s situational marketing.\n\nComment \u201cMASK\u201d and we\u2019ll send you a guide to create a video like this yourself"
+  },
+  {
+   "code": "DeaOP75qMMF",
+   "views": 50800,
+   "date": "2026-10-12",
+   "age": 49,
+   "acc": "tim.techhustles",
+   "mult": 14.2,
+   "url": "https://www.instagram.com/reel/DeaOP75qMMF/",
+   "likes": "660",
+   "comments": "241",
+   "caption": "Black Friday starts in October if you want your ads to actually sell \ud83d\udc40 Save this before it\u2019s too late. \ud83d\udd25Comment FRIDAY and I\u2019ll send you the tool I use to make all six of these ads in just a few minutes\ud83d\udd25"
+  },
+  {
+   "code": "DgGmJtMPi2u",
+   "views": 2237,
+   "date": "2026-11-23",
+   "age": 7,
+   "acc": "bazouzii",
+   "mult": 13.8,
+   "url": "https://www.instagram.com/reel/DgGmJtMPi2u/",
+   "likes": "33",
+   "comments": "11",
+   "caption": "What do you think? #cpg Comment \u201cGROWTH\u201d to get my free guides or explore working together! -\n\n\ud83d\udc4bHey, I\u2019m Jordan Bazouzi. I own Nu Reach Media, a Full Stack Growth Partner for 7, 8 & 9 figure E-Commerce brands.\n\nBut, I actually was a welder for 4 years before starting my entrepreneurship journey.\n\nIn the last 7 years, we\u2019ve grown from just my wife and myself, to a team of 25+ across 11 countries. And have generated over $300 million in tracked revenue for our clients.\n\nNow, we continue to push the idea of what\u2019s possible for e-commerce brands through marketing and Al.\n\nI post about exactly what"
+  },
+  {
+   "code": "DdPkeSRy8xc",
+   "views": 29900,
+   "date": "2026-09-13",
+   "age": 78,
+   "acc": "opheliacanvas",
+   "mult": 13.5,
+   "url": "https://www.instagram.com/reel/DdPkeSRy8xc/",
+   "likes": "280",
+   "comments": "32",
+   "caption": "comment \u201cOPHELIA\u201d and I\u2019ll send you the exact prompt structure to make these for yourself \ud83d\udc47\n\nThe models have all caught up and your videos still look AI.\nit\u2019s not the model. it\u2019s the prompt. So we are here to help you!\n\neveryone keeps writing the same lazy one-liners, so everything still comes out plastic.\n\nThe people whose stuff looks real are writing structured, shot-by-shot prompts that tell the model exactly what to do.\n\ncomment \u201cOphelia\u201d and I\u2019ll send you the exact prompt structure I use to make my videos actually look real.\n\n#seedance #seedance25 #aivideo"
+  },
+  {
+   "code": "DfmyibqxNrm",
+   "views": 13500,
+   "date": "2026-11-11",
+   "age": 19,
+   "acc": "mobileeditingclub",
+   "mult": 13.0,
+   "url": "https://www.instagram.com/reel/DfmyibqxNrm/",
+   "likes": "280",
+   "comments": "6",
+   "caption": "Adobe just announced Firefly Graph \n\nIt\u2019s a new node-based canvas that lets you connect AI models and Adobe editing tools into one repeatable workflow.\n\nEach node is a step: add your references, generate images, apply edits and pass the result into the next step. You can compare different models, adjust individual parts and save the workflow to use again.\n\nThere\u2019s also a built-in AI Assistant to help you build and refine your workflow.\n\n#AdobeAmbassadorsAtMAX #AdobeFirefly #FireflyGraph"
+  },
+  {
+   "code": "DgCqH_pPeNC",
+   "views": 138000,
+   "date": "2026-11-22",
+   "age": 8,
+   "acc": "sega.cut",
+   "mult": 12.4,
+   "url": "https://www.instagram.com/reel/DgCqH_pPeNC/",
+   "likes": "11K",
+   "comments": "350",
+   "caption": "Comment GTA and I\u2019ll send you full guide!\n\n#aivideo #gta6 #gtavi #aigta #prompts"
+  },
+  {
+   "code": "DdH3zl6qCWK",
+   "views": 308000,
+   "date": "2026-09-10",
+   "age": 81,
+   "acc": "bymaximade",
+   "mult": 11.5,
+   "url": "https://www.instagram.com/reel/DdH3zl6qCWK/",
+   "likes": "8,678",
+   "comments": "2,452",
+   "caption": "Honest thoughts on GPT-6 Astra connected to Higgsfield \ud83d\udc40\n\nThe game is the fun part, but it\u2019s not what I\u2019m most excited about. What got me is that you can point this at ALMOST ANYTHING.\n\nSay a restaurant wants content. A few photos of their space, and you can rebuild all of it in 3D. Then drop a character in there, have them walk through it, and end up with a shot that looks like it was actually filmed there.\n\nAnd the game itself took ONE detailed prompt. That\u2019s it.\n\nI think we\u2019re closer than people expect to full games and full films made this way. Not tomorrow, but sooner than most think.\n\nOn"
+  },
+  {
+   "code": "Dc57BkcqgLi",
+   "views": 309000,
+   "date": "2026-09-05",
+   "age": 86,
+   "acc": "bymaximade",
+   "mult": 11.5,
+   "url": "https://www.instagram.com/reel/Dc57BkcqgLi/",
+   "likes": "11K",
+   "comments": "4,895",
+   "caption": "Content creation is more like a video game, and at some point it\u2019s time to level up. And this new tool is going to let all of us do exactly that. \ud83c\udfae\n\nYou can now take any viral trend from social media and remake it with your own characters, locations and products. And it doesn\u2019t just match the video\u2019s visual style, it keeps its entire creative DNA.\n\nWhich honestly changes how we work from now on. Any VFX, any camera move, any scene you\u2019ve ever wanted to make, you can now have in your own video with your own character and your own products.\n\nIt\u2019s only been out a few days and I\u2019m already using it"
+  },
+  {
+   "code": "DgI-0Z3P9m1",
+   "views": 1851,
+   "date": "2026-11-24",
+   "age": 6,
+   "acc": "bazouzii",
+   "mult": 11.4,
+   "url": "https://www.instagram.com/reel/DgI-0Z3P9m1/",
+   "likes": "17",
+   "comments": "2",
+   "caption": "If I was running CRO for @keepyourcadence & @stephhon here\u2019s exactly how I would take their collection page from a 5/10 to an 8/10! Let me know what you think down below!\n\nIf you want an audit like this for your brand, comment \u201cCRO\u201d ! \n\n\ud83d\udc4bHey, I\u2019m Jordan Bazouzi. I own Nu Reach Media, a Full Stack Growth Partner for 7, 8 & 9 figure E-Commerce brands.\n\nBut, I actually was a welder for 4 years before starting my entrepreneurship journey.\n\nIn the last 7 years, we\u2019ve grown from just my wife and myself, to a team of 25+ across 11 countries. And have generated over $300 million in tracked revenue for"
+  },
+  {
+   "code": "Df_DhtbyOwE",
+   "views": 1200000,
+   "date": "2026-11-21",
+   "age": 9,
+   "acc": "kaye.creatives",
+   "mult": 11.1,
+   "url": "https://www.instagram.com/reel/Df_DhtbyOwE/",
+   "likes": "57K",
+   "comments": "922",
+   "caption": "It is all an illusion\u2026\nComment \u201cillusion\u201d for prompts and guide"
+  },
+  {
+   "code": "Df95613xUVZ",
+   "views": 21300,
+   "date": "2026-11-20",
+   "age": 10,
+   "acc": "aiwithremy",
+   "mult": 11.0,
+   "url": "https://www.instagram.com/reel/Df95613xUVZ/",
+   "likes": "663",
+   "comments": "8",
+   "caption": "the \u201cI can make it better\u201d claude guy"
+  },
+  {
+   "code": "DgTGifuprzx",
+   "views": 1959,
+   "date": "2026-11-28",
+   "age": 2,
+   "acc": "dash.directed",
+   "mult": 10.8,
+   "url": "https://www.instagram.com/reel/DgTGifuprzx/"
+  },
+  {
+   "code": "DdXVk3bCYPG",
+   "views": 23100,
+   "date": "2026-09-16",
+   "age": 75,
+   "acc": "opheliacanvas",
+   "mult": 10.4,
+   "url": "https://www.instagram.com/reel/DdXVk3bCYPG/",
+   "likes": "88",
+   "comments": "8",
+   "caption": "comment \u201cOPHELIA\u201d and I\u2019ll send you the exact prompt structure to make these for yourself \ud83d\udc47\n\nThe models have all caught up and your videos still look AI.\nit\u2019s not the model. it\u2019s the prompt. So we are here to help you!\n\neveryone keeps writing the same lazy one-liners, so everything still comes out plastic.\n\nThe people whose stuff looks real are writing structured, shot-by-shot prompts that tell the model exactly what to do.\n\ncomment \u201cOphelia\u201d and I\u2019ll send you the exact prompt structure I use to make my videos actually look real.\n\n#seedance #seedance25 #aivideo"
+  },
+  {
+   "code": "DdCOMd6q5AW",
+   "views": 275000,
+   "date": "2026-09-08",
+   "age": 83,
+   "acc": "bymaximade",
+   "mult": 10.2,
+   "url": "https://www.instagram.com/reel/DdCOMd6q5AW/",
+   "likes": "8,123",
+   "comments": "7,171",
+   "caption": "What matters right now isn\u2019t whether the ad is AI or not, the only thing that actually matters is whether it looks real or not. \ud83d\udc40\n\nAnd honestly that\u2019s not really a debate anymore. People scroll past AI content every single day without noticing. So the bar was never \u201cis it AI\u201d, it\u2019s always been quality, and that\u2019s exactly what I showed you how to get in this video.\n\nBut the part I really wanted you to see is Genjutsu. It works on a video that\u2019s already finished, so you can change the character, the product or the location while the motion, the cuts, the camera and the grain stay exactly where t"
+  },
+  {
+   "code": "DgO7xQDBFFH",
+   "views": 1824,
+   "date": "2026-11-27",
+   "age": 3,
+   "acc": "dash.directed",
+   "mult": 10.0,
+   "url": "https://www.instagram.com/reel/DgO7xQDBFFH/",
+   "likes": "24",
+   "comments": "1",
+   "caption": "Day 1 of building a brand from scratch with Al.\n\nMeet SECOND SELF-a reversible jacket for both sides of your day.\n\nOne rough sketch became a logo, product designs, packaging and a launch campaign. All in one Claude chat, connected to Higgsfield.\n\nComment \u00abMCP\u00bb and I\u2019ll send you the setup"
+  },
+  {
+   "code": "DgHXGDFvy_n",
+   "views": 33000,
+   "date": "2026-11-24",
+   "age": 6,
+   "acc": "byjoeym",
+   "mult": 9.9,
+   "url": "https://www.instagram.com/reel/DgHXGDFvy_n/",
+   "likes": "806",
+   "comments": "1,631",
+   "caption": "if you\u2019re a brand looking to run AI creative, start here\n\ncomment \u2018context\u2019 for the full setup"
+  },
+  {
+   "code": "DgIpl8Yv5IV",
+   "views": 1599,
+   "date": "2026-11-24",
+   "age": 6,
+   "acc": "bazouzii",
+   "mult": 9.9,
+   "url": "https://www.instagram.com/reel/DgIpl8Yv5IV/",
+   "likes": "14",
+   "comments": "3",
+   "caption": "Comment \u201cGROWTH\u201d to get my free guides or explore working together! -\n\n\ud83d\udc4bHey, I\u2019m Jordan Bazouzi. I own Nu Reach Media, a Full Stack Growth Partner for 7, 8 & 9 figure E-Commerce brands.\n\nBut, I actually was a welder for 4 years before starting my entrepreneurship journey.\n\nIn the last 7 years, we\u2019ve grown from just my wife and myself, to a team of 25+ across 11 countries. And have generated over $300 million in tracked revenue for our clients.\n\nNow, we continue to push the idea of what\u2019s possible for e-commerce brands through marketing and Al.\n\nI post about exactly what we\u2019re doing inside of o"
+  },
+  {
+   "code": "DgQLXbgo0uI",
+   "views": 10100,
+   "date": "2026-11-27",
+   "age": 3,
+   "acc": "mobileeditingclub",
+   "mult": 9.7,
+   "url": "https://www.instagram.com/reel/DgQLXbgo0uI/",
+   "likes": "177",
+   "comments": "269",
+   "caption": "\u27a1\ufe0f Comment \u201cproperty\u201d for the free workflow\n \nTurn property images into a website visitors can explore. Select an apartment, fly towards it, look around the interior, navigate between spaces and preview different lighting.\n\n\u27a1\ufe0f Comment \u201cproperty\u201d and we\u2019ll send you the full workflow and prompts for free!\n\nFollow @mobileeditingclub for more editing and AI tips and news.\n\u2028#ai #claude #realestate #aidesign #virtualtour"
+  },
+  {
+   "code": "DermCgdNsP_",
+   "views": 110000,
+   "date": "2026-10-19",
+   "age": 42,
+   "acc": "numeri.studio",
+   "mult": 9.6,
+   "url": "https://www.instagram.com/reel/DermCgdNsP_/",
+   "likes": "1,925",
+   "comments": "1,151",
+   "caption": "Comment \u201cPOLO\u201d to get full prompt in your DMs. \ud83d\udce9\n\nCreate luxury commercials trousers ad with cinematic lighting and premium showroom environments using a single method.\n\n\ud83d\udee0\ufe0f Tool: @numeri.studio \n\n#ai #cinematic #luxury #seedance2 #numeri \nAI concept created for educational purposes. Not affiliated with the featured brand"
+  },
+  {
+   "code": "DeKo2xDqxNk",
+   "views": 249000,
+   "date": "2026-10-06",
+   "age": 55,
+   "acc": "bymaximade",
+   "mult": 9.3,
+   "url": "https://www.instagram.com/reel/DeKo2xDqxNk/",
+   "likes": "10K",
+   "comments": "3,940",
+   "caption": "I\u2019ve been experimenting with Genjutsu\u2019s new Style feature and honestly, it\u2019s one of the most useful tools I\u2019ve tried lately \ud83e\udde9\n\nThe possibilities with it are pretty much endless. B-roll, one specific part of your video, or those moments where animation simply shows the idea better than real footage would. I mean, some ideas just land better when they\u2019re animated \ud83d\udc2a\n\nI also did all of it inside ChatGPT with Astra and the Higgsfield plugin. The idea, the prompts, the visuals, the fixes, everything happens in one chat. No jumping from one window to another, and that cut my time on visuals by more t"
+  },
+  {
+   "code": "DgTj-9uI4oX",
+   "views": 1693,
+   "date": "2026-11-29",
+   "age": 1,
+   "acc": "dash.directed",
+   "mult": 9.3,
+   "url": "https://www.instagram.com/reel/DgTj-9uI4oX/"
+  },
+  {
+   "code": "DgNsJ8nvpyL",
+   "views": 1498,
+   "date": "2026-11-26",
+   "age": 4,
+   "acc": "bazouzii",
+   "mult": 9.2,
+   "url": "https://www.instagram.com/reel/DgNsJ8nvpyL/",
+   "likes": "14",
+   "comments": "2",
+   "caption": "Let\u2019s take the product page for @keepyourcadence @stephhon  from a 6/10 to an 8/10! What do you think? Comment \u201cCRO\u201d if you want an audit like this for your brand!\n\n\ud83d\udc4bHey, I\u2019m Jordan Bazouzi. I own Nu Reach Media, a Full Stack Growth Partner for 7, 8 & 9 figure E-Commerce brands.\n\nBut, I actually was a welder for 4 years before starting my entrepreneurship journey.\n\nIn the last 7 years, we\u2019ve grown from just my wife and myself, to a team of 25+ across 11 countries. And have generated over $300 million in tracked revenue for our clients.\n\nNow, we continue to push the idea of what\u2019s possible for "
+  },
+  {
+   "code": "DgSk9ePBwVq",
+   "views": 1676,
+   "date": "2026-11-28",
+   "age": 2,
+   "acc": "dash.directed",
+   "mult": 9.2,
+   "url": "https://www.instagram.com/reel/DgSk9ePBwVq/"
+  },
+  {
+   "code": "DflrBI3xPTP",
+   "views": 9254,
+   "date": "2026-11-11",
+   "age": 19,
+   "acc": "mobileeditingclub",
+   "mult": 8.9,
+   "url": "https://www.instagram.com/reel/DflrBI3xPTP/",
+   "likes": "175",
+   "comments": "0",
+   "caption": "Adobe just announced MCP integrations for Photoshop, Illustrator, Premiere and After Effects \ud83d\udc40\n\nIn simple terms, MCP connects an AI assistant to other tools. These new integrations are designed to let agents work directly inside your Adobe project files on your computer.\n\nThink taking a brief from Google Docs, working on the project in Adobe, and sharing the result in Slack, all within one connected workflow.\n\nAnd your layers, vectors and video sequences stay editable, so you can jump in and fine-tune the work yourself.\n\nAdobe previewed this at MAX, with a private beta planned for early 2027.\n"
+  },
+  {
+   "code": "Dfdr3BVo5QK",
+   "views": 22600,
+   "date": "2026-11-08",
+   "age": 22,
+   "acc": "kolton.hustles",
+   "mult": 8.9,
+   "url": "https://www.instagram.com/reel/Dfdr3BVo5QK/",
+   "likes": "305",
+   "comments": "101",
+   "caption": "Need more winning concepts for your Black Friday launch? \n\nComment ADS and I\u2019ll share my best prompts absolutely for free\ud83d\udc47"
+  },
+  {
+   "code": "DgGnkRHACU0",
+   "views": 1404,
+   "date": "2026-11-24",
+   "age": 6,
+   "acc": "bazouzii",
+   "mult": 8.7,
+   "url": "https://www.instagram.com/reel/DgGnkRHACU0/",
+   "likes": "23",
+   "comments": "2",
+   "caption": "No words honestly, \ud83e\udd23\ud83e\udd23\ud83e\udd23\ud83e\udd23 probably converts at 0.3% popeyessupplements LET ME FIX THIS FOR YOU"
+  },
+  {
+   "code": "DgDl8TIlHD3",
+   "views": 16800,
+   "date": "2026-11-22",
+   "age": 8,
+   "acc": "aiwithremy",
+   "mult": 8.7,
+   "url": "https://www.instagram.com/reel/DgDl8TIlHD3/",
+   "likes": "249",
+   "comments": "10",
+   "caption": "\"can't AI just do my facebook ads?"
+  },
+  {
+   "code": "DeKRcmisKv2",
+   "views": 99100,
+   "date": "2026-10-06",
+   "age": 55,
+   "acc": "numeri.studio",
+   "mult": 8.6,
+   "url": "https://www.instagram.com/reel/DeKRcmisKv2/",
+   "likes": "1,285",
+   "comments": "701",
+   "caption": "Comment \u201cWATCH\u201d to get full prompt in your DMs. \ud83d\udce9\n\nCreate luxury commercials ad with cinematic lighting and premium showroom environments using a single method.\n\n\ud83d\udee0\ufe0f Tool: @numeri.studio #\n\u231a\ufe0f Brand: @rolex \n\n#ai #cinematic #luxury #seedance2 ad \nAI concept created for educational purposes. Not affiliated with the featured brand"
+  },
+  {
+   "code": "DfWd4f8vzcZ",
+   "views": 28400,
+   "date": "2026-11-05",
+   "age": 25,
+   "acc": "byjoeym",
+   "mult": 8.5,
+   "url": "https://www.instagram.com/reel/DfWd4f8vzcZ/",
+   "likes": "677",
+   "comments": "568",
+   "caption": "utilising motifs + juxtaposition can take your content from mid to art directed.\n\ncomment \u2018taste\u2019 for the step by step"
+  },
+  {
+   "code": "DdXVmHCCPdO",
+   "views": 18900,
+   "date": "2026-09-16",
+   "age": 75,
+   "acc": "opheliacanvas",
+   "mult": 8.5,
+   "url": "https://www.instagram.com/reel/DdXVmHCCPdO/",
+   "likes": "193",
+   "comments": "11",
+   "caption": "comment \u201cOPHELIA\u201d and I\u2019ll send you the exact prompt structure to make these for yourself \ud83d\udc47\n\nThe models have all caught up and your videos still look AI.\nit\u2019s not the model. it\u2019s the prompt. So we are here to help you!\n\neveryone keeps writing the same lazy one-liners, so everything still comes out plastic.\n\nThe people whose stuff looks real are writing structured, shot-by-shot prompts that tell the model exactly what to do.\n\ncomment \u201cOphelia\u201d and I\u2019ll send you the exact prompt structure I use to make my videos actually look real.\n\n#seedance #seedance25 #aivideo"
+  },
+  {
+   "code": "Depxywmq2yw",
+   "views": 30500,
+   "date": "2026-10-18",
+   "age": 43,
+   "acc": "tim.techhustles",
+   "mult": 8.5,
+   "url": "https://www.instagram.com/reel/Depxywmq2yw/",
+   "likes": "364",
+   "comments": "176",
+   "caption": "Black Friday starts in October if you want your ads to actually sell \ud83d\udc40 Save this before it\u2019s too late. \ud83d\udd25Comment FRIDAY and I\u2019ll send you the tool I use to make all six of these ads in just a few minutes\ud83d\udd25"
+  },
+  {
+   "code": "Dfq2pXkPIpE",
+   "views": 28000,
+   "date": "2026-11-13",
+   "age": 17,
+   "acc": "byjoeym",
+   "mult": 8.4,
+   "url": "https://www.instagram.com/reel/Dfq2pXkPIpE/",
+   "likes": "618",
+   "comments": "250",
+   "caption": "comment \u2018ads\u2019 for all the guide to creating these with ai"
+  },
+  {
+   "code": "DgOKtrQvReN",
+   "views": 1332,
+   "date": "2026-11-26",
+   "age": 4,
+   "acc": "bazouzii",
+   "mult": 8.2,
+   "url": "https://www.instagram.com/reel/DgOKtrQvReN/",
+   "likes": "18",
+   "comments": "6",
+   "caption": "Want better email copy? Give these instructions to Claude! Comment \u201cGROWTH\u201d to get my free guides or explore working together! -\n\n\ud83d\udc4bHey, I\u2019m Jordan Bazouzi. I own Nu Reach Media, a Full Stack Growth Partner for 7, 8 & 9 figure E-Commerce brands.\n\nBut, I actually was a welder for 4 years before starting my entrepreneurship journey.\n\nIn the last 7 years, we\u2019ve grown from just my wife and myself, to a team of 25+ across 11 countries. And have generated over $300 million in tracked revenue for our clients.\n\nNow, we continue to push the idea of what\u2019s possible for e-commerce brands through marketing"
+  },
+  {
+   "code": "DgJMXAADhNr",
+   "views": 1319,
+   "date": "2026-11-25",
+   "age": 5,
+   "acc": "bazouzii",
+   "mult": 8.1,
+   "url": "https://www.instagram.com/reel/DgJMXAADhNr/",
+   "likes": "14",
+   "comments": "12",
+   "caption": "Comment CLI and I\u2019ll show you how to set this up!"
+  },
+  {
+   "code": "DaI-S4lq8y5",
+   "views": 212000,
+   "date": "2026-06-28",
+   "age": 155,
+   "acc": "bymaximade",
+   "mult": 7.9,
+   "url": "https://www.instagram.com/reel/DaI-S4lq8y5/",
+   "likes": "2,835",
+   "comments": "11K",
+   "caption": "Comment \u201c2026\u201d and I\u2019ll send you the link, the full guide, and all the keywords \ud83d\udc40\n\nThe gap between AI content that converts and pure AI slop isn\u2019t luck. It\u2019s the system behind it.\n\nMost people just hit generate and hope. That\u2019s why it looks off. The real move is controlling every step. The image has to look shot on a real phone, not rendered. The motion and the speech have to feel human, not fake.\n\nAnd the part nobody mentions: you don\u2019t need a pile of separate subscriptions to pull it off. Every top model for every purpose, sitting in one place.\n\nThat\u2019s the difference between guessing and run"
+  },
+  {
+   "code": "DgQ6w1eCooC",
+   "views": 1173,
+   "date": "2026-11-28",
+   "age": 2,
+   "acc": "bazouzii",
+   "mult": 7.2,
+   "url": "https://www.instagram.com/reel/DgQ6w1eCooC/"
+  },
+  {
+   "code": "DeZhkBzsVdY",
+   "views": 81400,
+   "date": "2026-10-12",
+   "age": 49,
+   "acc": "numeri.studio",
+   "mult": 7.1,
+   "url": "https://www.instagram.com/reel/DeZhkBzsVdY/",
+   "likes": "1,097",
+   "comments": "1,211",
+   "caption": "Comment \u201cNUMERI\u201d to get full prompt in your DMs. \ud83d\udce9\n\nCreate luxury commercials ad with cinematic lighting and premium showroom environments using a single method.\n\n\ud83d\udee0\ufe0f Tool: @numeri.studio \n\n#ai #cinematic #luxury #seedance2 #numeri \nAI concept created for educational purposes. Not affiliated with the featured brand"
+  },
+  {
+   "code": "DeMn4zasXaX",
+   "views": 80000,
+   "date": "2026-10-07",
+   "age": 54,
+   "acc": "numeri.studio",
+   "mult": 7.0,
+   "url": "https://www.instagram.com/reel/DeMn4zasXaX/",
+   "likes": "1,017",
+   "comments": "748",
+   "caption": "Comment \u201cSHOE\u201d to get full prompt in your DMs. \ud83d\udce9\n\nCreate luxury commercials ad with cinematic lighting and premium showroom environments using a single method.\n\n\ud83d\udee0\ufe0f Tool: @numeri.studio \n\n#ai #cinematic #luxury #seedance2 #numeri \nAI concept created for educational purposes. Not affiliated with the featured brand"
+  },
+  {
+   "code": "Dez6Bwwq6JL",
+   "views": 24900,
+   "date": "2026-10-22",
+   "age": 39,
+   "acc": "tim.techhustles",
+   "mult": 7.0,
+   "url": "https://www.instagram.com/reel/Dez6Bwwq6JL/",
+   "likes": "540",
+   "comments": "121",
+   "caption": "Some of these will make you mad \ud83d\udc40 Which one do you disagree with? \ud83d\udd25Comment ADS and I\u2019ll send you the tool I use to make a week of ads in minutes\ud83d\udd25"
+  },
+  {
+   "code": "DgDZkadmUDv",
+   "views": 1088,
+   "date": "2026-11-22",
+   "age": 8,
+   "acc": "bazouzii",
+   "mult": 6.7,
+   "url": "https://www.instagram.com/reel/DgDZkadmUDv/",
+   "likes": "2",
+   "comments": "0",
+   "caption": "GOOD vs BAD product pages! Anything you would change?"
+  },
+  {
+   "code": "DZIy_G5q1JD",
+   "views": 179000,
+   "date": "2026-06-03",
+   "age": 180,
+   "acc": "bymaximade",
+   "mult": 6.7,
+   "url": "https://www.instagram.com/reel/DZIy_G5q1JD/",
+   "likes": "289",
+   "comments": "723",
+   "caption": "Comment UGC and I\u2019ll send you the link and the full tutorial in your DMs \ud83d\udc40\n\nMost people scrolled past this without realizing it was AI.\n\nThat\u2019s the whole point.\n\nThe skill that mattered last year was filming, lighting, editing. Now it\u2019s knowing the workflow, and that\u2019s a gap you close in a weekend, not a career.\n\nThe brands still paying creators thousands per video aren\u2019t losing because of budget. They\u2019re losing because someone with a laptop ships ten ads before they finish briefing one.\n\nComment \u201cUGC\u201d and I\u2019ll send you the link and the full tutorial.\n\n#gptimage2 #aiworkflow #aiugc #aitools #a"
+  },
+  {
+   "code": "Df3BdgsTggx",
+   "views": 73700,
+   "date": "2026-11-17",
+   "age": 13,
+   "acc": "sega.cut",
+   "mult": 6.6,
+   "url": "https://www.instagram.com/reel/Df3BdgsTggx/",
+   "likes": "3,914",
+   "comments": "92",
+   "caption": "Comment GTA and I\u2019ll send you all prompts! \n\n#aivideo #ai #prompt #gta6 #aigta"
+  },
+  {
+   "code": "DgOgQmcS8cI",
+   "views": 677000,
+   "date": "2026-11-27",
+   "age": 3,
+   "acc": "kaye.creatives",
+   "mult": 6.3,
+   "url": "https://www.instagram.com/reel/DgOgQmcS8cI/",
+   "likes": "25K",
+   "comments": "836",
+   "caption": "Welcome to Bikini Bottom \ud83e\udebc\ud83c\udf54\nRecreate this yourself! Comment \u201cSANDY\u201d for prompts"
+  },
+  {
+   "code": "Dfc59rPsETD",
+   "views": 391000,
+   "date": "2026-11-07",
+   "age": 23,
+   "acc": "kallawaymarketing",
+   "mult": 6.1,
+   "url": "https://www.instagram.com/reel/Dfc59rPsETD/",
+   "likes": "12K",
+   "comments": "4,802",
+   "caption": "Here\u2019s how to write a hook so good it\u2019s basically unskippable.\n\nThis is called \u201cThe Desire Hook\u201d method.\n\nAnd if you do this right, it will turn viewers into buyers at a crazy rate.\n\nStep 1 is to lead with a desired outcome.\n\nMost hooks tease secret information.\n\nBut if you really want to lock someone in, you gotta start by referencing an outcome they secretly want.\n\nFor example\u2026\n\nAn info hook is something like this, \u201cHere are the 3 best algorithm hacks for Instagram\u201d\n\nThis will get views, but only from low quality viewers that will likely never buy.\n\nInstead, a desire hook is something like t"
+  },
+  {
+   "code": "DgA0xofDFUh",
+   "views": 948,
+   "date": "2026-11-21",
+   "age": 9,
+   "acc": "bazouzii",
+   "mult": 5.9,
+   "url": "https://www.instagram.com/reel/DgA0xofDFUh/",
+   "likes": "2",
+   "comments": "0",
+   "caption": "Comment RETENTION and i\u2019ll send you our retention roadmap for free"
+  },
+  {
+   "code": "DfmtTJyRijY",
+   "views": 5976,
+   "date": "2026-11-11",
+   "age": 19,
+   "acc": "mobileeditingclub",
+   "mult": 5.8,
+   "url": "https://www.instagram.com/reel/DfmtTJyRijY/",
+   "likes": "127",
+   "comments": "0",
+   "caption": "Adobe just announced MCP integrations for Photoshop, Illustrator, Premiere and After Effects \ud83d\udc40\n\nThink taking a brief from Google Docs, working on the project in Adobe, and sharing the result in Slack, all within one connected workflow.\n\nAnd your layers, vectors and video sequences stay editable, so you can jump in and fine-tune the work yourself.\n\nWhich one are you testing first? \n\n#AdobeAmbassadorsAtMAX"
+  },
+  {
+   "code": "Df8B6JYy08t",
+   "views": 18800,
+   "date": "2026-11-19",
+   "age": 11,
+   "acc": "byjoeym",
+   "mult": 5.7,
+   "url": "https://www.instagram.com/reel/Df8B6JYy08t/",
+   "likes": "339",
+   "comments": "3",
+   "caption": "1/10 vs 10/10 AI creatives"
+  },
+  {
+   "code": "Dflp0GmRZrK",
+   "views": 5956,
+   "date": "2026-11-11",
+   "age": 19,
+   "acc": "mobileeditingclub",
+   "mult": 5.7,
+   "url": "https://www.instagram.com/reel/Dflp0GmRZrK/",
+   "likes": "132",
+   "comments": "0",
+   "caption": "Adobe just announced MCP integrations for Photoshop, Illustrator, Premiere and After Effects \ud83d\udc40\n\nIn simple terms, MCP connects an AI assistant to other tools. These new integrations are designed to let agents work directly inside your Adobe project files on your computer.\n\nFor example taking a brief from Google Docs, working on the project in Adobe, and sharing the result in Slack, all within one connected workflow.\n\nAnd your layers, vectors and video sequences stay editable, so you can jump in and fine-tune the work yourself.\n\nAdobe previewed this at MAX, with a private beta planned for early "
+  },
+  {
+   "code": "DgCqHA7PRoF",
+   "views": 64000,
+   "date": "2026-11-22",
+   "age": 8,
+   "acc": "sega.cut",
+   "mult": 5.7,
+   "url": "https://www.instagram.com/reel/DgCqHA7PRoF/",
+   "likes": "3,392",
+   "comments": "198",
+   "caption": "Comment GTA and get all prompts! \n\n#aivideo #ai #prompt #gta6 #aigta"
+  },
+  {
+   "code": "DgANPSQvnQQ",
+   "views": 62700,
+   "date": "2026-11-21",
+   "age": 9,
+   "acc": "sega.cut",
+   "mult": 5.6,
+   "url": "https://www.instagram.com/reel/DgANPSQvnQQ/",
+   "likes": "2,671",
+   "comments": "699",
+   "caption": "Comment 65 and I\u2019ll send you the link + my full breakdown \ud83d\udc47\n\nHe generated himself 20 times in 1080p and still came out as a blurry draft \ud83e\udee0\nHere\u2019s how pros do it: drafts in 480p, pick the one take, then hit Generate in 1080p. Same take, full quality. One expensive generation instead of twenty.\n\nBlack Friday on @higgsfield.ai, one day left: up to 65% off, and the annual plan comes with GTA VI for free \ud83c\udfae\n\n#HiggsfieldCreator #Higgsfield #BlackFriday #AIvideo #Seedance"
+  },
+  {
+   "code": "Df1CLbphNo_",
+   "views": 5251,
+   "date": "2026-11-17",
+   "age": 13,
+   "acc": "mobileeditingclub",
+   "mult": 5.1,
+   "url": "https://www.instagram.com/reel/Df1CLbphNo_/",
+   "likes": "58",
+   "comments": "137",
+   "caption": "\u27a1\ufe0f Comment \u201cproperty\u201d to get the workflow for free\n\nTurn property images into a website visitors can explore. Select an apartment, fly towards it, look around the interior, navigate between spaces and preview different lighting.\n\nHere\u2019s how the workflow runs:\n\n\u2192 Define the experience: decide what visitors should be able to explore and how they\u2019ll move through the property.\n\n\u2192 Map the property: bring together your exterior images, apartment references, floor plan and brand guidelines.\n\n\u2192 Generate the views: connect an MCP to create matching close-ups, interior panoramas and lighting variations."
+  },
+  {
+   "code": "DdSKUlxSO4f",
+   "views": 11000,
+   "date": "2026-09-14",
+   "age": 77,
+   "acc": "opheliacanvas",
+   "mult": 5.0,
+   "url": "https://www.instagram.com/reel/DdSKUlxSO4f/",
+   "likes": "94",
+   "comments": "10",
+   "caption": "comment \u201cOPHELIA\u201d and I\u2019ll send you the exact prompt structure to make these for yourself \ud83d\udc47\n\nThe models have all caught up and your videos still look AI.\nit\u2019s not the model. it\u2019s the prompt. So we are here to help you!\n\neveryone keeps writing the same lazy one-liners, so everything still comes out plastic.\n\nThe people whose stuff looks real are writing structured, shot-by-shot prompts that tell the model exactly what to do.\n\ncomment \u201cOphelia\u201d and I\u2019ll send you the exact prompt structure I use to make my videos actually look real.\n\n#seedance #seedance25 #aivideo"
+  },
+  {
+   "code": "Df9EXUSvVTN",
+   "views": 16300,
+   "date": "2026-11-20",
+   "age": 10,
+   "acc": "byjoeym",
+   "mult": 4.9,
+   "url": "https://www.instagram.com/reel/Df9EXUSvVTN/",
+   "likes": "42",
+   "comments": "2",
+   "caption": "If you\u2019re a solo business owner you might\u2019ve heard your best ideas come from your customers\u2026 until now that meant a lot of manual work and note-taking. Tasks in Gemini takes that off your plate @GoogleGemini #GooglePartner #ad\n\nSequences shortened. Availability varies. Subscription required for higher usage. Supervise closely, interrupt when needed. 18+"
+  },
+  {
+   "code": "DcOj6hJKzpy",
+   "views": 131000,
+   "date": "2026-08-19",
+   "age": 103,
+   "acc": "bymaximade",
+   "mult": 4.9,
+   "url": "https://www.instagram.com/reel/DcOj6hJKzpy/",
+   "likes": "2,000",
+   "comments": "295",
+   "caption": "Perfect imperfections is what it\u2019s called. Just describe what goes wrong when someone hits record on their phone. \ud83e\udd33\n\nOf course there\u2019s a lot more of those in technical terms inside the prompts, like sun hitting the lens, aggressive smartphone HDR fighting itself, lifted grey noisy shadows, harsh local contrast. But I only mention a couple of simple ones so you can see what I\u2019m talking about, and it\u2019s a good stepping stone. Just screenshot the prompts in the video and learn from those...\n\nAnd it\u2019s the best time to start experimenting and learning, because right now you can start for just $1. Ma"
+  },
+  {
+   "code": "Dfmtt0XRnMD",
+   "views": 5018,
+   "date": "2026-11-11",
+   "age": 19,
+   "acc": "mobileeditingclub",
+   "mult": 4.8,
+   "url": "https://www.instagram.com/reel/Dfmtt0XRnMD/",
+   "likes": "104",
+   "comments": "0",
+   "caption": "Adobe just announced MCP integrations for Photoshop, Illustrator, Premiere and After Effects!!\n\nThese new integrations are designed to let Claude work directly inside your Adobe project files on your computer.\n\nAnd your layers, vectors and video sequences stay editable, so you can jump in and fine-tune the work yourself.\n\n#AdobeAmbassadorsAtMAX"
+  },
+  {
+   "code": "Dflqz_DR4s_",
+   "views": 4963,
+   "date": "2026-11-11",
+   "age": 19,
+   "acc": "mobileeditingclub",
+   "mult": 4.8,
+   "url": "https://www.instagram.com/reel/Dflqz_DR4s_/",
+   "likes": "97",
+   "comments": "0",
+   "caption": "Adobe just announced MCP integrations for Photoshop, Illustrator, Premiere and After Effects \ud83d\udc40\n\nIn simple terms, MCP connects an AI assistant to other tools. These new integrations are designed to let agents work directly inside your Adobe project files on your computer.\n\nThink taking a brief from Google Docs, working on the project in Adobe, and sharing the result in Slack, all within one connected workflow.\n\nAnd your layers, vectors and video sequences stay editable, so you can jump in and fine-tune the work yourself.\n\nAdobe previewed this at MAX, with a private beta planned for early 2027.\n"
+  },
+  {
+   "code": "DceI_1tqNA7",
+   "views": 115000,
+   "date": "2026-08-25",
+   "age": 97,
+   "acc": "bymaximade",
+   "mult": 4.3,
+   "url": "https://www.instagram.com/reel/DceI_1tqNA7/",
+   "likes": "3,197",
+   "comments": "3,848",
+   "caption": "Most AI characters have a certain \u201clook\u201d everyone\u2019s starting to spot as AI. \ud83d\udc40\n\nOne big reason: the mouth says the words but the face never reacts to them. It smiles because it was told to, not because it means it.\n\nThe way I solve this is by describing a whole chain as one connected moment. Expression, tone, gaze, and the specific movement behind every action. \ud83d\udde3\ufe0f\n\nFor example: as she says \u201c...\u201d, she glances briefly to the right like she\u2019s reaching for the word she\u2019s about to say, her pupils widen, her voice slows for a second and drops a little deeper, she brushes the hair away from her face, "
+  },
+  {
+   "code": "DfoeEUJhVC_",
+   "views": 13900,
+   "date": "2026-11-12",
+   "age": 18,
+   "acc": "byjoeym",
+   "mult": 4.2,
+   "url": "https://www.instagram.com/reel/DfoeEUJhVC_/",
+   "likes": "219",
+   "comments": "365",
+   "caption": "too many founders are starting from templates instead of already proven formats for shopify landing pages.\n\nthis is the same idea as taking inspiration from competitor ads - don\u2019t rip them straight to your store one-for-one.\n\nI\u2019ve tested just about every workflow out there for creating product pages with AI and paper\u2019s snapshot is the best to date (I\u2019m not being paid to say this either).\n\nshopify\u2019s new canvas feature is a close second, but ask it to use competitor sites as a reference (or generate entirely new designs) and it falls short.\n\n comment \u2018shopify\u2019 for the demo"
+  },
+  {
+   "code": "Dfz2UfnNAQU",
+   "views": 48400,
+   "date": "2026-11-16",
+   "age": 14,
+   "acc": "numeri.studio",
+   "mult": 4.2,
+   "url": "https://www.instagram.com/reel/Dfz2UfnNAQU/",
+   "likes": "505",
+   "comments": "211",
+   "caption": "Comment \u201cGO\u201d to get this exact video with your brand. \ud83d\udce9\n\nCreate luxury sofa commercials with cinematic lighting and premium interior environments using a single method.\n\n\ud83d\udee0\ufe0f Tool: @numeri.studio\n\n#ai #homedecor #design #furniture #sofa \nAI concept created for educational purposes. Not affiliated with the featured brand"
+  },
+  {
+   "code": "DfTkA35xqjt",
+   "views": 10000,
+   "date": "2026-11-04",
+   "age": 26,
+   "acc": "kolton.hustles",
+   "mult": 4.0,
+   "url": "https://www.instagram.com/reel/DfTkA35xqjt/",
+   "likes": "184",
+   "comments": "60",
+   "caption": "Want to make better ads without spending hours figuring out what to create? \n\nComment ADS and I\u2019ll send you free access to my static ad prompts library. It\u2019s packed with ideas you can actually use for your next ad launch"
+  },
+  {
+   "code": "DfYSXJCokbI",
+   "views": 9829,
+   "date": "2026-11-06",
+   "age": 24,
+   "acc": "kolton.hustles",
+   "mult": 3.9,
+   "url": "https://www.instagram.com/reel/DfYSXJCokbI/",
+   "likes": "145",
+   "comments": "32",
+   "caption": "Don\u2019t know what creatives to run for Black Friday? Comment ADS and I\u2019ll send you my prompts library absolutely for free"
+  },
+  {
+   "code": "DfPXiP0RhNl",
+   "views": 249000,
+   "date": "2026-11-02",
+   "age": 28,
+   "acc": "kallawaymarketing",
+   "mult": 3.9,
+   "url": "https://www.instagram.com/reel/DfPXiP0RhNl/",
+   "likes": "6,468",
+   "comments": "17K",
+   "caption": "This is the best database in the world for short-form video references.\n\nThere are over 100 different collections across format types, visual hooks, editing styles and signature series.\n\nWithin each collection, there are tons of examples from the top creators across all niches.\n\nSo this has been handcurated as one of the best visual reference libraries on the internet.\n\nInside of any Collection, you can click into each video, get the full transcript, as well a deep analysis on the topic, format hook and more.\n\nIf you want to get more exposure to the top video examples that are crushing right n"
+  },
+  {
+   "code": "Df8KoDiomsR",
+   "views": 412000,
+   "date": "2026-11-19",
+   "age": 11,
+   "acc": "kaye.creatives",
+   "mult": 3.8,
+   "url": "https://www.instagram.com/reel/Df8KoDiomsR/",
+   "likes": "20K",
+   "comments": "1,117",
+   "caption": "WASUUUP GTA 6 IS OUT\ud83c\udf34 \nComment \u201cdance\u201d for prompts and guide \ud83d\udc8c"
+  },
+  {
+   "code": "Dej3QVUqPqP",
+   "views": 100000,
+   "date": "2026-10-16",
+   "age": 45,
+   "acc": "bymaximade",
+   "mult": 3.7,
+   "url": "https://www.instagram.com/reel/Dej3QVUqPqP/",
+   "likes": "2,415",
+   "comments": "4,774",
+   "caption": "Comment \u201cAI\u201d and I\u2019ll send you my 100% free realism blueprint \ud83d\udcd5\n\nShort dramas are one of the most popular formats on social media right now, and with the right workflow and prompts you can make them feel like a real production, with no set, no crew and no actors.\n\nThat\u2019s exactly what I wanted to test with this one. I made the whole video inside @arcads_ai, all four characters included, and everything that makes it look this real is in the blueprint.\n\nSo if you want to make realistic videos like this, all you have to do is comment \u201cAI\u201d.\n\n#arcads #aivideo #shortdrama #aiugc #aitools"
+  },
+  {
+   "code": "DgQh-ILoDhe",
+   "views": 395000,
+   "date": "2026-11-27",
+   "age": 3,
+   "acc": "kaye.creatives",
+   "mult": 3.7,
+   "url": "https://www.instagram.com/reel/DgQh-ILoDhe/",
+   "likes": "5,238",
+   "comments": "621",
+   "caption": "Hey guys, if you missed the 75% off from my live stream, this is your LAST chance \ud83d\udea8\nComment \u201cSPECIAL\u201d for the link \ud83d\udd17 \n\nHiggsfield\u2019s Black Friday sale ends TODAY: up to 75% OFF their plans, plus a Secret Plan with 20,000 credits a month (240,000 for the year), which for most of us is practically unlimited images and videos \ud83c\udfac\n\nIf you\u2019ve been wanting to start with Gen AI but thought it was too pricey, this is the moment \ud83d\udc9b\n\n\ud83d\udc47\nComment SPECIAL for the link \ud83d\udd17 \nIt ends TONIGHT \u23f0"
+  },
+  {
+   "code": "DfIQivEIE9p",
+   "views": 9131,
+   "date": "2026-10-30",
+   "age": 31,
+   "acc": "kolton.hustles",
+   "mult": 3.6,
+   "url": "https://www.instagram.com/reel/DfIQivEIE9p/",
+   "likes": "170",
+   "comments": "13",
+   "caption": "Comment ADS and I\u2019ll send you the tool I use to make a week of ads in minutes"
+  },
+  {
+   "code": "Df5nRqziJK4",
+   "views": 6890,
+   "date": "2026-11-18",
+   "age": 12,
+   "acc": "aiwithremy",
+   "mult": 3.6,
+   "url": "https://www.instagram.com/reel/Df5nRqziJK4/",
+   "likes": "53",
+   "comments": "2",
+   "caption": "the AI setup era is over"
+  },
+  {
+   "code": "DepDLygKLr1",
+   "views": 94800,
+   "date": "2026-10-18",
+   "age": 43,
+   "acc": "bymaximade",
+   "mult": 3.5,
+   "url": "https://www.instagram.com/reel/DepDLygKLr1/",
+   "likes": "2,174",
+   "comments": "412",
+   "caption": "Comment \"AI\" for the PROMPT + 1,000 FREE credits \ud83d\udc40\n\nTesla Roadster in everyday scenes, made with @arcads_ai\n\n#tesla #teslaroadster #roadster"
+  },
+  {
+   "code": "DfmuSfpxHFE",
+   "views": 3555,
+   "date": "2026-11-11",
+   "age": 19,
+   "acc": "mobileeditingclub",
+   "mult": 3.4,
+   "url": "https://www.instagram.com/reel/DfmuSfpxHFE/",
+   "likes": "69",
+   "comments": "0",
+   "caption": "Adobe just announced MCP integrations for Photoshop, Illustrator, Premiere and After Effects \ud83d\udc40\n\nChatGPT can then work directly in your adobe projects.\nAnd your layers, vectors and video sequences stay editable, so you can jump in and fine-tune the work yourself.\n\n#AdobeAmbassadorsAtMAX"
+  },
+  {
+   "code": "Df2_VB4pEYS",
+   "views": 10700,
+   "date": "2026-11-17",
+   "age": 13,
+   "acc": "byjoeym",
+   "mult": 3.2,
+   "url": "https://www.instagram.com/reel/Df2_VB4pEYS/",
+   "likes": "223",
+   "comments": "42",
+   "caption": "drop \u2018ads\u2019 below for the full list and guide to creating these with AI"
+  },
+  {
+   "code": "DfX3M6RKjna",
+   "views": 11400,
+   "date": "2026-11-05",
+   "age": 25,
+   "acc": "tim.techhustles",
+   "mult": 3.2,
+   "url": "https://www.instagram.com/reel/DfX3M6RKjna/",
+   "likes": "174",
+   "comments": "109",
+   "caption": "\ud83d\udd25Drop ZEELY and I\u2019ll send you a link to create all of these with Zeely for just $1\ud83d\udd25"
+  },
+  {
+   "code": "Df6qU6Kvlys",
+   "views": 10200,
+   "date": "2026-11-19",
+   "age": 11,
+   "acc": "byjoeym",
+   "mult": 3.1,
+   "url": "https://www.instagram.com/reel/Df6qU6Kvlys/",
+   "likes": "167",
+   "comments": "6",
+   "caption": "the start of a new series\n\nseriously though, chinese & south korean brands are pushing boundaries"
+  },
+  {
+   "code": "DdXVm_iiEJn",
+   "views": 6965,
+   "date": "2026-09-16",
+   "age": 75,
+   "acc": "opheliacanvas",
+   "mult": 3.1,
+   "url": "https://www.instagram.com/reel/DdXVm_iiEJn/",
+   "likes": "65",
+   "comments": "2",
+   "caption": "comment \u201cOPHELIA\u201d and I\u2019ll send you the exact prompt structure to make these for yourself \ud83d\udc47\n\nThe models have all caught up and your videos still look AI.\nit\u2019s not the model. it\u2019s the prompt. So we are here to help you!\n\neveryone keeps writing the same lazy one-liners, so everything still comes out plastic.\n\nThe people whose stuff looks real are writing structured, shot-by-shot prompts that tell the model exactly what to do.\n\ncomment \u201cOphelia\u201d and I\u2019ll send you the exact prompt structure I use to make my videos actually look real.\n\n#seedance #seedance25 #aivideo"
+  },
+  {
+   "code": "DfzlY0XMeeN",
+   "views": 196000,
+   "date": "2026-11-16",
+   "age": 14,
+   "acc": "kallawaymarketing",
+   "mult": 3.1,
+   "url": "https://www.instagram.com/reel/DfzlY0XMeeN/",
+   "likes": "5,860",
+   "comments": "5,653",
+   "caption": "This is the ultimate scriptwriting format for short-form content\n\nIf you don\u2019t know how to write your scripts, just follow this.\u00a0\n\nIt works for every niche, every type of content, it\u2019ll give you views, followers and leads.\n\nI\u2019ve literally done billions of views off this one scriptwriting structure alone.\n\nNow to help you with this, comment \u201cscript\u201d and I\u2019ll send you a doc breaking down the 3-5 most important writing tactics for each of these sections to make sure they actually hold attention.\n\nFollow @kallawaymarketing to learn how to grow faster on social media \n\nComment \u201c22\u201d to work with me "
+  },
+  {
+   "code": "DgBruTsSA88",
+   "views": 322000,
+   "date": "2026-11-22",
+   "age": 8,
+   "acc": "kaye.creatives",
+   "mult": 3.0,
+   "url": "https://www.instagram.com/reel/DgBruTsSA88/",
+   "likes": "6,093",
+   "comments": "416",
+   "caption": "Would you be able to catch me? \ud83d\udc40 \nComment \u201cclaw\u201d for prompts and guide \ud83e\ude77\n\n*2 days left \u23f3*\n\n1.1M followers in 6 months, 1B+ views, and over 2,000 of you told me what you want to learn. So this Monday I\u2019m showing you everything.\n\n*Monday, November 23 at 1 PM ET, I\u2019m going live for my first masterclass.*\n\nI\u2019ll show you how I make cinematic AI videos with a real face, step by step, live on screen. And how to turn them into followers and clients.\n\nThere\u2019s no replay, so make sure you\u2019re there. See you in 2 days \ud83d\udc97\nComment CLAW to join\ud83e\ude77"
+  },
+  {
+   "code": "DdSKVB-SlD9",
+   "views": 6533,
+   "date": "2026-09-14",
+   "age": 77,
+   "acc": "opheliacanvas",
+   "mult": 3.0,
+   "url": "https://www.instagram.com/reel/DdSKVB-SlD9/",
+   "likes": "64",
+   "comments": "7",
+   "caption": "comment \u201cOPHELIA\u201d and I\u2019ll send you the exact prompt structure to make these for yourself \ud83d\udc47\n\nThe models have all caught up and your videos still look AI.\nit\u2019s not the model. it\u2019s the prompt. So we are here to help you!\n\neveryone keeps writing the same lazy one-liners, so everything still comes out plastic.\n\nThe people whose stuff looks real are writing structured, shot-by-shot prompts that tell the model exactly what to do.\n\ncomment \u201cOphelia\u201d and I\u2019ll send you the exact prompt structure I use to make my videos actually look real.\n\n#seedance #seedance25 #aivideo"
+  },
+  {
+   "code": "Dfdr631o9SO",
+   "views": 7632,
+   "date": "2026-11-08",
+   "age": 22,
+   "acc": "kolton.hustles",
+   "mult": 3.0,
+   "url": "https://www.instagram.com/reel/Dfdr631o9SO/",
+   "likes": "123",
+   "comments": "74",
+   "caption": "Your Black Friday ads deserve more than boring creatives. Comment ADS to get my free static ad prompts \ud83d\udc47"
+  },
+  {
+   "code": "DfUhxJqxLxP",
+   "views": 195000,
+   "date": "2026-11-04",
+   "age": 26,
+   "acc": "kallawaymarketing",
+   "mult": 3.0,
+   "url": "https://www.instagram.com/reel/DfUhxJqxLxP/",
+   "likes": "6,106",
+   "comments": "8,346",
+   "caption": "Storytelling content, like these, is outperforming everything else.\n\nSo here\u2019s the easiest framework for how to tell viral stories.\n\nFirst, pick a story type that actually works.\n\nI\u2019ve analyzed thousands of videos, these are the best performing.\n\nJust pick one of these, and you\u2019ll be set.\n\nSecond, choosing a matching story structure.\n\nThis is how you actually write the script to make your story way more interesting.\n\nThe reason your stories are falling flat is because you\u2019re not using proven story logic.\n\nSo to help you, I\u2019ve built out templates for every single story type you could want, thes"
+  },
+  {
+   "code": "DfDejJ3K-pg",
+   "views": 10500,
+   "date": "2026-10-28",
+   "age": 33,
+   "acc": "tim.techhustles",
+   "mult": 2.9,
+   "url": "https://www.instagram.com/reel/DfDejJ3K-pg/",
+   "likes": "151",
+   "comments": "89",
+   "caption": "I found the cheat code for spying on brands\u2019 BEST ads \ud83d\udc40 Then I recreate them in batches instead of starting from scratch.\nComment \u201cADS\u201d and I\u2019ll send you the link to 50+ prompts for ads that actually sell \ud83d\udd25"
+  },
+  {
+   "code": "DgJoQL2BlwV",
+   "views": 187000,
+   "date": "2026-11-25",
+   "age": 5,
+   "acc": "kallawaymarketing",
+   "mult": 2.9,
+   "url": "https://www.instagram.com/reel/DgJoQL2BlwV/"
+  },
+  {
+   "code": "DgTfl6yB_GX",
+   "views": 442,
+   "date": "2026-11-29",
+   "age": 1,
+   "acc": "bazouzii",
+   "mult": 2.7,
+   "url": "https://www.instagram.com/reel/DgTfl6yB_GX/"
+  },
+  {
+   "code": "DgNsv_QhQiZ",
+   "views": 430,
+   "date": "2026-11-26",
+   "age": 4,
+   "acc": "bazouzii",
+   "mult": 2.7,
+   "url": "https://www.instagram.com/reel/DgNsv_QhQiZ/"
+  },
+  {
+   "code": "DfzrgMXM-eu",
+   "views": 29500,
+   "date": "2026-11-16",
+   "age": 14,
+   "acc": "sega.cut",
+   "mult": 2.6,
+   "url": "https://www.instagram.com/reel/DfzrgMXM-eu/"
+  },
+  {
+   "code": "Df25P4TTowH",
+   "views": 7965,
+   "date": "2026-11-17",
+   "age": 13,
+   "acc": "byjoeym",
+   "mult": 2.4,
+   "url": "https://www.instagram.com/reel/Df25P4TTowH/"
+  },
+  {
+   "code": "DfA-sdxq1Rv",
+   "views": 8532,
+   "date": "2026-10-27",
+   "age": 34,
+   "acc": "tim.techhustles",
+   "mult": 2.4,
+   "url": "https://www.instagram.com/reel/DfA-sdxq1Rv/"
+  },
+  {
+   "code": "DgTG4OphuOF",
+   "views": 420,
+   "date": "2026-11-28",
+   "age": 2,
+   "acc": "dash.directed",
+   "mult": 2.3,
+   "url": "https://www.instagram.com/reel/DgTG4OphuOF/"
+  },
+  {
+   "code": "DeyLRXdx-L4",
+   "views": 5697,
+   "date": "2026-10-22",
+   "age": 39,
+   "acc": "kolton.hustles",
+   "mult": 2.3,
+   "url": "https://www.instagram.com/reel/DeyLRXdx-L4/"
+  },
+  {
+   "code": "DfWJaYgvlI9",
+   "views": 7369,
+   "date": "2026-11-05",
+   "age": 25,
+   "acc": "byjoeym",
+   "mult": 2.2,
+   "url": "https://www.instagram.com/reel/DfWJaYgvlI9/"
+  },
+  {
+   "code": "DfN6UEfuvQZ",
+   "views": 141000,
+   "date": "2026-11-01",
+   "age": 29,
+   "acc": "kallawaymarketing",
+   "mult": 2.2,
+   "url": "https://www.instagram.com/reel/DfN6UEfuvQZ/"
+  },
+  {
+   "code": "DfZmV6px5n3",
+   "views": 136000,
+   "date": "2026-11-06",
+   "age": 24,
+   "acc": "kallawaymarketing",
+   "mult": 2.1,
+   "url": "https://www.instagram.com/reel/DfZmV6px5n3/"
+  },
+  {
+   "code": "Del3c_zNMz3",
+   "views": 22700,
+   "date": "2026-10-17",
+   "age": 44,
+   "acc": "numeri.studio",
+   "mult": 2.0,
+   "url": "https://www.instagram.com/reel/Del3c_zNMz3/"
+  },
+  {
+   "code": "Df0U1nHoAdc",
+   "views": 214000,
+   "date": "2026-11-16",
+   "age": 14,
+   "acc": "kaye.creatives",
+   "mult": 2.0,
+   "url": "https://www.instagram.com/reel/Df0U1nHoAdc/"
+  },
+  {
+   "code": "DgSlunZuSri",
+   "views": 373,
+   "date": "2026-11-28",
+   "age": 2,
+   "acc": "dash.directed",
+   "mult": 2.0,
+   "url": "https://www.instagram.com/reel/DgSlunZuSri/"
+  },
+  {
+   "code": "DgJHw0UutFF",
+   "views": 356,
+   "date": "2026-11-24",
+   "age": 6,
+   "acc": "dash.directed",
+   "mult": 2.0,
+   "url": "https://www.instagram.com/reel/DgJHw0UutFF/"
+  },
+  {
+   "code": "DfyJ1Z6po7i",
+   "views": 6440,
+   "date": "2026-11-16",
+   "age": 14,
+   "acc": "byjoeym",
+   "mult": 1.9,
+   "url": "https://www.instagram.com/reel/DfyJ1Z6po7i/"
+  },
+  {
+   "code": "DeRXd3bsqFE",
+   "views": 21500,
+   "date": "2026-10-09",
+   "age": 52,
+   "acc": "numeri.studio",
+   "mult": 1.9,
+   "url": "https://www.instagram.com/reel/DeRXd3bsqFE/"
+  },
+  {
+   "code": "DfR434rRxcI",
+   "views": 121000,
+   "date": "2026-11-03",
+   "age": 27,
+   "acc": "kallawaymarketing",
+   "mult": 1.9,
+   "url": "https://www.instagram.com/reel/DfR434rRxcI/"
+  },
+  {
+   "code": "DfLKnVFqQ3X",
+   "views": 6560,
+   "date": "2026-10-31",
+   "age": 30,
+   "acc": "tim.techhustles",
+   "mult": 1.8,
+   "url": "https://www.instagram.com/reel/DfLKnVFqQ3X/"
+  },
+  {
+   "code": "Dekmc2lKtHj",
+   "views": 6306,
+   "date": "2026-10-16",
+   "age": 45,
+   "acc": "tim.techhustles",
+   "mult": 1.8,
+   "url": "https://www.instagram.com/reel/Dekmc2lKtHj/"
+  },
+  {
+   "code": "DftWgXavBZ4",
+   "views": 5570,
+   "date": "2026-11-14",
+   "age": 16,
+   "acc": "byjoeym",
+   "mult": 1.7,
+   "url": "https://www.instagram.com/reel/DftWgXavBZ4/"
+  },
+  {
+   "code": "Df5oNhxIj30",
+   "views": 179000,
+   "date": "2026-11-18",
+   "age": 12,
+   "acc": "kaye.creatives",
+   "mult": 1.7,
+   "url": "https://www.instagram.com/reel/Df5oNhxIj30/"
+  },
+  {
+   "code": "Df0Vuc7zPGw",
+   "views": 19200,
+   "date": "2026-11-16",
+   "age": 14,
+   "acc": "sega.cut",
+   "mult": 1.7,
+   "url": "https://www.instagram.com/reel/Df0Vuc7zPGw/"
+  },
+  {
+   "code": "De74HB6K4Jh",
+   "views": 6064,
+   "date": "2026-10-25",
+   "age": 36,
+   "acc": "tim.techhustles",
+   "mult": 1.7,
+   "url": "https://www.instagram.com/reel/De74HB6K4Jh/"
+  },
+  {
+   "code": "Deu5LwRK8b0",
+   "views": 6231,
+   "date": "2026-10-20",
+   "age": 41,
+   "acc": "tim.techhustles",
+   "mult": 1.7,
+   "url": "https://www.instagram.com/reel/Deu5LwRK8b0/"
+  },
+  {
+   "code": "DgGKxKNjTWD",
+   "views": 3296,
+   "date": "2026-11-23",
+   "age": 7,
+   "acc": "aiwithremy",
+   "mult": 1.7,
+   "url": "https://www.instagram.com/reel/DgGKxKNjTWD/"
+  },
+  {
+   "code": "DgD6kCaATrR",
+   "views": 3285,
+   "date": "2026-11-22",
+   "age": 8,
+   "acc": "aiwithremy",
+   "mult": 1.7,
+   "url": "https://www.instagram.com/reel/DgD6kCaATrR/"
+  },
+  {
+   "code": "Df8a3wXD82K",
+   "views": 3310,
+   "date": "2026-11-20",
+   "age": 10,
+   "acc": "aiwithremy",
+   "mult": 1.7,
+   "url": "https://www.instagram.com/reel/Df8a3wXD82K/",
+   "likes": "75",
+   "comments": "2",
+   "caption": "AI is only as smart as you are"
+  },
+  {
+   "code": "DeCRyqFsyJC",
+   "views": 18700,
+   "date": "2026-10-03",
+   "age": 58,
+   "acc": "numeri.studio",
+   "mult": 1.6,
+   "url": "https://www.instagram.com/reel/DeCRyqFsyJC/"
+  },
+  {
+   "code": "Df4rQ4IM-S1",
+   "views": 104000,
+   "date": "2026-11-18",
+   "age": 12,
+   "acc": "kallawaymarketing",
+   "mult": 1.6,
+   "url": "https://www.instagram.com/reel/Df4rQ4IM-S1/"
+  },
+  {
+   "code": "DgW1gkpJgHZ",
+   "views": 5040,
+   "date": "2026-11-30",
+   "age": 0,
+   "acc": "byjoeym",
+   "mult": 1.5,
+   "url": "https://www.instagram.com/reel/DgW1gkpJgHZ/"
+  },
+  {
+   "code": "DfhqxCvs-IO",
+   "views": 17600,
+   "date": "2026-11-09",
+   "age": 21,
+   "acc": "numeri.studio",
+   "mult": 1.5,
+   "url": "https://www.instagram.com/reel/DfhqxCvs-IO/"
+  },
+  {
+   "code": "DgBk2ZGSt_7",
+   "views": 167000,
+   "date": "2026-11-22",
+   "age": 8,
+   "acc": "kaye.creatives",
+   "mult": 1.5,
+   "url": "https://www.instagram.com/reel/DgBk2ZGSt_7/"
+  },
+  {
+   "code": "DgIRNA7vDH2",
+   "views": 16200,
+   "date": "2026-11-24",
+   "age": 6,
+   "acc": "sega.cut",
+   "mult": 1.5,
+   "url": "https://www.instagram.com/reel/DgIRNA7vDH2/"
+  },
+  {
+   "code": "DfOWUP8RqKA",
+   "views": 3858,
+   "date": "2026-11-02",
+   "age": 28,
+   "acc": "kolton.hustles",
+   "mult": 1.5,
+   "url": "https://www.instagram.com/reel/DfOWUP8RqKA/"
+  },
+  {
+   "code": "DfIp6MOKfP6",
+   "views": 5372,
+   "date": "2026-10-30",
+   "age": 31,
+   "acc": "tim.techhustles",
+   "mult": 1.5,
+   "url": "https://www.instagram.com/reel/DfIp6MOKfP6/"
+  },
+  {
+   "code": "Df5YjndlM1b",
+   "views": 2818,
+   "date": "2026-11-18",
+   "age": 12,
+   "acc": "aiwithremy",
+   "mult": 1.5,
+   "url": "https://www.instagram.com/reel/Df5YjndlM1b/"
+  },
+  {
+   "code": "Df5WfcHzBFF",
+   "views": 2960,
+   "date": "2026-11-18",
+   "age": 12,
+   "acc": "aiwithremy",
+   "mult": 1.5,
+   "url": "https://www.instagram.com/reel/Df5WfcHzBFF/"
+  },
+  {
+   "code": "DgKinGtMJz-",
+   "views": 16100,
+   "date": "2026-11-25",
+   "age": 5,
+   "acc": "sega.cut",
+   "mult": 1.4,
+   "url": "https://www.instagram.com/reel/DgKinGtMJz-/"
+  },
+  {
+   "code": "Df77XgvvIU2",
+   "views": 16100,
+   "date": "2026-11-19",
+   "age": 11,
+   "acc": "sega.cut",
+   "mult": 1.4,
+   "url": "https://www.instagram.com/reel/Df77XgvvIU2/"
+  },
+  {
+   "code": "DdPkNbey2SI",
+   "views": 3183,
+   "date": "2026-09-13",
+   "age": 78,
+   "acc": "opheliacanvas",
+   "mult": 1.4,
+   "url": "https://www.instagram.com/reel/DdPkNbey2SI/"
+  },
+  {
+   "code": "Df4vBWaNeuZ",
+   "views": 15000,
+   "date": "2026-11-18",
+   "age": 12,
+   "acc": "numeri.studio",
+   "mult": 1.3,
+   "url": "https://www.instagram.com/reel/Df4vBWaNeuZ/"
+  },
+  {
+   "code": "DfFGXycNdrk",
+   "views": 14500,
+   "date": "2026-10-29",
+   "age": 32,
+   "acc": "numeri.studio",
+   "mult": 1.3,
+   "url": "https://www.instagram.com/reel/DfFGXycNdrk/"
+  },
+  {
+   "code": "DehLPi9KPRZ",
+   "views": 33700,
+   "date": "2026-10-15",
+   "age": 46,
+   "acc": "bymaximade",
+   "mult": 1.3,
+   "url": "https://www.instagram.com/reel/DehLPi9KPRZ/"
+  },
+  {
+   "code": "DZkuH6tqCZy",
+   "views": 34800,
+   "date": "2026-06-14",
+   "age": 169,
+   "acc": "bymaximade",
+   "mult": 1.3,
+   "url": "https://www.instagram.com/reel/DZkuH6tqCZy/"
+  },
+  {
+   "code": "De5LMoFKAmR",
+   "views": 4685,
+   "date": "2026-10-24",
+   "age": 37,
+   "acc": "tim.techhustles",
+   "mult": 1.3,
+   "url": "https://www.instagram.com/reel/De5LMoFKAmR/"
+  },
+  {
+   "code": "DgF2QapAvEP",
+   "views": 2432,
+   "date": "2026-11-23",
+   "age": 7,
+   "acc": "aiwithremy",
+   "mult": 1.3,
+   "url": "https://www.instagram.com/reel/DgF2QapAvEP/"
+  },
+  {
+   "code": "DgEPIp9Ckxp",
+   "views": 2493,
+   "date": "2026-11-23",
+   "age": 7,
+   "acc": "aiwithremy",
+   "mult": 1.3,
+   "url": "https://www.instagram.com/reel/DgEPIp9Ckxp/"
+  },
+  {
+   "code": "Df58LheigW5",
+   "views": 2599,
+   "date": "2026-11-19",
+   "age": 11,
+   "acc": "aiwithremy",
+   "mult": 1.3,
+   "url": "https://www.instagram.com/reel/Df58LheigW5/"
+  },
+  {
+   "code": "Df3vb-Hp43Z",
+   "views": 4116,
+   "date": "2026-11-18",
+   "age": 12,
+   "acc": "byjoeym",
+   "mult": 1.2,
+   "url": "https://www.instagram.com/reel/Df3vb-Hp43Z/"
+  },
+  {
+   "code": "Df2VdWRNLu_",
+   "views": 14000,
+   "date": "2026-11-17",
+   "age": 13,
+   "acc": "numeri.studio",
+   "mult": 1.2,
+   "url": "https://www.instagram.com/reel/Df2VdWRNLu_/"
+  },
+  {
+   "code": "DeHYK7oM1Cj",
+   "views": 13400,
+   "date": "2026-10-05",
+   "age": 56,
+   "acc": "numeri.studio",
+   "mult": 1.2,
+   "url": "https://www.instagram.com/reel/DeHYK7oM1Cj/"
+  },
+  {
+   "code": "DgASQu0pwwY",
+   "views": 1261,
+   "date": "2026-11-21",
+   "age": 9,
+   "acc": "mobileeditingclub",
+   "mult": 1.2,
+   "url": "https://www.instagram.com/reel/DgASQu0pwwY/"
+  },
+  {
+   "code": "DacfWKrJVLV",
+   "views": 31500,
+   "date": "2026-07-06",
+   "age": 147,
+   "acc": "bymaximade",
+   "mult": 1.2,
+   "url": "https://www.instagram.com/reel/DacfWKrJVLV/"
+  },
+  {
+   "code": "DgJMGzZow9t",
+   "views": 126000,
+   "date": "2026-11-24",
+   "age": 6,
+   "acc": "kaye.creatives",
+   "mult": 1.2,
+   "url": "https://www.instagram.com/reel/DgJMGzZow9t/"
+  },
+  {
+   "code": "DgGuiV2orp_",
+   "views": 135000,
+   "date": "2026-11-24",
+   "age": 6,
+   "acc": "kaye.creatives",
+   "mult": 1.2,
+   "url": "https://www.instagram.com/reel/DgGuiV2orp_/"
+  },
+  {
+   "code": "Df3LW4qv8Lk",
+   "views": 13600,
+   "date": "2026-11-18",
+   "age": 12,
+   "acc": "sega.cut",
+   "mult": 1.2,
+   "url": "https://www.instagram.com/reel/Df3LW4qv8Lk/"
+  },
+  {
+   "code": "DdSKVNsyFlu",
+   "views": 2718,
+   "date": "2026-09-14",
+   "age": 77,
+   "acc": "opheliacanvas",
+   "mult": 1.2,
+   "url": "https://www.instagram.com/reel/DdSKVNsyFlu/"
+  },
+  {
+   "code": "DfyNs2BMLM8",
+   "views": 3079,
+   "date": "2026-11-16",
+   "age": 14,
+   "acc": "kolton.hustles",
+   "mult": 1.2,
+   "url": "https://www.instagram.com/reel/DfyNs2BMLM8/"
+  },
+  {
+   "code": "DfJMc0gRXEh",
+   "views": 3047,
+   "date": "2026-10-31",
+   "age": 30,
+   "acc": "kolton.hustles",
+   "mult": 1.2,
+   "url": "https://www.instagram.com/reel/DfJMc0gRXEh/"
+  },
+  {
+   "code": "Df0brh3yJak",
+   "views": 4189,
+   "date": "2026-11-16",
+   "age": 14,
+   "acc": "tim.techhustles",
+   "mult": 1.2,
+   "url": "https://www.instagram.com/reel/Df0brh3yJak/"
+  },
+  {
+   "code": "Deh08k3KLj4",
+   "views": 4336,
+   "date": "2026-10-15",
+   "age": 46,
+   "acc": "tim.techhustles",
+   "mult": 1.2,
+   "url": "https://www.instagram.com/reel/Deh08k3KLj4/"
+  },
+  {
+   "code": "DgGfbFqgC6C",
+   "views": 2270,
+   "date": "2026-11-23",
+   "age": 7,
+   "acc": "aiwithremy",
+   "mult": 1.2,
+   "url": "https://www.instagram.com/reel/DgGfbFqgC6C/"
+  },
+  {
+   "code": "Df8C1IJSXAf",
+   "views": 3520,
+   "date": "2026-11-19",
+   "age": 11,
+   "acc": "byjoeym",
+   "mult": 1.1,
+   "url": "https://www.instagram.com/reel/Df8C1IJSXAf/"
+  },
+  {
+   "code": "Df6bnz9JSLz",
+   "views": 3527,
+   "date": "2026-11-19",
+   "age": 11,
+   "acc": "byjoeym",
+   "mult": 1.1,
+   "url": "https://www.instagram.com/reel/Df6bnz9JSLz/"
+  },
+  {
+   "code": "Df1xf9wt_OL",
+   "views": 13000,
+   "date": "2026-11-17",
+   "age": 13,
+   "acc": "numeri.studio",
+   "mult": 1.1,
+   "url": "https://www.instagram.com/reel/Df1xf9wt_OL/"
+  },
+  {
+   "code": "DgQRjFUR8q5",
+   "views": 181,
+   "date": "2026-11-27",
+   "age": 3,
+   "acc": "bazouzii",
+   "mult": 1.1,
+   "url": "https://www.instagram.com/reel/DgQRjFUR8q5/"
+  },
+  {
+   "code": "Df8llVCSfUi",
+   "views": 123000,
+   "date": "2026-11-20",
+   "age": 10,
+   "acc": "kaye.creatives",
+   "mult": 1.1,
+   "url": "https://www.instagram.com/reel/Df8llVCSfUi/"
+  },
+  {
+   "code": "DdSKSL4SQGD",
+   "views": 2348,
+   "date": "2026-09-14",
+   "age": 77,
+   "acc": "opheliacanvas",
+   "mult": 1.1,
+   "url": "https://www.instagram.com/reel/DdSKSL4SQGD/"
+  },
+  {
+   "code": "DdSKI8MyELs",
+   "views": 2345,
+   "date": "2026-09-14",
+   "age": 77,
+   "acc": "opheliacanvas",
+   "mult": 1.1,
+   "url": "https://www.instagram.com/reel/DdSKI8MyELs/"
+  },
+  {
+   "code": "DdPkjNLyIN9",
+   "views": 2525,
+   "date": "2026-09-13",
+   "age": 78,
+   "acc": "opheliacanvas",
+   "mult": 1.1,
+   "url": "https://www.instagram.com/reel/DdPkjNLyIN9/"
+  },
+  {
+   "code": "DfWNOlrocJm",
+   "views": 2713,
+   "date": "2026-11-05",
+   "age": 25,
+   "acc": "kolton.hustles",
+   "mult": 1.1,
+   "url": "https://www.instagram.com/reel/DfWNOlrocJm/"
+  },
+  {
+   "code": "De0tnkixhAl",
+   "views": 2658,
+   "date": "2026-10-23",
+   "age": 38,
+   "acc": "kolton.hustles",
+   "mult": 1.1,
+   "url": "https://www.instagram.com/reel/De0tnkixhAl/"
+  },
+  {
+   "code": "DenKY_TqYMw",
+   "views": 4104,
+   "date": "2026-10-17",
+   "age": 44,
+   "acc": "tim.techhustles",
+   "mult": 1.1,
+   "url": "https://www.instagram.com/reel/DenKY_TqYMw/"
+  },
+  {
+   "code": "DgHIhzSnN8M",
+   "views": 2063,
+   "date": "2026-11-24",
+   "age": 6,
+   "acc": "aiwithremy",
+   "mult": 1.1,
+   "url": "https://www.instagram.com/reel/DgHIhzSnN8M/"
+  },
+  {
+   "code": "DgSlEnvsDRk",
+   "views": 71700,
+   "date": "2026-11-28",
+   "age": 2,
+   "acc": "kallawaymarketing",
+   "mult": 1.1,
+   "url": "https://www.instagram.com/reel/DgSlEnvsDRk/"
+  },
+  {
+   "code": "DgKyckoxQfg",
+   "views": 70400,
+   "date": "2026-11-25",
+   "age": 5,
+   "acc": "kallawaymarketing",
+   "mult": 1.1,
+   "url": "https://www.instagram.com/reel/DgKyckoxQfg/"
+  },
+  {
+   "code": "DgFh7ies87v",
+   "views": 69400,
+   "date": "2026-11-23",
+   "age": 7,
+   "acc": "kallawaymarketing",
+   "mult": 1.1,
+   "url": "https://www.instagram.com/reel/DgFh7ies87v/"
+  },
+  {
+   "code": "DfmjvZ4MN6e",
+   "views": 67500,
+   "date": "2026-11-11",
+   "age": 19,
+   "acc": "kallawaymarketing",
+   "mult": 1.1,
+   "url": "https://www.instagram.com/reel/DfmjvZ4MN6e/"
+  },
+  {
+   "code": "DfXMwncxfPu",
+   "views": 72900,
+   "date": "2026-11-05",
+   "age": 25,
+   "acc": "kallawaymarketing",
+   "mult": 1.1,
+   "url": "https://www.instagram.com/reel/DfXMwncxfPu/"
+  },
+  {
+   "code": "DfHxna7R17Q",
+   "views": 69900,
+   "date": "2026-10-30",
+   "age": 31,
+   "acc": "kallawaymarketing",
+   "mult": 1.1,
+   "url": "https://www.instagram.com/reel/DfHxna7R17Q/"
+  },
+  {
+   "code": "DfWfiBqv2cu",
+   "views": 3324,
+   "date": "2026-11-05",
+   "age": 25,
+   "acc": "byjoeym",
+   "mult": 1.0,
+   "url": "https://www.instagram.com/reel/DfWfiBqv2cu/"
+  },
+  {
+   "code": "DfzsHeutedQ",
+   "views": 11700,
+   "date": "2026-11-16",
+   "age": 14,
+   "acc": "numeri.studio",
+   "mult": 1.0,
+   "url": "https://www.instagram.com/reel/DfzsHeutedQ/"
+  },
+  {
+   "code": "De1yOcBNtip",
+   "views": 11300,
+   "date": "2026-10-23",
+   "age": 38,
+   "acc": "numeri.studio",
+   "mult": 1.0,
+   "url": "https://www.instagram.com/reel/De1yOcBNtip/"
+  },
+  {
+   "code": "DgJTSEzyiqU",
+   "views": 111000,
+   "date": "2026-11-25",
+   "age": 5,
+   "acc": "kaye.creatives",
+   "mult": 1.0,
+   "url": "https://www.instagram.com/reel/DgJTSEzyiqU/"
+  },
+  {
+   "code": "DgBfAQpIoc9",
+   "views": 105000,
+   "date": "2026-11-22",
+   "age": 8,
+   "acc": "kaye.creatives",
+   "mult": 1.0,
+   "url": "https://www.instagram.com/reel/DgBfAQpIoc9/"
+  },
+  {
+   "code": "DgJIhEgB4ku",
+   "views": 182,
+   "date": "2026-11-24",
+   "age": 6,
+   "acc": "dash.directed",
+   "mult": 1.0,
+   "url": "https://www.instagram.com/reel/DgJIhEgB4ku/"
+  },
+  {
+   "code": "DfNqWVbIqqw",
+   "views": 2471,
+   "date": "2026-11-01",
+   "age": 29,
+   "acc": "kolton.hustles",
+   "mult": 1.0,
+   "url": "https://www.instagram.com/reel/DfNqWVbIqqw/"
+  },
+  {
+   "code": "DfKUuAUxkJJ",
+   "views": 2623,
+   "date": "2026-10-31",
+   "age": 30,
+   "acc": "kolton.hustles",
+   "mult": 1.0,
+   "url": "https://www.instagram.com/reel/DfKUuAUxkJJ/"
+  },
+  {
+   "code": "DeqUflKI-Zy",
+   "views": 2589,
+   "date": "2026-10-19",
+   "age": 42,
+   "acc": "kolton.hustles",
+   "mult": 1.0,
+   "url": "https://www.instagram.com/reel/DeqUflKI-Zy/"
+  },
+  {
+   "code": "De-YNh5KFK9",
+   "views": 3615,
+   "date": "2026-10-26",
+   "age": 35,
+   "acc": "tim.techhustles",
+   "mult": 1.0,
+   "url": "https://www.instagram.com/reel/De-YNh5KFK9/"
+  },
+  {
+   "code": "Dec8L7xKwP2",
+   "views": 3538,
+   "date": "2026-10-13",
+   "age": 48,
+   "acc": "tim.techhustles",
+   "mult": 1.0,
+   "url": "https://www.instagram.com/reel/Dec8L7xKwP2/"
+  },
+  {
+   "code": "DgJYsn8RLrG",
+   "views": 1938,
+   "date": "2026-11-25",
+   "age": 5,
+   "acc": "aiwithremy",
+   "mult": 1.0,
+   "url": "https://www.instagram.com/reel/DgJYsn8RLrG/"
+  },
+  {
+   "code": "Df8nsvKD8Tl",
+   "views": 1908,
+   "date": "2026-11-20",
+   "age": 10,
+   "acc": "aiwithremy",
+   "mult": 1.0,
+   "url": "https://www.instagram.com/reel/Df8nsvKD8Tl/"
+  },
+  {
+   "code": "Df3dtWNJf5u",
+   "views": 3108,
+   "date": "2026-11-18",
+   "age": 12,
+   "acc": "byjoeym",
+   "mult": 0.9,
+   "url": "https://www.instagram.com/reel/Df3dtWNJf5u/"
+  },
+  {
+   "code": "Df3L5X3JXW7",
+   "views": 2994,
+   "date": "2026-11-18",
+   "age": 12,
+   "acc": "byjoeym",
+   "mult": 0.9,
+   "url": "https://www.instagram.com/reel/Df3L5X3JXW7/"
+  },
+  {
+   "code": "DezLp9NtuzW",
+   "views": 10000,
+   "date": "2026-10-22",
+   "age": 39,
+   "acc": "numeri.studio",
+   "mult": 0.9,
+   "url": "https://www.instagram.com/reel/DezLp9NtuzW/"
+  },
+  {
+   "code": "DeucyDZtlu5",
+   "views": 10400,
+   "date": "2026-10-20",
+   "age": 41,
+   "acc": "numeri.studio",
+   "mult": 0.9,
+   "url": "https://www.instagram.com/reel/DeucyDZtlu5/"
+  },
+  {
+   "code": "DecCLLZs9Wn",
+   "views": 10900,
+   "date": "2026-10-13",
+   "age": 48,
+   "acc": "numeri.studio",
+   "mult": 0.9,
+   "url": "https://www.instagram.com/reel/DecCLLZs9Wn/"
+  },
+  {
+   "code": "DgOV8x2MoF8",
+   "views": 143,
+   "date": "2026-11-27",
+   "age": 3,
+   "acc": "bazouzii",
+   "mult": 0.9,
+   "url": "https://www.instagram.com/reel/DgOV8x2MoF8/"
+  },
+  {
+   "code": "DfvqGCdyTPe",
+   "views": 93900,
+   "date": "2026-11-15",
+   "age": 15,
+   "acc": "kaye.creatives",
+   "mult": 0.9,
+   "url": "https://www.instagram.com/reel/DfvqGCdyTPe/"
+  },
+  {
+   "code": "DdPkhMsyjZY",
+   "views": 1966,
+   "date": "2026-09-13",
+   "age": 78,
+   "acc": "opheliacanvas",
+   "mult": 0.9,
+   "url": "https://www.instagram.com/reel/DdPkhMsyjZY/"
+  },
+  {
+   "code": "DdPkcggyK3L",
+   "views": 2078,
+   "date": "2026-09-13",
+   "age": 78,
+   "acc": "opheliacanvas",
+   "mult": 0.9,
+   "url": "https://www.instagram.com/reel/DdPkcggyK3L/"
+  },
+  {
+   "code": "DgNi7mLBBAw",
+   "views": 172,
+   "date": "2026-11-26",
+   "age": 4,
+   "acc": "dash.directed",
+   "mult": 0.9,
+   "url": "https://www.instagram.com/reel/DgNi7mLBBAw/"
+  },
+  {
+   "code": "DgJI_swMtEF",
+   "views": 163,
+   "date": "2026-11-24",
+   "age": 6,
+   "acc": "dash.directed",
+   "mult": 0.9,
+   "url": "https://www.instagram.com/reel/DgJI_swMtEF/"
+  },
+  {
+   "code": "DfgQF6ssod_",
+   "views": 2182,
+   "date": "2026-11-09",
+   "age": 21,
+   "acc": "kolton.hustles",
+   "mult": 0.9,
+   "url": "https://www.instagram.com/reel/DfgQF6ssod_/"
+  },
+  {
+   "code": "DfVk3suxJ2w",
+   "views": 2185,
+   "date": "2026-11-04",
+   "age": 26,
+   "acc": "kolton.hustles",
+   "mult": 0.9,
+   "url": "https://www.instagram.com/reel/DfVk3suxJ2w/"
+  },
+  {
+   "code": "DevZB2Nonq0",
+   "views": 2301,
+   "date": "2026-10-21",
+   "age": 40,
+   "acc": "kolton.hustles",
+   "mult": 0.9,
+   "url": "https://www.instagram.com/reel/DevZB2Nonq0/"
+  },
+  {
+   "code": "DfGErh4qpJu",
+   "views": 3195,
+   "date": "2026-10-29",
+   "age": 32,
+   "acc": "tim.techhustles",
+   "mult": 0.9,
+   "url": "https://www.instagram.com/reel/DfGErh4qpJu/"
+  },
+  {
+   "code": "Df5WmMuzLp0",
+   "views": 1771,
+   "date": "2026-11-18",
+   "age": 12,
+   "acc": "aiwithremy",
+   "mult": 0.9,
+   "url": "https://www.instagram.com/reel/Df5WmMuzLp0/"
+  },
+  {
+   "code": "DgNgHiDu3cv",
+   "views": 55400,
+   "date": "2026-11-26",
+   "age": 4,
+   "acc": "kallawaymarketing",
+   "mult": 0.9,
+   "url": "https://www.instagram.com/reel/DgNgHiDu3cv/"
+  },
+  {
+   "code": "DfFWzxGxWWH",
+   "views": 60600,
+   "date": "2026-10-29",
+   "age": 32,
+   "acc": "kallawaymarketing",
+   "mult": 0.9,
+   "url": "https://www.instagram.com/reel/DfFWzxGxWWH/"
+  },
+  {
+   "code": "DgDw7dRTZtO",
+   "views": 2822,
+   "date": "2026-11-22",
+   "age": 8,
+   "acc": "byjoeym",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/DgDw7dRTZtO/"
+  },
+  {
+   "code": "Df5p6pLvzos",
+   "views": 2521,
+   "date": "2026-11-18",
+   "age": 12,
+   "acc": "byjoeym",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/Df5p6pLvzos/"
+  },
+  {
+   "code": "DfxxLELz9cP",
+   "views": 2626,
+   "date": "2026-11-15",
+   "age": 15,
+   "acc": "byjoeym",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/DfxxLELz9cP/"
+  },
+  {
+   "code": "DgAcObgtsA8",
+   "views": 9287,
+   "date": "2026-11-21",
+   "age": 9,
+   "acc": "numeri.studio",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/DgAcObgtsA8/"
+  },
+  {
+   "code": "DfSX_HyMtGN",
+   "views": 8663,
+   "date": "2026-11-03",
+   "age": 27,
+   "acc": "numeri.studio",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/DfSX_HyMtGN/"
+  },
+  {
+   "code": "DgP2FNpBVAF",
+   "views": 125,
+   "date": "2026-11-27",
+   "age": 3,
+   "acc": "bazouzii",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/DgP2FNpBVAF/"
+  },
+  {
+   "code": "DgLxMqAI9A3",
+   "views": 132,
+   "date": "2026-11-26",
+   "age": 4,
+   "acc": "bazouzii",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/DgLxMqAI9A3/"
+  },
+  {
+   "code": "DgF-Xb7mQc_",
+   "views": 124,
+   "date": "2026-11-23",
+   "age": 7,
+   "acc": "bazouzii",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/DgF-Xb7mQc_/"
+  },
+  {
+   "code": "DgC-JT7gVF2",
+   "views": 128,
+   "date": "2026-11-22",
+   "age": 8,
+   "acc": "bazouzii",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/DgC-JT7gVF2/"
+  },
+  {
+   "code": "DgAZUHhlJzC",
+   "views": 128,
+   "date": "2026-11-21",
+   "age": 9,
+   "acc": "bazouzii",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/DgAZUHhlJzC/"
+  },
+  {
+   "code": "DfHq-sDo_0R",
+   "views": 811,
+   "date": "2026-10-30",
+   "age": 31,
+   "acc": "mobileeditingclub",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/DfHq-sDo_0R/"
+  },
+  {
+   "code": "DaNxYsAqPyE",
+   "views": 22200,
+   "date": "2026-06-30",
+   "age": 153,
+   "acc": "bymaximade",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/DaNxYsAqPyE/"
+  },
+  {
+   "code": "DgL0jSxSEcw",
+   "views": 89500,
+   "date": "2026-11-26",
+   "age": 4,
+   "acc": "kaye.creatives",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/DgL0jSxSEcw/"
+  },
+  {
+   "code": "DgLk3vQIVcq",
+   "views": 88400,
+   "date": "2026-11-25",
+   "age": 5,
+   "acc": "kaye.creatives",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/DgLk3vQIVcq/"
+  },
+  {
+   "code": "Df555-Cy5iI",
+   "views": 83300,
+   "date": "2026-11-19",
+   "age": 11,
+   "acc": "kaye.creatives",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/Df555-Cy5iI/"
+  },
+  {
+   "code": "Df3aCRIIjSH",
+   "views": 85400,
+   "date": "2026-11-18",
+   "age": 12,
+   "acc": "kaye.creatives",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/Df3aCRIIjSH/"
+  },
+  {
+   "code": "Df2slLnvs3W",
+   "views": 8677,
+   "date": "2026-11-17",
+   "age": 13,
+   "acc": "sega.cut",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/Df2slLnvs3W/"
+  },
+  {
+   "code": "DdXVqvCiEiu",
+   "views": 1758,
+   "date": "2026-09-16",
+   "age": 75,
+   "acc": "opheliacanvas",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/DdXVqvCiEiu/"
+  },
+  {
+   "code": "DdXVoHTiucR",
+   "views": 1785,
+   "date": "2026-09-16",
+   "age": 75,
+   "acc": "opheliacanvas",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/DdXVoHTiucR/"
+  },
+  {
+   "code": "DdSKKq2SiIC",
+   "views": 1700,
+   "date": "2026-09-14",
+   "age": 77,
+   "acc": "opheliacanvas",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/DdSKKq2SiIC/"
+  },
+  {
+   "code": "DdSKSU4ySmX",
+   "views": 1854,
+   "date": "2026-09-14",
+   "age": 77,
+   "acc": "opheliacanvas",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/DdSKSU4ySmX/"
+  },
+  {
+   "code": "DdSKJxXyFuR",
+   "views": 1728,
+   "date": "2026-09-14",
+   "age": 77,
+   "acc": "opheliacanvas",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/DdSKJxXyFuR/"
+  },
+  {
+   "code": "DdPkf2nSLJv",
+   "views": 1687,
+   "date": "2026-09-13",
+   "age": 78,
+   "acc": "opheliacanvas",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/DdPkf2nSLJv/"
+  },
+  {
+   "code": "DdPkbSnytvf",
+   "views": 1853,
+   "date": "2026-09-13",
+   "age": 78,
+   "acc": "opheliacanvas",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/DdPkbSnytvf/"
+  },
+  {
+   "code": "DgSWwNOJH6R",
+   "views": 144,
+   "date": "2026-11-28",
+   "age": 2,
+   "acc": "dash.directed",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/DgSWwNOJH6R/"
+  },
+  {
+   "code": "DfvW_IXvxyI",
+   "views": 2070,
+   "date": "2026-11-14",
+   "age": 16,
+   "acc": "kolton.hustles",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/DfvW_IXvxyI/"
+  },
+  {
+   "code": "Dez9V_qIakB",
+   "views": 1899,
+   "date": "2026-10-22",
+   "age": 39,
+   "acc": "kolton.hustles",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/Dez9V_qIakB/"
+  },
+  {
+   "code": "DexZGi1oMnw",
+   "views": 2129,
+   "date": "2026-10-21",
+   "age": 40,
+   "acc": "kolton.hustles",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/DexZGi1oMnw/"
+  },
+  {
+   "code": "Deue9W-oeQ5",
+   "views": 2034,
+   "date": "2026-10-20",
+   "age": 41,
+   "acc": "kolton.hustles",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/Deue9W-oeQ5/"
+  },
+  {
+   "code": "DeqDqnro3oQ",
+   "views": 2076,
+   "date": "2026-10-19",
+   "age": 42,
+   "acc": "kolton.hustles",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/DeqDqnro3oQ/"
+  },
+  {
+   "code": "DgIvl1bADYc",
+   "views": 1612,
+   "date": "2026-11-24",
+   "age": 6,
+   "acc": "aiwithremy",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/DgIvl1bADYc/"
+  },
+  {
+   "code": "DgIa9ybnP66",
+   "views": 1568,
+   "date": "2026-11-24",
+   "age": 6,
+   "acc": "aiwithremy",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/DgIa9ybnP66/"
+  },
+  {
+   "code": "De9V6RYxub6",
+   "views": 52000,
+   "date": "2026-10-26",
+   "age": 35,
+   "acc": "kallawaymarketing",
+   "mult": 0.8,
+   "url": "https://www.instagram.com/reel/De9V6RYxub6/"
+  },
+  {
+   "code": "DgEFChkzrQ1",
+   "views": 2380,
+   "date": "2026-11-23",
+   "age": 7,
+   "acc": "byjoeym",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DgEFChkzrQ1/"
+  },
+  {
+   "code": "DflUd_xvwbQ",
+   "views": 2360,
+   "date": "2026-11-11",
+   "age": 19,
+   "acc": "byjoeym",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DflUd_xvwbQ/"
+  },
+  {
+   "code": "DfU5ERHs5n5",
+   "views": 8399,
+   "date": "2026-11-04",
+   "age": 26,
+   "acc": "numeri.studio",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DfU5ERHs5n5/"
+  },
+  {
+   "code": "DfO5Z9BtWlv",
+   "views": 7954,
+   "date": "2026-11-02",
+   "age": 28,
+   "acc": "numeri.studio",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DfO5Z9BtWlv/"
+  },
+  {
+   "code": "DfCNgTQtJcb",
+   "views": 7534,
+   "date": "2026-10-28",
+   "age": 33,
+   "acc": "numeri.studio",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DfCNgTQtJcb/"
+  },
+  {
+   "code": "Deg8JZ9tc1h",
+   "views": 7758,
+   "date": "2026-10-15",
+   "age": 46,
+   "acc": "numeri.studio",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/Deg8JZ9tc1h/"
+  },
+  {
+   "code": "DgSa9o5z0HB",
+   "views": 120,
+   "date": "2026-11-28",
+   "age": 2,
+   "acc": "bazouzii",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DgSa9o5z0HB/"
+  },
+  {
+   "code": "DgNRUOSs3x3",
+   "views": 112,
+   "date": "2026-11-26",
+   "age": 4,
+   "acc": "bazouzii",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DgNRUOSs3x3/"
+  },
+  {
+   "code": "DgLH_y-IvF_",
+   "views": 117,
+   "date": "2026-11-25",
+   "age": 5,
+   "acc": "bazouzii",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DgLH_y-IvF_/"
+  },
+  {
+   "code": "DgIjKlsCs3u",
+   "views": 121,
+   "date": "2026-11-24",
+   "age": 6,
+   "acc": "bazouzii",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DgIjKlsCs3u/"
+  },
+  {
+   "code": "DgIHyPumXAk",
+   "views": 111,
+   "date": "2026-11-24",
+   "age": 6,
+   "acc": "bazouzii",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DgIHyPumXAk/"
+  },
+  {
+   "code": "DgFi53tjaXO",
+   "views": 109,
+   "date": "2026-11-23",
+   "age": 7,
+   "acc": "bazouzii",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DgFi53tjaXO/"
+  },
+  {
+   "code": "DgECxRRGS9P",
+   "views": 116,
+   "date": "2026-11-23",
+   "age": 7,
+   "acc": "bazouzii",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DgECxRRGS9P/"
+  },
+  {
+   "code": "DgBd-grGbl1",
+   "views": 118,
+   "date": "2026-11-22",
+   "age": 8,
+   "acc": "bazouzii",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DgBd-grGbl1/"
+  },
+  {
+   "code": "Df1BtUQtoDX",
+   "views": 704,
+   "date": "2026-11-17",
+   "age": 13,
+   "acc": "mobileeditingclub",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/Df1BtUQtoDX/"
+  },
+  {
+   "code": "DbohIYRKZ6i",
+   "views": 17500,
+   "date": "2026-08-04",
+   "age": 118,
+   "acc": "bymaximade",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DbohIYRKZ6i/"
+  },
+  {
+   "code": "DZsf7_rpUUu",
+   "views": 18100,
+   "date": "2026-06-17",
+   "age": 166,
+   "acc": "bymaximade",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DZsf7_rpUUu/"
+  },
+  {
+   "code": "DgQ4Z-6Ip57",
+   "views": 78300,
+   "date": "2026-11-27",
+   "age": 3,
+   "acc": "kaye.creatives",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DgQ4Z-6Ip57/"
+  },
+  {
+   "code": "Df9fD78IkiQ",
+   "views": 78800,
+   "date": "2026-11-20",
+   "age": 10,
+   "acc": "kaye.creatives",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/Df9fD78IkiQ/"
+  },
+  {
+   "code": "Df14YQ4ST4H",
+   "views": 74700,
+   "date": "2026-11-17",
+   "age": 13,
+   "acc": "kaye.creatives",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/Df14YQ4ST4H/"
+  },
+  {
+   "code": "DdXVq3LCbQY",
+   "views": 1502,
+   "date": "2026-09-16",
+   "age": 75,
+   "acc": "opheliacanvas",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DdXVq3LCbQY/"
+  },
+  {
+   "code": "DdXVnpaiyoO",
+   "views": 1530,
+   "date": "2026-09-16",
+   "age": 75,
+   "acc": "opheliacanvas",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DdXVnpaiyoO/"
+  },
+  {
+   "code": "DdSKGw3yMvz",
+   "views": 1465,
+   "date": "2026-09-14",
+   "age": 77,
+   "acc": "opheliacanvas",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DdSKGw3yMvz/"
+  },
+  {
+   "code": "DdPki_lysvA",
+   "views": 1565,
+   "date": "2026-09-13",
+   "age": 78,
+   "acc": "opheliacanvas",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DdPki_lysvA/"
+  },
+  {
+   "code": "DdPki4YSVnS",
+   "views": 1650,
+   "date": "2026-09-13",
+   "age": 78,
+   "acc": "opheliacanvas",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DdPki4YSVnS/"
+  },
+  {
+   "code": "DesmDfzIfaO",
+   "views": 1706,
+   "date": "2026-10-20",
+   "age": 41,
+   "acc": "kolton.hustles",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DesmDfzIfaO/"
+  },
+  {
+   "code": "DfavKEiqhYr",
+   "views": 2396,
+   "date": "2026-11-06",
+   "age": 24,
+   "acc": "tim.techhustles",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DfavKEiqhYr/"
+  },
+  {
+   "code": "DefZbdcqKC7",
+   "views": 2432,
+   "date": "2026-10-14",
+   "age": 47,
+   "acc": "tim.techhustles",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DefZbdcqKC7/"
+  },
+  {
+   "code": "DgK_yzpvafh",
+   "views": 1417,
+   "date": "2026-11-25",
+   "age": 5,
+   "acc": "aiwithremy",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DgK_yzpvafh/"
+  },
+  {
+   "code": "DfsP1jSsdjn",
+   "views": 42300,
+   "date": "2026-11-13",
+   "age": 17,
+   "acc": "kallawaymarketing",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DfsP1jSsdjn/"
+  },
+  {
+   "code": "DffZRmfMWrf",
+   "views": 42300,
+   "date": "2026-11-08",
+   "age": 22,
+   "acc": "kallawaymarketing",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DffZRmfMWrf/"
+  },
+  {
+   "code": "DfCoW_VRgNI",
+   "views": 46400,
+   "date": "2026-10-28",
+   "age": 33,
+   "acc": "kallawaymarketing",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/DfCoW_VRgNI/"
+  },
+  {
+   "code": "De4QEqiR4w_",
+   "views": 43600,
+   "date": "2026-10-24",
+   "age": 37,
+   "acc": "kallawaymarketing",
+   "mult": 0.7,
+   "url": "https://www.instagram.com/reel/De4QEqiR4w_/"
+  },
+  {
+   "code": "Df6SCjbPs5Q",
+   "views": 2075,
+   "date": "2026-11-19",
+   "age": 11,
+   "acc": "byjoeym",
+   "mult": 0.6,
+   "url": "https://www.instagram.com/reel/Df6SCjbPs5Q/"
+  },
+  {
+   "code": "Df-TWT1M59_",
+   "views": 6360,
+   "date": "2026-11-20",
+   "age": 10,
+   "acc": "numeri.studio",
+   "mult": 0.6,
+   "url": "https://www.instagram.com/reel/Df-TWT1M59_/"
+  },
+  {
+   "code": "Dfr_zgOtBkP",
+   "views": 7161,
+   "date": "2026-11-13",
+   "age": 17,
+   "acc": "numeri.studio",
+   "mult": 0.6,
+   "url": "https://www.instagram.com/reel/Dfr_zgOtBkP/"
+  },
+  {
+   "code": "Dd8TZZisPeW",
+   "views": 7326,
+   "date": "2026-10-01",
+   "age": 60,
+   "acc": "numeri.studio",
+   "mult": 0.6,
+   "url": "https://www.instagram.com/reel/Dd8TZZisPeW/"
+  },
+  {
+   "code": "DboaYTcqV7o",
+   "views": 15400,
+   "date": "2026-08-04",
+   "age": 118,
+   "acc": "bymaximade",
+   "mult": 0.6,
+   "url": "https://www.instagram.com/reel/DboaYTcqV7o/"
+  },
+  {
+   "code": "DbMVuxmKAU2",
+   "views": 16300,
+   "date": "2026-07-24",
+   "age": 129,
+   "acc": "bymaximade",
+   "mult": 0.6,
+   "url": "https://www.instagram.com/reel/DbMVuxmKAU2/"
+  },
+  {
+   "code": "DgQNJt4MvBa",
+   "views": 7222,
+   "date": "2026-11-27",
+   "age": 3,
+   "acc": "sega.cut",
+   "mult": 0.6,
+   "url": "https://www.instagram.com/reel/DgQNJt4MvBa/"
+  },
+  {
+   "code": "DgSgQgCh_Zk",
+   "views": 114,
+   "date": "2026-11-28",
+   "age": 2,
+   "acc": "dash.directed",
+   "mult": 0.6,
+   "url": "https://www.instagram.com/reel/DgSgQgCh_Zk/"
+  },
+  {
+   "code": "DflWUwSirqV",
+   "views": 1632,
+   "date": "2026-11-11",
+   "age": 19,
+   "acc": "kolton.hustles",
+   "mult": 0.6,
+   "url": "https://www.instagram.com/reel/DflWUwSirqV/"
+  },
+  {
+   "code": "Df-vaZES09m",
+   "views": 2264,
+   "date": "2026-11-20",
+   "age": 10,
+   "acc": "tim.techhustles",
+   "mult": 0.6,
+   "url": "https://www.instagram.com/reel/Df-vaZES09m/"
+  },
+  {
+   "code": "DfszAv-qnB5",
+   "views": 2242,
+   "date": "2026-11-13",
+   "age": 17,
+   "acc": "tim.techhustles",
+   "mult": 0.6,
+   "url": "https://www.instagram.com/reel/DfszAv-qnB5/"
+  },
+  {
+   "code": "DfdR_0vqZWF",
+   "views": 2132,
+   "date": "2026-11-07",
+   "age": 23,
+   "acc": "tim.techhustles",
+   "mult": 0.6,
+   "url": "https://www.instagram.com/reel/DfdR_0vqZWF/"
+  },
+  {
+   "code": "DfQgOfsq6nb",
+   "views": 2185,
+   "date": "2026-11-02",
+   "age": 28,
+   "acc": "tim.techhustles",
+   "mult": 0.6,
+   "url": "https://www.instagram.com/reel/DfQgOfsq6nb/"
+  },
+  {
+   "code": "Dfx2dzvuI2V",
+   "views": 37000,
+   "date": "2026-11-15",
+   "age": 15,
+   "acc": "kallawaymarketing",
+   "mult": 0.6,
+   "url": "https://www.instagram.com/reel/Dfx2dzvuI2V/"
+  },
+  {
+   "code": "DfkAT7Fxpm6",
+   "views": 36900,
+   "date": "2026-11-10",
+   "age": 20,
+   "acc": "kallawaymarketing",
+   "mult": 0.6,
+   "url": "https://www.instagram.com/reel/DfkAT7Fxpm6/"
+  },
+  {
+   "code": "Dfh3VKaMteH",
+   "views": 35500,
+   "date": "2026-11-09",
+   "age": 21,
+   "acc": "kallawaymarketing",
+   "mult": 0.6,
+   "url": "https://www.instagram.com/reel/Dfh3VKaMteH/"
+  },
+  {
+   "code": "Df8FhycSVgg",
+   "views": 1634,
+   "date": "2026-11-19",
+   "age": 11,
+   "acc": "byjoeym",
+   "mult": 0.5,
+   "url": "https://www.instagram.com/reel/Df8FhycSVgg/"
+  },
+  {
+   "code": "Df5zmTgJ1bG",
+   "views": 1647,
+   "date": "2026-11-19",
+   "age": 11,
+   "acc": "byjoeym",
+   "mult": 0.5,
+   "url": "https://www.instagram.com/reel/Df5zmTgJ1bG/"
+  },
+  {
+   "code": "DfyYHN6JFkP",
+   "views": 1714,
+   "date": "2026-11-16",
+   "age": 14,
+   "acc": "byjoeym",
+   "mult": 0.5,
+   "url": "https://www.instagram.com/reel/DfyYHN6JFkP/"
+  },
+  {
+   "code": "Df7UlL1tsgd",
+   "views": 5253,
+   "date": "2026-11-19",
+   "age": 11,
+   "acc": "numeri.studio",
+   "mult": 0.5,
+   "url": "https://www.instagram.com/reel/Df7UlL1tsgd/"
+  },
+  {
+   "code": "DfHwSO-NeAc",
+   "views": 5770,
+   "date": "2026-10-30",
+   "age": 31,
+   "acc": "numeri.studio",
+   "mult": 0.5,
+   "url": "https://www.instagram.com/reel/DfHwSO-NeAc/"
+  },
+  {
+   "code": "Dd6OUUihdiw",
+   "views": 6117,
+   "date": "2026-09-30",
+   "age": 61,
+   "acc": "numeri.studio",
+   "mult": 0.5,
+   "url": "https://www.instagram.com/reel/Dd6OUUihdiw/"
+  },
+  {
+   "code": "Df3C7QFByGA",
+   "views": 552,
+   "date": "2026-11-17",
+   "age": 13,
+   "acc": "mobileeditingclub",
+   "mult": 0.5,
+   "url": "https://www.instagram.com/reel/Df3C7QFByGA/"
+  },
+  {
+   "code": "DfHqkcYIHP8",
+   "views": 518,
+   "date": "2026-10-30",
+   "age": 31,
+   "acc": "mobileeditingclub",
+   "mult": 0.5,
+   "url": "https://www.instagram.com/reel/DfHqkcYIHP8/"
+  },
+  {
+   "code": "DbmDHhbKaT-",
+   "views": 13600,
+   "date": "2026-08-03",
+   "age": 119,
+   "acc": "bymaximade",
+   "mult": 0.5,
+   "url": "https://www.instagram.com/reel/DbmDHhbKaT-/"
+  },
+  {
+   "code": "DbnRujxplS_",
+   "views": 14400,
+   "date": "2026-08-04",
+   "age": 118,
+   "acc": "bymaximade",
+   "mult": 0.5,
+   "url": "https://www.instagram.com/reel/DbnRujxplS_/"
+  },
+  {
+   "code": "DbbqKT0qn36",
+   "views": 13200,
+   "date": "2026-07-30",
+   "age": 123,
+   "acc": "bymaximade",
+   "mult": 0.5,
+   "url": "https://www.instagram.com/reel/DbbqKT0qn36/"
+  },
+  {
+   "code": "DbYciA7KVhh",
+   "views": 12300,
+   "date": "2026-07-29",
+   "age": 124,
+   "acc": "bymaximade",
+   "mult": 0.5,
+   "url": "https://www.instagram.com/reel/DbYciA7KVhh/"
+  },
+  {
+   "code": "DbIohU3KCJ7",
+   "views": 12200,
+   "date": "2026-07-23",
+   "age": 130,
+   "acc": "bymaximade",
+   "mult": 0.5,
+   "url": "https://www.instagram.com/reel/DbIohU3KCJ7/"
+  },
+  {
+   "code": "DbG-XbdKUQV",
+   "views": 13400,
+   "date": "2026-07-22",
+   "age": 131,
+   "acc": "bymaximade",
+   "mult": 0.5,
+   "url": "https://www.instagram.com/reel/DbG-XbdKUQV/"
+  },
+  {
+   "code": "DgLnZlwoxaC",
+   "views": 50600,
+   "date": "2026-11-25",
+   "age": 5,
+   "acc": "kaye.creatives",
+   "mult": 0.5,
+   "url": "https://www.instagram.com/reel/DgLnZlwoxaC/"
+  },
+  {
+   "code": "Df03NTRSdzQ",
+   "views": 53900,
+   "date": "2026-11-17",
+   "age": 13,
+   "acc": "kaye.creatives",
+   "mult": 0.5,
+   "url": "https://www.instagram.com/reel/Df03NTRSdzQ/"
+  },
+  {
+   "code": "DgQN2l7Mmes",
+   "views": 5732,
+   "date": "2026-11-27",
+   "age": 3,
+   "acc": "sega.cut",
+   "mult": 0.5,
+   "url": "https://www.instagram.com/reel/DgQN2l7Mmes/"
+  },
+  {
+   "code": "DgSWe73MkpF",
+   "views": 92,
+   "date": "2026-11-28",
+   "age": 2,
+   "acc": "dash.directed",
+   "mult": 0.5,
+   "url": "https://www.instagram.com/reel/DgSWe73MkpF/"
+  },
+  {
+   "code": "Df5rp0cK4n_",
+   "views": 1676,
+   "date": "2026-11-18",
+   "age": 12,
+   "acc": "tim.techhustles",
+   "mult": 0.5,
+   "url": "https://www.instagram.com/reel/Df5rp0cK4n_/"
+  },
+  {
+   "code": "DfvR0ARKHAY",
+   "views": 1824,
+   "date": "2026-11-14",
+   "age": 16,
+   "acc": "tim.techhustles",
+   "mult": 0.5,
+   "url": "https://www.instagram.com/reel/DfvR0ARKHAY/"
+  },
+  {
+   "code": "DfiazqQKyvc",
+   "views": 1748,
+   "date": "2026-11-09",
+   "age": 21,
+   "acc": "tim.techhustles",
+   "mult": 0.5,
+   "url": "https://www.instagram.com/reel/DfiazqQKyvc/"
+  },
+  {
+   "code": "DgIW1cmMIIe",
+   "views": 32900,
+   "date": "2026-11-24",
+   "age": 6,
+   "acc": "kallawaymarketing",
+   "mult": 0.5,
+   "url": "https://www.instagram.com/reel/DgIW1cmMIIe/"
+  },
+  {
+   "code": "Df7Qfs2sqa9",
+   "views": 34800,
+   "date": "2026-11-19",
+   "age": 11,
+   "acc": "kallawaymarketing",
+   "mult": 0.5,
+   "url": "https://www.instagram.com/reel/Df7Qfs2sqa9/"
+  },
+  {
+   "code": "Df2E7aDsFCZ",
+   "views": 29800,
+   "date": "2026-11-17",
+   "age": 13,
+   "acc": "kallawaymarketing",
+   "mult": 0.5,
+   "url": "https://www.instagram.com/reel/Df2E7aDsFCZ/"
+  },
+  {
+   "code": "DfpJ4UOMfkn",
+   "views": 31800,
+   "date": "2026-11-12",
+   "age": 18,
+   "acc": "kallawaymarketing",
+   "mult": 0.5,
+   "url": "https://www.instagram.com/reel/DfpJ4UOMfkn/"
+  },
+  {
+   "code": "DfjCFOdRbFT",
+   "views": 415,
+   "date": "2026-11-10",
+   "age": 20,
+   "acc": "mobileeditingclub",
+   "mult": 0.4,
+   "url": "https://www.instagram.com/reel/DfjCFOdRbFT/"
+  },
+  {
+   "code": "DbbKIl2qzD3",
+   "views": 10000,
+   "date": "2026-07-30",
+   "age": 123,
+   "acc": "bymaximade",
+   "mult": 0.4,
+   "url": "https://www.instagram.com/reel/DbbKIl2qzD3/"
+  },
+  {
+   "code": "DaVnBj6KfE9",
+   "views": 12000,
+   "date": "2026-07-03",
+   "age": 150,
+   "acc": "bymaximade",
+   "mult": 0.4,
+   "url": "https://www.instagram.com/reel/DaVnBj6KfE9/"
+  },
+  {
+   "code": "DaTZMyYqhR8",
+   "views": 11600,
+   "date": "2026-07-02",
+   "age": 151,
+   "acc": "bymaximade",
+   "mult": 0.4,
+   "url": "https://www.instagram.com/reel/DaTZMyYqhR8/"
+  },
+  {
+   "code": "DgQN9cms03r",
+   "views": 4378,
+   "date": "2026-11-27",
+   "age": 3,
+   "acc": "sega.cut",
+   "mult": 0.4,
+   "url": "https://www.instagram.com/reel/DgQN9cms03r/"
+  },
+  {
+   "code": "DfyNqfBsle-",
+   "views": 1088,
+   "date": "2026-11-16",
+   "age": 14,
+   "acc": "kolton.hustles",
+   "mult": 0.4,
+   "url": "https://www.instagram.com/reel/DfyNqfBsle-/"
+  },
+  {
+   "code": "DgEjvfIEW46",
+   "views": 701,
+   "date": "2026-11-23",
+   "age": 7,
+   "acc": "aiwithremy",
+   "mult": 0.4,
+   "url": "https://www.instagram.com/reel/DgEjvfIEW46/"
+  },
+  {
+   "code": "DfvW02auTpj",
+   "views": 24800,
+   "date": "2026-11-14",
+   "age": 16,
+   "acc": "kallawaymarketing",
+   "mult": 0.4,
+   "url": "https://www.instagram.com/reel/DfvW02auTpj/"
+  },
+  {
+   "code": "Dfx_dNtSpSq",
+   "views": 330,
+   "date": "2026-11-15",
+   "age": 15,
+   "acc": "mobileeditingclub",
+   "mult": 0.3,
+   "url": "https://www.instagram.com/reel/Dfx_dNtSpSq/"
+  },
+  {
+   "code": "DbMMp-EKD-m",
+   "views": 7575,
+   "date": "2026-07-24",
+   "age": 129,
+   "acc": "bymaximade",
+   "mult": 0.3,
+   "url": "https://www.instagram.com/reel/DbMMp-EKD-m/"
+  },
+  {
+   "code": "DflCh28KJym",
+   "views": 1004,
+   "date": "2026-11-10",
+   "age": 20,
+   "acc": "tim.techhustles",
+   "mult": 0.3,
+   "url": "https://www.instagram.com/reel/DflCh28KJym/"
+  },
+  {
+   "code": "DfS6ynCq82p",
+   "views": 1137,
+   "date": "2026-11-03",
+   "age": 27,
+   "acc": "tim.techhustles",
+   "mult": 0.3,
+   "url": "https://www.instagram.com/reel/DfS6ynCq82p/"
+  },
+  {
+   "code": "DgDUPOljtJ8",
+   "views": 509,
+   "date": "2026-11-22",
+   "age": 8,
+   "acc": "aiwithremy",
+   "mult": 0.3,
+   "url": "https://www.instagram.com/reel/DgDUPOljtJ8/"
+  },
+  {
+   "code": "DgQ64ofO--7",
+   "views": 19000,
+   "date": "2026-11-28",
+   "age": 2,
+   "acc": "kallawaymarketing",
+   "mult": 0.3,
+   "url": "https://www.instagram.com/reel/DgQ64ofO--7/"
+  },
+  {
+   "code": "Df8g_fipoGP",
+   "views": 624,
+   "date": "2026-11-20",
+   "age": 10,
+   "acc": "byjoeym",
+   "mult": 0.2,
+   "url": "https://www.instagram.com/reel/Df8g_fipoGP/"
+  },
+  {
+   "code": "DgAUK2sBRS0",
+   "views": 251,
+   "date": "2026-11-21",
+   "age": 9,
+   "acc": "mobileeditingclub",
+   "mult": 0.2,
+   "url": "https://www.instagram.com/reel/DgAUK2sBRS0/"
+  },
+  {
+   "code": "Dfx_uZAxLwL",
+   "views": 186,
+   "date": "2026-11-15",
+   "age": 15,
+   "acc": "mobileeditingclub",
+   "mult": 0.2,
+   "url": "https://www.instagram.com/reel/Dfx_uZAxLwL/"
+  },
+  {
+   "code": "DfqPw6OBmei",
+   "views": 181,
+   "date": "2026-11-12",
+   "age": 18,
+   "acc": "mobileeditingclub",
+   "mult": 0.2,
+   "url": "https://www.instagram.com/reel/DfqPw6OBmei/"
+  },
+  {
+   "code": "DfjCcO4NmOz",
+   "views": 186,
+   "date": "2026-11-10",
+   "age": 20,
+   "acc": "mobileeditingclub",
+   "mult": 0.2,
+   "url": "https://www.instagram.com/reel/DfjCcO4NmOz/"
+  },
+  {
+   "code": "DfjCTNftf5C",
+   "views": 205,
+   "date": "2026-11-10",
+   "age": 20,
+   "acc": "mobileeditingclub",
+   "mult": 0.2,
+   "url": "https://www.instagram.com/reel/DfjCTNftf5C/"
+  },
+  {
+   "code": "DZ-dTYQqZUv",
+   "views": 6413,
+   "date": "2026-06-24",
+   "age": 159,
+   "acc": "bymaximade",
+   "mult": 0.2,
+   "url": "https://www.instagram.com/reel/DZ-dTYQqZUv/"
+  },
+  {
+   "code": "DgP9qj-sQR1",
+   "views": 2075,
+   "date": "2026-11-27",
+   "age": 3,
+   "acc": "sega.cut",
+   "mult": 0.2,
+   "url": "https://www.instagram.com/reel/DgP9qj-sQR1/"
+  },
+  {
+   "code": "DgP9gKwM6XS",
+   "views": 2347,
+   "date": "2026-11-27",
+   "age": 3,
+   "acc": "sega.cut",
+   "mult": 0.2,
+   "url": "https://www.instagram.com/reel/DgP9gKwM6XS/"
+  },
+  {
+   "code": "DgP9akjMKge",
+   "views": 1911,
+   "date": "2026-11-27",
+   "age": 3,
+   "acc": "sega.cut",
+   "mult": 0.2,
+   "url": "https://www.instagram.com/reel/DgP9akjMKge/"
+  },
+  {
+   "code": "DgKiyLiMuWF",
+   "views": 2286,
+   "date": "2026-11-25",
+   "age": 5,
+   "acc": "sega.cut",
+   "mult": 0.2,
+   "url": "https://www.instagram.com/reel/DgKiyLiMuWF/"
+  },
+  {
+   "code": "DgKitImsxFn",
+   "views": 2249,
+   "date": "2026-11-25",
+   "age": 5,
+   "acc": "sega.cut",
+   "mult": 0.2,
+   "url": "https://www.instagram.com/reel/DgKitImsxFn/"
+  },
+  {
+   "code": "DgCqKUaP-bz",
+   "views": 2080,
+   "date": "2026-11-22",
+   "age": 8,
+   "acc": "sega.cut",
+   "mult": 0.2,
+   "url": "https://www.instagram.com/reel/DgCqKUaP-bz/"
+  },
+  {
+   "code": "Dfniwj_Ie86",
+   "views": 628,
+   "date": "2026-11-11",
+   "age": 19,
+   "acc": "kolton.hustles",
+   "mult": 0.2,
+   "url": "https://www.instagram.com/reel/Dfniwj_Ie86/"
+  },
+  {
+   "code": "Dfnir6_PFlI",
+   "views": 610,
+   "date": "2026-11-11",
+   "age": 19,
+   "acc": "kolton.hustles",
+   "mult": 0.2,
+   "url": "https://www.instagram.com/reel/Dfnir6_PFlI/"
+  },
+  {
+   "code": "DfS2yJJycBn",
+   "views": 519,
+   "date": "2026-11-03",
+   "age": 27,
+   "acc": "kolton.hustles",
+   "mult": 0.2,
+   "url": "https://www.instagram.com/reel/DfS2yJJycBn/"
+  },
+  {
+   "code": "DemYuBExB1J",
+   "views": 562,
+   "date": "2026-10-17",
+   "age": 44,
+   "acc": "kolton.hustles",
+   "mult": 0.2,
+   "url": "https://www.instagram.com/reel/DemYuBExB1J/"
+  },
+  {
+   "code": "DfluYn6P_cG",
+   "views": 286,
+   "date": "2026-11-11",
+   "age": 19,
+   "acc": "byjoeym",
+   "mult": 0.1,
+   "url": "https://www.instagram.com/reel/DfluYn6P_cG/"
+  },
+  {
+   "code": "DflPZQMv7yD",
+   "views": 323,
+   "date": "2026-11-11",
+   "age": 19,
+   "acc": "byjoeym",
+   "mult": 0.1,
+   "url": "https://www.instagram.com/reel/DflPZQMv7yD/"
+  },
+  {
+   "code": "DflAwQoSV1W",
+   "views": 374,
+   "date": "2026-11-10",
+   "age": 20,
+   "acc": "byjoeym",
+   "mult": 0.1,
+   "url": "https://www.instagram.com/reel/DflAwQoSV1W/"
+  },
+  {
+   "code": "Df3DhsKPfiL",
+   "views": 136,
+   "date": "2026-11-17",
+   "age": 13,
+   "acc": "mobileeditingclub",
+   "mult": 0.1,
+   "url": "https://www.instagram.com/reel/Df3DhsKPfiL/"
+  },
+  {
+   "code": "Df1B5irRy_Z",
+   "views": 131,
+   "date": "2026-11-17",
+   "age": 13,
+   "acc": "mobileeditingclub",
+   "mult": 0.1,
+   "url": "https://www.instagram.com/reel/Df1B5irRy_Z/"
+  },
+  {
+   "code": "Df1Atg-ydAe",
+   "views": 134,
+   "date": "2026-11-17",
+   "age": 13,
+   "acc": "mobileeditingclub",
+   "mult": 0.1,
+   "url": "https://www.instagram.com/reel/Df1Atg-ydAe/"
+  },
+  {
+   "code": "Dfx-HUbBWUI",
+   "views": 127,
+   "date": "2026-11-15",
+   "age": 15,
+   "acc": "mobileeditingclub",
+   "mult": 0.1,
+   "url": "https://www.instagram.com/reel/Dfx-HUbBWUI/"
+  },
+  {
+   "code": "DgP9kHxsBz2",
+   "views": 1553,
+   "date": "2026-11-27",
+   "age": 3,
+   "acc": "sega.cut",
+   "mult": 0.1,
+   "url": "https://www.instagram.com/reel/DgP9kHxsBz2/"
+  },
+  {
+   "code": "DgP9W8Ts8A_",
+   "views": 1386,
+   "date": "2026-11-27",
+   "age": 3,
+   "acc": "sega.cut",
+   "mult": 0.1,
+   "url": "https://www.instagram.com/reel/DgP9W8Ts8A_/"
+  },
+  {
+   "code": "DgP01lFMNpo",
+   "views": 1257,
+   "date": "2026-11-27",
+   "age": 3,
+   "acc": "sega.cut",
+   "mult": 0.1,
+   "url": "https://www.instagram.com/reel/DgP01lFMNpo/"
+  },
+  {
+   "code": "DgP0xvhMI2R",
+   "views": 1181,
+   "date": "2026-11-27",
+   "age": 3,
+   "acc": "sega.cut",
+   "mult": 0.1,
+   "url": "https://www.instagram.com/reel/DgP0xvhMI2R/"
+  },
+  {
+   "code": "DgP0uQJMqgz",
+   "views": 1483,
+   "date": "2026-11-27",
+   "age": 3,
+   "acc": "sega.cut",
+   "mult": 0.1,
+   "url": "https://www.instagram.com/reel/DgP0uQJMqgz/"
+  },
+  {
+   "code": "DdSKU2cSCLF",
+   "views": 171,
+   "date": "2026-09-14",
+   "age": 77,
+   "acc": "opheliacanvas",
+   "mult": 0.1,
+   "url": "https://www.instagram.com/reel/DdSKU2cSCLF/"
+  },
+  {
+   "code": "DdSKDjhSeS6",
+   "views": 140,
+   "date": "2026-09-14",
+   "age": 77,
+   "acc": "opheliacanvas",
+   "mult": 0.1,
+   "url": "https://www.instagram.com/reel/DdSKDjhSeS6/"
+  },
+  {
+   "code": "DgBS-aVq4E7",
+   "views": 379,
+   "date": "2026-11-21",
+   "age": 9,
+   "acc": "tim.techhustles",
+   "mult": 0.1,
+   "url": "https://www.instagram.com/reel/DgBS-aVq4E7/"
+  },
+  {
+   "code": "DfqIo_zqJgR",
+   "views": 444,
+   "date": "2026-11-12",
+   "age": 18,
+   "acc": "tim.techhustles",
+   "mult": 0.1,
+   "url": "https://www.instagram.com/reel/DfqIo_zqJgR/"
+  },
+  {
+   "code": "DfnhyzfK3QD",
+   "views": 535,
+   "date": "2026-11-11",
+   "age": 19,
+   "acc": "tim.techhustles",
+   "mult": 0.1,
+   "url": "https://www.instagram.com/reel/DfnhyzfK3QD/"
+  },
+  {
+   "code": "DgRbu8VKGzt",
+   "views": 149,
+   "date": "2026-11-28",
+   "age": 2,
+   "acc": "aiwithremy",
+   "mult": 0.1,
+   "url": "https://www.instagram.com/reel/DgRbu8VKGzt/"
+  },
+  {
+   "code": "DgOiTnsAh59",
+   "views": 137,
+   "date": "2026-11-27",
+   "age": 3,
+   "acc": "aiwithremy",
+   "mult": 0.1,
+   "url": "https://www.instagram.com/reel/DgOiTnsAh59/"
+  },
+  {
+   "code": "DgMSGpoBRMW",
+   "views": 143,
+   "date": "2026-11-26",
+   "age": 4,
+   "acc": "aiwithremy",
+   "mult": 0.1,
+   "url": "https://www.instagram.com/reel/DgMSGpoBRMW/"
+  },
+  {
+   "code": "DgLUd1eARG7",
+   "views": 196,
+   "date": "2026-11-25",
+   "age": 5,
+   "acc": "aiwithremy",
+   "mult": 0.1,
+   "url": "https://www.instagram.com/reel/DgLUd1eARG7/"
+  },
+  {
+   "code": "DgEVtN9pEWB",
+   "views": 131,
+   "date": "2026-11-23",
+   "age": 7,
+   "acc": "byjoeym",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgEVtN9pEWB/"
+  },
+  {
+   "code": "DgDzt3vT90Q",
+   "views": 3,
+   "date": "2026-11-22",
+   "age": 8,
+   "acc": "byjoeym",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgDzt3vT90Q/"
+  },
+  {
+   "code": "DgS2c3FBm89",
+   "views": 0,
+   "date": "2026-11-28",
+   "age": 2,
+   "acc": "bazouzii",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgS2c3FBm89/"
+  },
+  {
+   "code": "DgKsgRJSY8Z",
+   "views": 2,
+   "date": "2026-11-25",
+   "age": 5,
+   "acc": "bazouzii",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgKsgRJSY8Z/"
+  },
+  {
+   "code": "DgQIcjgoq92",
+   "views": 10,
+   "date": "2026-11-27",
+   "age": 3,
+   "acc": "mobileeditingclub",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgQIcjgoq92/"
+  },
+  {
+   "code": "DgL2QEsSoSB",
+   "views": 45,
+   "date": "2026-11-26",
+   "age": 4,
+   "acc": "kaye.creatives",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgL2QEsSoSB/"
+  },
+  {
+   "code": "DgL1r9HSW2f",
+   "views": 38,
+   "date": "2026-11-26",
+   "age": 4,
+   "acc": "kaye.creatives",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgL1r9HSW2f/"
+  },
+  {
+   "code": "DgLnULgomnF",
+   "views": 4902,
+   "date": "2026-11-25",
+   "age": 5,
+   "acc": "kaye.creatives",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgLnULgomnF/"
+  },
+  {
+   "code": "DgLnRP1IuD5",
+   "views": 4422,
+   "date": "2026-11-25",
+   "age": 5,
+   "acc": "kaye.creatives",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgLnRP1IuD5/"
+  },
+  {
+   "code": "DgLnNHzolpN",
+   "views": 33,
+   "date": "2026-11-25",
+   "age": 5,
+   "acc": "kaye.creatives",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgLnNHzolpN/"
+  },
+  {
+   "code": "DgP9nS8s-I7",
+   "views": 329,
+   "date": "2026-11-27",
+   "age": 3,
+   "acc": "sega.cut",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgP9nS8s-I7/"
+  },
+  {
+   "code": "Df7Xdido_kM",
+   "views": null,
+   "date": "2026-11-19",
+   "age": 11,
+   "acc": "uixmax",
+   "mult": null,
+   "url": "https://www.instagram.com/reel/Df7Xdido_kM/"
+  },
+  {
+   "code": "Df4m01vIbj7",
+   "views": null,
+   "date": "2026-11-18",
+   "age": 12,
+   "acc": "uixmax",
+   "mult": null,
+   "url": "https://www.instagram.com/reel/Df4m01vIbj7/"
+  },
+  {
+   "code": "DfxINoUIX9J",
+   "views": null,
+   "date": "2026-11-15",
+   "age": 15,
+   "acc": "uixmax",
+   "mult": null,
+   "url": "https://www.instagram.com/reel/DfxINoUIX9J/"
+  },
+  {
+   "code": "DfZreVRojXh",
+   "views": null,
+   "date": "2026-11-06",
+   "age": 24,
+   "acc": "uixmax",
+   "mult": null,
+   "url": "https://www.instagram.com/reel/DfZreVRojXh/",
+   "likes": "1,851",
+   "comments": "92",
+   "caption": "Beyond traditional production \ud83d\udcf8\n\nComment \u201cCAPCUT\u201d and i\u2019ll send you link and prompts \ud83d\udd25\n\nI started with a few simple photos of my fav cap and turned them into a cinematic fashion commercial using CapCut PC. From generated visuals to the final edit, everything came together in one desktop app @capcutapp \n\nA really good opportunity for small brands to create content without involving large production teams.\n\n#fashionreel #creativevideo #CapCutPC #CapCutDidThat #capcutmarketing"
+  },
+  {
+   "code": "DfR4KTtodm6",
+   "views": null,
+   "date": "2026-11-03",
+   "age": 27,
+   "acc": "uixmax",
+   "mult": null,
+   "url": "https://www.instagram.com/reel/DfR4KTtodm6/",
+   "likes": "8,408",
+   "comments": "399",
+   "caption": "A master of amazing precise camera motion \ud83c\udfac\n\nA very clear example of something that can\u2019t be done with any camera in real life\u2014that\u2019s what neural networks are for. The camera movement previz was created using a combination of GPT Astra 6 + 3D Jutsu, and it\u2019s a really cool alternative to Blender.\n\nIt looks like a real commercial video that you could adapt for just about anything: a clothing brand or a music app, for example. @spotify , drop me a line \ud83d\ude09\n\nMade with @higgsfield.ai\n\n#fashionreel #outfitinspo #outfitrotation #fashioninspo #creativevideo"
+  },
+  {
+   "code": "DfFWHmSoJ1G",
+   "views": null,
+   "date": "2026-10-29",
+   "age": 32,
+   "acc": "uixmax",
+   "mult": null,
+   "url": "https://www.instagram.com/reel/DfFWHmSoJ1G/",
+   "likes": "1,367",
+   "comments": "1,138",
+   "caption": "Comment \u201cCamera\u201d for a tutorial \ud83c\udfac\u2728\n\nHere\u2019s how I created this cinematic camera movement with Blender. A full breakdown of my creative process, including every step, AI tools, and the exact prompts to create your own cinematic smooth camera movement.\n\n#fashionreel #outfitrotation #aivideo #creativevideo #outfitrotation"
+  },
+  {
+   "code": "De2NkD0oL2c",
+   "views": null,
+   "date": "2026-10-23",
+   "age": 38,
+   "acc": "uixmax",
+   "mult": null,
+   "url": "https://www.instagram.com/reel/De2NkD0oL2c/",
+   "likes": "1,278",
+   "comments": "284",
+   "caption": "Giving strangers a style upgrade \ud83e\ude84\u2728\n\nTool: @capcutapp \n\nI brought this idea to life with CapCut PC. All-in-One: Leading AI models for images and videos, plus powerful editing tools \u2013 bring your ideas to life, your way. Affordable: One subscription for generation and editing \u2013 fewer subscriptions to manage, more room to create.\n\nComment \u201cRemote\u201d and i\u2019ll send you link and prompt \ud83d\udd25\n\n#fashionreel #creativevideo #CapCutPC #CapCutDidThat #capcutmarketing"
+  },
+  {
+   "code": "Deri-VJoC1X",
+   "views": null,
+   "date": "2026-10-19",
+   "age": 42,
+   "acc": "uixmax",
+   "mult": null,
+   "url": "https://www.instagram.com/reel/Deri-VJoC1X/"
+  },
+  {
+   "code": "Dd1dzytIJL_",
+   "views": null,
+   "date": "2026-09-28",
+   "age": 63,
+   "acc": "uixmax",
+   "mult": null,
+   "url": "https://www.instagram.com/reel/Dd1dzytIJL_/"
+  },
+  {
+   "code": "DdtkKlDITEt",
+   "views": null,
+   "date": "2026-09-25",
+   "age": 66,
+   "acc": "uixmax",
+   "mult": null,
+   "url": "https://www.instagram.com/reel/DdtkKlDITEt/"
+  },
+  {
+   "code": "DdO5dmPINB1",
+   "views": null,
+   "date": "2026-09-13",
+   "age": 78,
+   "acc": "uixmax",
+   "mult": null,
+   "url": "https://www.instagram.com/reel/DdO5dmPINB1/",
+   "likes": "7,462",
+   "comments": "359",
+   "caption": "The future of real-time outfit swapping during a walk is here; this is roughly how I managed to do three photoshoots in different outfits in a single day \ud83d\udcaf\ud83d\ude0d\n\nTools: GPT Astra 6 + Seedance 2.5\n\n#fashionreel #outf\u0131tinspo #outfitrotation #falloutfitinspo #creativevideo\n-\n-\n-\nfall outfit, streetstyle, mens fashion, menswear style, mens outfits, mens clothing, fashion content, fashion video, fashion campaign, fashion creative, clothing brand, fashion brand, product campaign, outfit inspo, ai video, ai content, ai creative, ai visuals, ai advertising, creative video concept, visual concept, fashion "
+  },
+  {
+   "code": "DdMSnakIpS3",
+   "views": null,
+   "date": "2026-09-12",
+   "age": 79,
+   "acc": "uixmax",
+   "mult": null,
+   "url": "https://www.instagram.com/reel/DdMSnakIpS3/",
+   "likes": "3,094",
+   "comments": "39",
+   "caption": "Timeless fall outfits for men: leather bomber, classic overcoat, monochrome layers and modern smart casual street style \ud83c\udf42\n\n#mensfalloutfits #timelessmenswear #monochromemenswear #leatherbomberoutfit #fashionreel \n-\n-\n-\n-\n-\n-\nmens fall outfits, mens autumn outfits, fall outfit ideas for men, autumn menswear, timeless fall outfits, timeless menswear, mens outfit inspiration, mens street style, smart casual men, minimalist menswear, monochrome outfits men, black and white outfits men, black outfit men, leather bomber outfit men, black leather jacket outfit men, black overcoat outfit men, long coa"
+  },
+  {
+   "code": "DcybjruoSNY",
+   "views": null,
+   "date": "2026-09-02",
+   "age": 89,
+   "acc": "uixmax",
+   "mult": null,
+   "url": "https://www.instagram.com/reel/DcybjruoSNY/"
+  },
+  {
+   "code": "Db8RRc4qicA",
+   "views": null,
+   "date": "2026-08-12",
+   "age": 110,
+   "acc": "uixmax",
+   "mult": null,
+   "url": "https://www.instagram.com/reel/Db8RRc4qicA/",
+   "likes": "1,150",
+   "comments": "627",
+   "caption": "A new way to create fashion content. Looks too real. \ud83d\udcf8\n\n\ud83d\udd25 Comment \u201cstyle\u201d to try it yourself!\n\nCreated with Seedance 2.5 in @lovart.ai\n\nYou can now generate videos up to 30 seconds from a single prompt and use up to 50 reference images to keep your character and style consistent across every shot.\n\n#fashioninspo #ootd #Seedance #BuiltWithLovart #AIVideo\n-\n-\n-\n-\n\nmens fashion, menswear style, mens outfits, mens clothing, fashion content, fashion video, fashion campaign, fashion creative, clothing brand, fashion brand, clothing campaign, product campaign, outfit inspo, ai video, ai content, ai c"
+  },
+  {
+   "code": "DgTkAKtIdIi",
+   "views": 3,
+   "date": "2026-11-29",
+   "age": 1,
+   "acc": "dash.directed",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgTkAKtIdIi/"
+  },
+  {
+   "code": "DgTGQ52NjsB",
+   "views": 1,
+   "date": "2026-11-28",
+   "age": 2,
+   "acc": "dash.directed",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgTGQ52NjsB/"
+  },
+  {
+   "code": "DgTF70_NJVr",
+   "views": 3,
+   "date": "2026-11-28",
+   "age": 2,
+   "acc": "dash.directed",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgTF70_NJVr/"
+  },
+  {
+   "code": "DgS83X2hG40",
+   "views": 1,
+   "date": "2026-11-28",
+   "age": 2,
+   "acc": "dash.directed",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgS83X2hG40/"
+  },
+  {
+   "code": "DgShykOP-uJ",
+   "views": 1,
+   "date": "2026-11-28",
+   "age": 2,
+   "acc": "dash.directed",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgShykOP-uJ/"
+  },
+  {
+   "code": "DgSfqbchNH1",
+   "views": 3,
+   "date": "2026-11-28",
+   "age": 2,
+   "acc": "dash.directed",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgSfqbchNH1/"
+  },
+  {
+   "code": "DgNjpVKuobj",
+   "views": 2,
+   "date": "2026-11-26",
+   "age": 4,
+   "acc": "dash.directed",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgNjpVKuobj/"
+  },
+  {
+   "code": "DgNjPYKJh9r",
+   "views": 2,
+   "date": "2026-11-26",
+   "age": 4,
+   "acc": "dash.directed",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgNjPYKJh9r/"
+  },
+  {
+   "code": "DgNiiKchVG7",
+   "views": 1,
+   "date": "2026-11-26",
+   "age": 4,
+   "acc": "dash.directed",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgNiiKchVG7/"
+  },
+  {
+   "code": "DgI2X_AB8BY",
+   "views": 4,
+   "date": "2026-11-24",
+   "age": 6,
+   "acc": "dash.directed",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgI2X_AB8BY/"
+  },
+  {
+   "code": "DgI1YhWs5bE",
+   "views": 3,
+   "date": "2026-11-24",
+   "age": 6,
+   "acc": "dash.directed",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgI1YhWs5bE/"
+  },
+  {
+   "code": "DgI0QwCtfTD",
+   "views": 2,
+   "date": "2026-11-24",
+   "age": 6,
+   "acc": "dash.directed",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgI0QwCtfTD/"
+  },
+  {
+   "code": "DgTCvMqv_DT",
+   "views": 4,
+   "date": "2026-11-28",
+   "age": 2,
+   "acc": "aiwithremy",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgTCvMqv_DT/"
+  },
+  {
+   "code": "DgRHIIAzska",
+   "views": 6,
+   "date": "2026-11-28",
+   "age": 2,
+   "acc": "aiwithremy",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgRHIIAzska/"
+  },
+  {
+   "code": "DgQyfDlBqK8",
+   "views": 8,
+   "date": "2026-11-27",
+   "age": 3,
+   "acc": "aiwithremy",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgQyfDlBqK8/"
+  },
+  {
+   "code": "DgQd_SwiQtL",
+   "views": 5,
+   "date": "2026-11-27",
+   "age": 3,
+   "acc": "aiwithremy",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgQd_SwiQtL/"
+  },
+  {
+   "code": "DgONw8KBDKE",
+   "views": 7,
+   "date": "2026-11-26",
+   "age": 4,
+   "acc": "aiwithremy",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgONw8KBDKE/"
+  },
+  {
+   "code": "DgL9j14hvAZ",
+   "views": 10,
+   "date": "2026-11-26",
+   "age": 4,
+   "acc": "aiwithremy",
+   "mult": 0.0,
+   "url": "https://www.instagram.com/reel/DgL9j14hvAZ/"
+  }
+ ]
+}

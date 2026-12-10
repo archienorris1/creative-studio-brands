@@ -1,0 +1,297 @@
+{
+ "name": "carousel-ref-03",
+ "account": "mobileeditingclub",
+ "code": "DgLJQSUGgZ4",
+ "url": "https://www.instagram.com/p/DgLJQSUGgZ4/",
+ "date": "November 25, 2026",
+ "likes": "849",
+ "comments": "1,055",
+ "slides_with_images": 7,
+ "grounds": [
+  "#07140B",
+  "#08130E",
+  "#141C12",
+  "#331E1B",
+  "#39422F",
+  "#E4DCD1"
+ ],
+ "text_led_slides": 3,
+ "median_margins_pct_of_width": {
+  "left": 0.0,
+  "right": 0.0,
+  "top": 11.7,
+  "bottom": 12.2
+ },
+ "per_slide": [
+  {
+   "slide": "slide_01.png",
+   "ground": "#08130E",
+   "flat_ground_share": 0.26,
+   "text_led": false,
+   "margins_pct_of_width": {
+    "left": 0.0,
+    "right": 0.0,
+    "top": 10.6,
+    "bottom": 12.2
+   },
+   "brightness": 74,
+   "palette": [
+    [
+     "#0A150F",
+     0.23
+    ],
+    [
+     "#191913",
+     0.22
+    ],
+    [
+     "#383B26",
+     0.18
+    ],
+    [
+     "#F6F7F8",
+     0.14
+    ],
+    [
+     "#640A17",
+     0.14
+    ],
+    [
+     "#818270",
+     0.09
+    ]
+   ]
+  },
+  {
+   "slide": "slide_02.png",
+   "ground": "#39422F",
+   "flat_ground_share": 0.25,
+   "text_led": false,
+   "margins_pct_of_width": {
+    "left": 0.0,
+    "right": 0.0,
+    "top": 14.4,
+    "bottom": 12.2
+   },
+   "brightness": 102,
+   "palette": [
+    [
+     "#556045",
+     0.23
+    ],
+    [
+     "#3B4431",
+     0.22
+    ],
+    [
+     "#475039",
+     0.22
+    ],
+    [
+     "#C3C7BF",
+     0.19
+    ],
+    [
+     "#872723",
+     0.09
+    ],
+    [
+     "#A4A094",
+     0.05
+    ]
+   ]
+  },
+  {
+   "slide": "slide_03.png",
+   "ground": "#331E1B",
+   "flat_ground_share": 0.67,
+   "text_led": true,
+   "margins_pct_of_width": {
+    "left": 6.1,
+    "right": 10.6,
+    "top": 10.6,
+    "bottom": 12.2
+   },
+   "brightness": 75,
+   "palette": [
+    [
+     "#331E1B",
+     0.64
+    ],
+    [
+     "#A7978C",
+     0.22
+    ],
+    [
+     "#311E1A",
+     0.06
+    ],
+    [
+     "#971E18",
+     0.04
+    ],
+    [
+     "#331E1A",
+     0.03
+    ],
+    [
+     "#481714",
+     0.02
+    ]
+   ]
+  },
+  {
+   "slide": "slide_04.png",
+   "ground": "#07140B",
+   "flat_ground_share": 0.37,
+   "text_led": false,
+   "margins_pct_of_width": {
+    "left": 0.0,
+    "right": 0.0,
+    "top": 10.6,
+    "bottom": 12.2
+   },
+   "brightness": 72,
+   "palette": [
+    [
+     "#0B1A0F",
+     0.25
+    ],
+    [
+     "#7E8156",
+     0.25
+    ],
+    [
+     "#051109",
+     0.21
+    ],
+    [
+     "#575A3D",
+     0.13
+    ],
+    [
+     "#C3C5AE",
+     0.08
+    ],
+    [
+     "#371913",
+     0.08
+    ]
+   ]
+  },
+  {
+   "slide": "slide_05.png",
+   "ground": "#E4DCD1",
+   "flat_ground_share": 0.56,
+   "text_led": true,
+   "margins_pct_of_width": {
+    "left": 4.4,
+    "right": 4.4,
+    "top": 17.8,
+    "bottom": 12.2
+   },
+   "brightness": 163,
+   "palette": [
+    [
+     "#E4DCD1",
+     0.44
+    ],
+    [
+     "#32251D",
+     0.29
+    ],
+    [
+     "#E2DBD0",
+     0.14
+    ],
+    [
+     "#A39F8C",
+     0.09
+    ],
+    [
+     "#ECE7DF",
+     0.03
+    ],
+    [
+     "#DBE3DF",
+     0.01
+    ]
+   ]
+  },
+  {
+   "slide": "slide_06.png",
+   "ground": "#E4DCD1",
+   "flat_ground_share": 0.52,
+   "text_led": true,
+   "margins_pct_of_width": {
+    "left": 0.0,
+    "right": 0.0,
+    "top": 12.8,
+    "bottom": 12.8
+   },
+   "brightness": 157,
+   "palette": [
+    [
+     "#E4DCD1",
+     0.43
+    ],
+    [
+     "#32211B",
+     0.31
+    ],
+    [
+     "#E0DACF",
+     0.13
+    ],
+    [
+     "#8F8E7A",
+     0.09
+    ],
+    [
+     "#E9E4DB",
+     0.02
+    ],
+    [
+     "#D9E4E3",
+     0.01
+    ]
+   ]
+  },
+  {
+   "slide": "slide_07.png",
+   "ground": "#141C12",
+   "flat_ground_share": 0.06,
+   "text_led": false,
+   "margins_pct_of_width": null,
+   "brightness": 73,
+   "palette": [
+    [
+     "#331E1B",
+     0.32
+    ],
+    [
+     "#717C54",
+     0.2
+    ],
+    [
+     "#465638",
+     0.18
+    ],
+    [
+     "#1B1E17",
+     0.18
+    ],
+    [
+     "#ABB095",
+     0.09
+    ],
+    [
+     "#4E171F",
+     0.02
+    ]
+   ]
+  }
+ ],
+ "stills": "/Users/archienorris/Coding/Upper Floor/creative-studio/.runtime/ref-study/Upper Floor/carousel/DgLJQSUGgZ4",
+ "measured_with": "skills/carousel/scripts/still_study.py, 2026-12-01"
+}

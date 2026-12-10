@@ -1,0 +1,166 @@
+{
+  "name": "ref-07",
+  "brand": "AB Systems",
+  "form": "short",
+  "source": "https://www.instagram.com/reel/DgDRriVnFm8/",
+  "studied_from": 0.0,
+  "studied_seconds": 60.0,
+  "original": {
+    "width": 720,
+    "height": 1280,
+    "fps": 29.97,
+    "duration": 65.88,
+    "shape": "vertical"
+  },
+  "cuts": {
+    "threshold": 0.45,
+    "method": "share of lit pixels changed, 10 fps",
+    "whole": {
+      "count": 14,
+      "per_10s": 2.33,
+      "average_shot": 4.0,
+      "longest_hold": 13.2,
+      "at": [
+        7.4,
+        13.6,
+        15.6,
+        20.8,
+        34.0,
+        35.6,
+        36.0,
+        37.9,
+        38.2,
+        39.7,
+        45.8,
+        52.0,
+        54.1,
+        57.9
+      ]
+    },
+    "top_half": {
+      "count": 30,
+      "per_10s": 5.0,
+      "average_shot": 1.94,
+      "longest_hold": 5.2,
+      "at": [
+        3.4,
+        3.7,
+        7.4,
+        8.8,
+        13.6,
+        13.9,
+        15.6,
+        20.8,
+        22.8,
+        25.7,
+        29.2,
+        31.3,
+        32.0,
+        32.8,
+        34.0,
+        35.6,
+        36.0,
+        37.9,
+        38.2,
+        39.7,
+        41.3,
+        43.2,
+        44.9,
+        45.8,
+        46.7,
+        47.6,
+        48.0,
+        52.0,
+        54.1,
+        57.9
+      ]
+    },
+    "bottom_half": {
+      "count": 12,
+      "per_10s": 2.0,
+      "average_shot": 4.62,
+      "longest_hold": 13.2,
+      "at": [
+        7.4,
+        9.4,
+        15.6,
+        20.8,
+        34.0,
+        35.6,
+        37.9,
+        38.2,
+        39.7,
+        52.0,
+        54.1,
+        57.9
+      ]
+    }
+  },
+  "colors": {
+    "from": 0.0,
+    "to": 60.0,
+    "palette": [
+      {
+        "hex": "#181818",
+        "share": 80.1
+      },
+      {
+        "hex": "#585868",
+        "share": 9.7
+      },
+      {
+        "hex": "#A88878",
+        "share": 5.6
+      },
+      {
+        "hex": "#483838",
+        "share": 0.9
+      },
+      {
+        "hex": "#F8F8F8",
+        "share": 0.8
+      },
+      {
+        "hex": "#680808",
+        "share": 0.8
+      },
+      {
+        "hex": "#C8C8C8",
+        "share": 0.6
+      },
+      {
+        "hex": "#788888",
+        "share": 0.3
+      },
+      {
+        "hex": "#D87858",
+        "share": 0.2
+      },
+      {
+        "hex": "#981818",
+        "share": 0.2
+      }
+    ],
+    "accents": [
+      {
+        "hex": "#8F100F",
+        "share": 0.19
+      },
+      {
+        "hex": "#CF6F51",
+        "share": 0.09
+      },
+      {
+        "hex": "#7B0B09",
+        "share": 0.04
+      },
+      {
+        "hex": "#31CD95",
+        "share": 0.04
+      }
+    ],
+    "brightness_median": 17,
+    "dark_share": 81.4,
+    "light_share": 1.0
+  }
+}

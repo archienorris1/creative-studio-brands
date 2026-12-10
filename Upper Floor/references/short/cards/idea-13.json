@@ -1,0 +1,165 @@
+{
+ "name": "idea-13",
+ "brand": "Upper Floor",
+ "form": "short",
+ "source": "idea-13.mp4",
+ "studied_from": 0.0,
+ "studied_seconds": 43.87,
+ "original": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration": 43.87,
+  "shape": "vertical"
+ },
+ "cuts": {
+  "threshold": 0.45,
+  "method": "share of lit pixels changed, 10 fps",
+  "whole": {
+   "count": 0,
+   "per_10s": 0.0,
+   "average_shot": 43.9,
+   "longest_hold": 43.9,
+   "at": []
+  },
+  "top_half": {
+   "count": 0,
+   "per_10s": 0.0,
+   "average_shot": 43.9,
+   "longest_hold": 43.9,
+   "at": []
+  },
+  "bottom_half": {
+   "count": 1,
+   "per_10s": 0.23,
+   "average_shot": 21.95,
+   "longest_hold": 35.5,
+   "at": [
+    35.5
+   ]
+  },
+  "soft_whole": {
+   "threshold": 0.12,
+   "note": "any visible picture change, incl. inset graphics and big gestures",
+   "count": 44,
+   "per_10s": 10.02,
+   "average_shot": 0.98,
+   "longest_hold": 4.7,
+   "at": [
+    4.7,
+    5.6,
+    6.2,
+    6.7,
+    7.1,
+    8.0,
+    8.4,
+    10.5,
+    11.4,
+    11.9,
+    12.5,
+    13.9,
+    14.3,
+    15.7,
+    16.0,
+    16.5,
+    18.2,
+    18.5,
+    19.1,
+    20.0,
+    20.6,
+    21.0,
+    22.0,
+    22.3,
+    23.7,
+    24.2,
+    24.5,
+    26.7,
+    27.1,
+    27.9,
+    28.9,
+    29.5,
+    29.9,
+    30.4,
+    31.5,
+    31.9,
+    33.0,
+    33.4,
+    34.7,
+    35.1,
+    35.5,
+    36.1,
+    38.9,
+    42.6
+   ]
+  }
+ },
+ "colors": {
+  "from": 0.0,
+  "to": 43.87,
+  "palette": [
+   {
+    "hex": "#A89888",
+    "share": 46.5
+   },
+   {
+    "hex": "#586868",
+    "share": 23.4
+   },
+   {
+    "hex": "#684838",
+    "share": 10.0
+   },
+   {
+    "hex": "#C8C8B8",
+    "share": 4.9
+   },
+   {
+    "hex": "#383838",
+    "share": 4.9
+   },
+   {
+    "hex": "#987858",
+    "share": 3.6
+   },
+   {
+    "hex": "#F8F8F8",
+    "share": 3.2
+   },
+   {
+    "hex": "#788898",
+    "share": 1.2
+   },
+   {
+    "hex": "#180808",
+    "share": 0.7
+   },
+   {
+    "hex": "#98B8C8",
+    "share": 0.6
+   }
+  ],
+  "accents": [
+   {
+    "hex": "#A84B18",
+    "share": 0.06
+   },
+   {
+    "hex": "#AC3239",
+    "share": 0.04
+   },
+   {
+    "hex": "#984416",
+    "share": 0.04
+   },
+   {
+    "hex": "#A95529",
+    "share": 0.04
+   }
+  ],
+  "brightness_median": 139,
+  "dark_share": 7.2,
+  "light_share": 4.9
+ },
+ "account": "kolton.hustles",
+ "url": "https://www.instagram.com/reel/DfgP4qzs-r5/"
+}

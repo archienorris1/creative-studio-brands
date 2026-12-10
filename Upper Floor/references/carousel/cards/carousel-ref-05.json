@@ -1,0 +1,243 @@
+{
+ "name": "carousel-ref-05",
+ "account": "mobileeditingclub",
+ "code": "DfycFqRmiSF",
+ "url": "https://www.instagram.com/p/DfycFqRmiSF/",
+ "date": "November 14, 2026",
+ "likes": "907",
+ "comments": "978",
+ "slides_with_images": 6,
+ "grounds": [
+  "#2B290E",
+  "#331E1B",
+  "#3D7EB6",
+  "#915D41",
+  "#C2BF99",
+  "#F7F6F7"
+ ],
+ "text_led_slides": 2,
+ "median_margins_pct_of_width": {
+  "left": 8.05,
+  "right": 4.45,
+  "top": 16.7,
+  "bottom": 12.2
+ },
+ "per_slide": [
+  {
+   "slide": "slide_01.png",
+   "ground": "#F7F6F7",
+   "flat_ground_share": 0.13,
+   "text_led": false,
+   "margins_pct_of_width": null,
+   "brightness": 150,
+   "palette": [
+    [
+     "#D9A17D",
+     0.21
+    ],
+    [
+     "#603629",
+     0.2
+    ],
+    [
+     "#9B6B4C",
+     0.17
+    ],
+    [
+     "#C27B59",
+     0.16
+    ],
+    [
+     "#F9F6F5",
+     0.15
+    ],
+    [
+     "#DDD0B8",
+     0.12
+    ]
+   ]
+  },
+  {
+   "slide": "slide_02.png",
+   "ground": "#2B290E",
+   "flat_ground_share": 0.07,
+   "text_led": false,
+   "margins_pct_of_width": null,
+   "brightness": 135,
+   "palette": [
+    [
+     "#35320D",
+     0.22
+    ],
+    [
+     "#B5B06B",
+     0.2
+    ],
+    [
+     "#D2CB8A",
+     0.19
+    ],
+    [
+     "#5F5C24",
+     0.16
+    ],
+    [
+     "#898644",
+     0.13
+    ],
+    [
+     "#F0E3BE",
+     0.1
+    ]
+   ]
+  },
+  {
+   "slide": "slide_03.png",
+   "ground": "#3D7EB6",
+   "flat_ground_share": 0.03,
+   "text_led": false,
+   "margins_pct_of_width": null,
+   "brightness": 164,
+   "palette": [
+    [
+     "#E4E4EA",
+     0.23
+    ],
+    [
+     "#345678",
+     0.19
+    ],
+    [
+     "#4A8CC4",
+     0.18
+    ],
+    [
+     "#839DBA",
+     0.17
+    ],
+    [
+     "#EFEEF2",
+     0.12
+    ],
+    [
+     "#BEC7D7",
+     0.11
+    ]
+   ]
+  },
+  {
+   "slide": "slide_04.png",
+   "ground": "#C2BF99",
+   "flat_ground_share": 0.52,
+   "text_led": true,
+   "margins_pct_of_width": {
+    "left": 6.7,
+    "right": 0.0,
+    "top": 22.8,
+    "bottom": 12.2
+   },
+   "brightness": 163,
+   "palette": [
+    [
+     "#C3BC8D",
+     0.29
+    ],
+    [
+     "#A5A052",
+     0.24
+    ],
+    [
+     "#C3BF97",
+     0.23
+    ],
+    [
+     "#736F37",
+     0.13
+    ],
+    [
+     "#BAB579",
+     0.06
+    ],
+    [
+     "#CAC79F",
+     0.04
+    ]
+   ]
+  },
+  {
+   "slide": "slide_05.png",
+   "ground": "#915D41",
+   "flat_ground_share": 0.05,
+   "text_led": false,
+   "margins_pct_of_width": null,
+   "brightness": 146,
+   "palette": [
+    [
+     "#4F2B1F",
+     0.22
+    ],
+    [
+     "#DBD1CC",
+     0.21
+    ],
+    [
+     "#926049",
+     0.15
+    ],
+    [
+     "#B97C5B",
+     0.15
+    ],
+    [
+     "#CDBBB2",
+     0.15
+    ],
+    [
+     "#E6DDD8",
+     0.12
+    ]
+   ]
+  },
+  {
+   "slide": "slide_06.png",
+   "ground": "#331E1B",
+   "flat_ground_share": 0.7,
+   "text_led": true,
+   "margins_pct_of_width": {
+    "left": 9.4,
+    "right": 8.9,
+    "top": 10.6,
+    "bottom": 12.2
+   },
+   "brightness": 68,
+   "palette": [
+    [
+     "#331E1B",
+     0.64
+    ],
+    [
+     "#A18A75",
+     0.22
+    ],
+    [
+     "#3B1E16",
+     0.06
+    ],
+    [
+     "#2D1915",
+     0.04
+    ],
+    [
+     "#311E1A",
+     0.03
+    ],
+    [
+     "#331E1A",
+     0.0
+    ]
+   ]
+  }
+ ],
+ "stills": "/Users/archienorris/Coding/Upper Floor/creative-studio/.runtime/ref-study/Upper Floor/carousel/DfycFqRmiSF",
+ "measured_with": "skills/carousel/scripts/still_study.py, 2026-12-01"
+}

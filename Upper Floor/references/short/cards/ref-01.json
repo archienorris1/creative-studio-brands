@@ -1,0 +1,153 @@
+{
+ "name": "ref-01",
+ "brand": "Upper Floor",
+ "form": "short",
+ "source": "ref-01.mp4",
+ "studied_from": 0.0,
+ "studied_seconds": 35.83,
+ "original": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration": 35.8,
+  "shape": "vertical"
+ },
+ "cuts": {
+  "threshold": 0.45,
+  "method": "share of lit pixels changed, 10 fps",
+  "whole": {
+   "count": 0,
+   "per_10s": 0.0,
+   "average_shot": 35.8,
+   "longest_hold": 35.8,
+   "at": []
+  },
+  "top_half": {
+   "count": 0,
+   "per_10s": 0.0,
+   "average_shot": 35.8,
+   "longest_hold": 35.8,
+   "at": []
+  },
+  "bottom_half": {
+   "count": 1,
+   "per_10s": 0.28,
+   "average_shot": 17.9,
+   "longest_hold": 18.5,
+   "at": [
+    17.3
+   ]
+  },
+  "soft_whole": {
+   "threshold": 0.12,
+   "note": "any visible picture change, incl. inset graphics and big gestures",
+   "count": 32,
+   "per_10s": 8.94,
+   "average_shot": 1.08,
+   "longest_hold": 3.2,
+   "at": [
+    0.1,
+    0.7,
+    1.4,
+    3.1,
+    4.0,
+    5.1,
+    5.8,
+    7.1,
+    8.2,
+    9.1,
+    9.9,
+    10.7,
+    11.9,
+    12.3,
+    13.1,
+    13.7,
+    15.8,
+    16.5,
+    17.3,
+    18.3,
+    19.4,
+    20.4,
+    21.2,
+    23.1,
+    24.6,
+    26.1,
+    27.0,
+    28.4,
+    29.7,
+    30.7,
+    31.5,
+    32.6
+   ]
+  }
+ },
+ "colors": {
+  "from": 0.0,
+  "to": 35.83,
+  "palette": [
+   {
+    "hex": "#989888",
+    "share": 56.0
+   },
+   {
+    "hex": "#282828",
+    "share": 14.1
+   },
+   {
+    "hex": "#B8B8B8",
+    "share": 8.5
+   },
+   {
+    "hex": "#F8F8F8",
+    "share": 8.0
+   },
+   {
+    "hex": "#585858",
+    "share": 3.9
+   },
+   {
+    "hex": "#A86858",
+    "share": 3.3
+   },
+   {
+    "hex": "#F89878",
+    "share": 2.1
+   },
+   {
+    "hex": "#683828",
+    "share": 1.1
+   },
+   {
+    "hex": "#A8D8E8",
+    "share": 0.7
+   },
+   {
+    "hex": "#E8D8C8",
+    "share": 0.6
+   }
+  ],
+  "accents": [
+   {
+    "hex": "#F09074",
+    "share": 0.68
+   },
+   {
+    "hex": "#EFD86F",
+    "share": 0.29
+   },
+   {
+    "hex": "#CF6E55",
+    "share": 0.2
+   },
+   {
+    "hex": "#F99A83",
+    "share": 0.12
+   }
+  ],
+  "brightness_median": 152,
+  "dark_share": 14.0,
+  "light_share": 11.4
+ },
+ "account": "byjoeym",
+ "url": "https://www.instagram.com/reel/DfxyLtdzPMr/"
+}

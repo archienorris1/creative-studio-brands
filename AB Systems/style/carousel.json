@@ -1,0 +1,28 @@
+{
+  "brand": "AB Systems",
+  "status": "DRAFT 2026-12-01: from the five carousel cards in ../references/carousel/cards/ and the AB short-style pack. Archie approves before the first post.",
+  "size": [1080, 1350],
+  "colours": {
+    "ground": "#F3F0E9",
+    "ink": "#191A19",
+    "accent": "#2B3CF1",
+    "accent_on_dark": "#8C96FF",
+    "muted": "#5C5B57",
+    "card": "#FFFFFF",
+    "rule": "#DEDAD0"
+  },
+  "fonts": {
+    "sans": { "family": "IBM Plex Sans", "files": { "400": "fonts/ibm-plex-sans-400n-latin.woff2", "500": "fonts/ibm-plex-sans-500n-latin.woff2", "600": "fonts/ibm-plex-sans-600n-latin.woff2", "700": "fonts/ibm-plex-sans-700n-latin.woff2" } },
+    "accent": { "family": "IBM Plex Sans", "style": "normal", "weight": "700", "colour": "#2B3CF1", "files": { "700": "fonts/ibm-plex-sans-700n-latin.woff2" }, "rule": "AB has no serif: the accent word is Plex 700 in Cobalt, one per headline" }
+  },
+  "logo": { "on_light": "logo-ab-joinery.png", "on_dark": "logo-ab-joinery-on-dark.png", "height": 54, "top": 40 },
+  "type": {
+    "cover_headline": 132, "headline": 92, "headline_min": 60, "leading": 1.0, "tracking": "-0.025em",
+    "body": 32, "body_min": 26, "body_leading": 1.35, "label": 22
+  },
+  "grid": { "side_margin": 92, "safe_top": 150, "safe_bottom": 120, "headline_top": 176 },
+  "slides": { "min": 5, "max": 11 },
+  "page_cue": "SWIPE pill bottom right on every slide but the last",
+  "accent_use": "Cobalt only for: the accent word, the highlighted clause in body copy, step numbers, the keyword tag.",
+  "dark_slides": "Problem slide and CTA slide on Ink, type Ivory, accent words in accent_on_dark."
+}

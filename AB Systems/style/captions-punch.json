@@ -1,0 +1,21 @@
+{
+  "note": "AB Systems punch captions for Longs (rule 116). Plex Sans words, one Plex Serif Italic accent word per phrase (rule 102), ivory on the picture with a soft shadow, no box. Sits at chest height under the chin (rules 106, 107): run the cut-review face check on every captioned shot and lower punchCenterY if a phrase touches the chin. Load IBM Plex Serif Italic before rendering.",
+  "width": 1920,
+  "height": 1080,
+  "fontFamily": "Plex",
+  "fontWeight": 600,
+  "fontSize": 66,
+  "letterSpacing": "-0.02em",
+  "lineHeight": 1.1,
+  "color": "#F3F0E9",
+  "accentFontFamily": "IBM Plex Serif",
+  "accentFontStyle": "italic",
+  "accentFontWeight": 500,
+  "accentColor": "#F3F0E9",
+  "shadow": "0 2px 4px rgba(0,0,0,0.5), 0 3px 18px rgba(0,0,0,0.35)",
+  "maxWidth": 0.8,
+  "punchCenterY": 0.86,
+  "punchHold": 0.6,
+  "bigScale": 1.5,
+  "punchTransform": "none"
+}

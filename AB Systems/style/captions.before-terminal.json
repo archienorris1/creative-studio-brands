@@ -1,0 +1,22 @@
+{
+  "fontFamily": "Plex",
+  "fontWeight": 700,
+  "fontSize": 80,
+  "letterSpacing": "-0.01em",
+  "color": "#F3F0E9",
+  "activeColor": "#F3F0E9",
+  "emphasisColor": "#F3F0E9",
+  "activeBox": "#2B3CF1",
+  "activeBoxRadius": 14,
+  "strokeColor": "rgba(25,26,25,0.9)",
+  "strokeWidth": 0,
+  "shadow": "0 4px 18px rgba(0,0,0,0.6)",
+  "centerY": 0.52,
+  "maxWords": 3,
+  "animation": "pop",
+  "popScale": 1.1,
+  "inDuration": 0.14,
+  "emphasis": [],
+  "spelling": "en-GB",
+  "spellingSource": "Archie 2026-12-01: AB Systems sells to UK owners, captions in British spelling."
+}

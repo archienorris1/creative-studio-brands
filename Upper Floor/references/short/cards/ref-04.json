@@ -1,0 +1,132 @@
+{
+ "name": "ref-04",
+ "brand": "Upper Floor",
+ "form": "short",
+ "source": "ref-04.mp4",
+ "studied_from": 0.0,
+ "studied_seconds": 18.18,
+ "original": {
+  "width": 720,
+  "height": 1280,
+  "fps": 25.0,
+  "duration": 18.16,
+  "shape": "vertical"
+ },
+ "cuts": {
+  "threshold": 0.45,
+  "method": "share of lit pixels changed, 10 fps",
+  "whole": {
+   "count": 0,
+   "per_10s": 0.0,
+   "average_shot": 18.2,
+   "longest_hold": 18.2,
+   "at": []
+  },
+  "top_half": {
+   "count": 2,
+   "per_10s": 1.1,
+   "average_shot": 6.07,
+   "longest_hold": 10.9,
+   "at": [
+    10.9,
+    12.8
+   ]
+  },
+  "bottom_half": {
+   "count": 0,
+   "per_10s": 0.0,
+   "average_shot": 18.2,
+   "longest_hold": 18.2,
+   "at": []
+  },
+  "soft_whole": {
+   "threshold": 0.12,
+   "note": "any visible picture change, incl. inset graphics and big gestures",
+   "count": 10,
+   "per_10s": 5.49,
+   "average_shot": 1.65,
+   "longest_hold": 3.2,
+   "at": [
+    2.3,
+    3.5,
+    5.0,
+    6.7,
+    7.5,
+    8.4,
+    9.3,
+    10.9,
+    12.8,
+    15.0
+   ]
+  }
+ },
+ "colors": {
+  "from": 0.0,
+  "to": 18.18,
+  "palette": [
+   {
+    "hex": "#686858",
+    "share": 45.6
+   },
+   {
+    "hex": "#989898",
+    "share": 17.3
+   },
+   {
+    "hex": "#181818",
+    "share": 13.1
+   },
+   {
+    "hex": "#B8D8E8",
+    "share": 9.6
+   },
+   {
+    "hex": "#F8F8F8",
+    "share": 5.1
+   },
+   {
+    "hex": "#483838",
+    "share": 4.0
+   },
+   {
+    "hex": "#987868",
+    "share": 2.2
+   },
+   {
+    "hex": "#586888",
+    "share": 1.2
+   },
+   {
+    "hex": "#98A8C8",
+    "share": 0.7
+   },
+   {
+    "hex": "#C8C8B8",
+    "share": 0.6
+   }
+  ],
+  "accents": [
+   {
+    "hex": "#8C5110",
+    "share": 0.01
+   },
+   {
+    "hex": "#E9C86C",
+    "share": 0.01
+   },
+   {
+    "hex": "#D1D402",
+    "share": 0.01
+   },
+   {
+    "hex": "#F3F508",
+    "share": 0.0
+   }
+  ],
+  "brightness_median": 98,
+  "dark_share": 14.0,
+  "light_share": 11.9
+ },
+ "account": "byjoeym",
+ "url": "https://www.instagram.com/reel/DfWd4f8vzcZ/"
+}

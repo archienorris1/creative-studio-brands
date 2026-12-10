@@ -1,0 +1,186 @@
+{
+ "name": "idea-09",
+ "brand": "Upper Floor",
+ "form": "short",
+ "source": "idea-09.mp4",
+ "studied_from": 0.0,
+ "studied_seconds": 30.03,
+ "original": {
+  "width": 960,
+  "height": 720,
+  "fps": 24.0,
+  "duration": 30.04,
+  "shape": "landscape"
+ },
+ "cuts": {
+  "threshold": 0.45,
+  "method": "share of lit pixels changed, 10 fps",
+  "whole": {
+   "count": 10,
+   "per_10s": 3.33,
+   "average_shot": 2.73,
+   "longest_hold": 8.1,
+   "at": [
+    1.8,
+    4.2,
+    6.0,
+    10.7,
+    18.8,
+    20.8,
+    22.5,
+    25.3,
+    27.2,
+    28.9
+   ]
+  },
+  "top_half": {
+   "count": 9,
+   "per_10s": 3.0,
+   "average_shot": 3.0,
+   "longest_hold": 8.1,
+   "at": [
+    1.8,
+    4.2,
+    10.7,
+    18.8,
+    20.8,
+    22.5,
+    25.3,
+    27.2,
+    28.9
+   ]
+  },
+  "bottom_half": {
+   "count": 12,
+   "per_10s": 4.0,
+   "average_shot": 2.31,
+   "longest_hold": 4.7,
+   "at": [
+    1.8,
+    4.2,
+    6.0,
+    10.7,
+    13.5,
+    16.1,
+    18.8,
+    20.8,
+    22.5,
+    25.3,
+    27.2,
+    28.9
+   ]
+  },
+  "soft_whole": {
+   "threshold": 0.12,
+   "note": "any visible picture change, incl. inset graphics and big gestures",
+   "count": 33,
+   "per_10s": 11.0,
+   "average_shot": 0.88,
+   "longest_hold": 2.7,
+   "at": [
+    1.0,
+    1.8,
+    2.1,
+    2.5,
+    2.9,
+    3.3,
+    3.6,
+    4.2,
+    4.6,
+    4.9,
+    5.3,
+    5.8,
+    6.2,
+    8.8,
+    9.3,
+    9.8,
+    10.2,
+    10.5,
+    11.3,
+    11.8,
+    13.5,
+    16.1,
+    18.8,
+    20.8,
+    22.5,
+    23.0,
+    23.5,
+    25.3,
+    25.6,
+    27.2,
+    28.0,
+    28.3,
+    28.7
+   ]
+  }
+ },
+ "colors": {
+  "from": 0.0,
+  "to": 30.03,
+  "palette": [
+   {
+    "hex": "#080808",
+    "share": 27.8
+   },
+   {
+    "hex": "#381818",
+    "share": 25.8
+   },
+   {
+    "hex": "#683828",
+    "share": 13.1
+   },
+   {
+    "hex": "#A87868",
+    "share": 12.5
+   },
+   {
+    "hex": "#384848",
+    "share": 9.5
+   },
+   {
+    "hex": "#785858",
+    "share": 2.6
+   },
+   {
+    "hex": "#084858",
+    "share": 2.0
+   },
+   {
+    "hex": "#386878",
+    "share": 1.8
+   },
+   {
+    "hex": "#D8B8A8",
+    "share": 1.2
+   },
+   {
+    "hex": "#D88848",
+    "share": 0.4
+   }
+  ],
+  "accents": [
+   {
+    "hex": "#D48A4D",
+    "share": 0.14
+   },
+   {
+    "hex": "#CD7150",
+    "share": 0.12
+   },
+   {
+    "hex": "#CA7632",
+    "share": 0.1
+   },
+   {
+    "hex": "#B26B31",
+    "share": 0.09
+   }
+  ],
+  "brightness_median": 53,
+  "dark_share": 56.6,
+  "light_share": 0.4
+ },
+ "account": "sega.cut",
+ "url": "https://www.instagram.com/reel/Dfxc-d8SFPG/"
+}

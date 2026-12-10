@@ -1,0 +1,386 @@
+{
+ "round": "2026-12-01",
+ "brand": "AB Systems",
+ "format": "Shorts and carousels",
+ "summary": "14 ideas from 6 creators (72 reels, 16 carousels read logged out, no Apify): 9 problem-led, 4 industry tests, 1 case study.",
+ "ideas": [
+  {
+   "industry": "Any enquiry-led business",
+   "star": true,
+   "needs": "Screens of the sequence with test data only.",
+   "ticked": false,
+   "note": "",
+   "lead": "Problem-led",
+   "id": "c1",
+   "title": "AB Systems - The quote follow-up that runs itself",
+   "type": "Build walkthrough",
+   "format": "Carousel",
+   "length": "8 to 10 slides",
+   "pitch": "Step by step, the three-message follow-up AB sets up so no quote goes unchased, one real screen per step.",
+   "pain": "Quotes go out and nobody follows up.",
+   "hook": "How to build a quote follow-up that runs itself",
+   "giveaway": "Comment FOLLOWUP: the three messages word for word and when each sends.",
+   "build": "The follow-up sequence AB sets up for clients, shown on AB screens with test data.",
+   "angle": "raycfu build-walkthrough template (Step N over a real screen, context slide, payoff, keyword).",
+   "sources": [
+    {
+     "label": "raycfu: build walkthrough carousel, 1,763 comments",
+     "url": "https://www.instagram.com/p/DgWKEQDFWIw/"
+    },
+    {
+     "label": "raycfu: same template re-used, 347 comments",
+     "url": "https://www.instagram.com/p/DgBZO0flcV4/"
+    }
+   ]
+  },
+  {
+   "industry": "Any enquiry-led business",
+   "star": true,
+   "needs": "A working test build and a test number. Any reply-rate figure must be a verified source.",
+   "ticked": false,
+   "note": "",
+   "lead": "Problem-led",
+   "id": "s1",
+   "title": "AB Systems - Missed call, text back in 60 seconds",
+   "type": "Side-by-side demo",
+   "format": "Short",
+   "length": "30 to 40 s",
+   "pitch": "Ring the business, let it ring out, and the text lands before you put the phone down.",
+   "pain": "Missed calls become lost jobs.",
+   "hook": "Method hook 1: Why is no one talking about the calls you never call back?",
+   "giveaway": "Comment CALLBACK: the exact text and how to set it up.",
+   "build": "A missed-call text-back AB builds, recorded live on a test number.",
+   "angle": "nateherkai side-by-side proof: the demo is the payoff inside 20 s.",
+   "sources": [
+    {
+     "label": "nateherkai: tool shown working, comment for it",
+     "url": "https://www.instagram.com/reel/DdhR21VBfQH/",
+     "multiple": 24.9
+    },
+    {
+     "label": "nateherkai: 1M views, picture changes every second",
+     "url": "https://www.instagram.com/reel/DbLuwUVlE9Z/",
+     "multiple": 45.4
+    }
+   ]
+  },
+  {
+   "industry": "Any enquiry-led business",
+   "star": true,
+   "needs": "",
+   "ticked": false,
+   "note": "",
+   "lead": "Problem-led",
+   "id": "c2",
+   "title": "AB Systems - Write down one job and we can automate it",
+   "type": "Framework",
+   "format": "Carousel",
+   "length": "6 to 8 slides",
+   "pitch": "The one-page job sheet: what triggers it, who does it, what it needs, what done looks like. If you can fill it in, it can be automated.",
+   "pain": "Owners know admin eats the week but not which job to fix first.",
+   "hook": "The one page that tells you what to automate first",
+   "giveaway": "Comment JOBSHEET: the blank one-page sheet.",
+   "build": "The discovery step AB runs before any build (how work comes in, where it gets stuck).",
+   "angle": "olivermerrick \"every desk is one job, written down in plain English\"; kallaway numbered framework layout.",
+   "sources": [
+    {
+     "label": "olivermerrick___: one job per desk, comment for the guide",
+     "url": "https://www.instagram.com/reel/DgIAwL2yD1n/",
+     "multiple": 2.3
+    },
+    {
+     "label": "kallawaymarketing: numbered framework carousel, 642 comments",
+     "url": "https://www.instagram.com/p/DgWU3bbjo7Z/"
+    }
+   ]
+  },
+  {
+   "industry": "Any enquiry-led business",
+   "star": false,
+   "needs": "",
+   "ticked": false,
+   "note": "",
+   "lead": "Problem-led",
+   "id": "c3",
+   "title": "AB Systems - What happens to an enquiry after 6pm",
+   "type": "Before and after",
+   "format": "Carousel",
+   "length": "6 slides",
+   "pitch": "The same evening enquiry, two ways: sits until the morning, or answered, booked and logged while the owner is off.",
+   "pain": "Enquiries that arrive after hours wait until the next day, when the buyer has moved on.",
+   "hook": "Your best enquiry arrives at 9pm. Then what?",
+   "giveaway": "Comment AFTERHOURS: the flow as a one-page diagram.",
+   "build": "An AB enquiry flow (instant reply, booking link, logged in the CRM) drawn as input, step, output boxes.",
+   "angle": "kallaway Format Finder \"How it works\" three-box flow diagram.",
+   "sources": [
+    {
+     "label": "kallawaymarketing: flow-diagram tool carousel, 194 comments",
+     "url": "https://www.instagram.com/p/DgY1M54jpdX/"
+    }
+   ]
+  },
+  {
+   "industry": "Any enquiry-led business",
+   "star": false,
+   "needs": "",
+   "ticked": false,
+   "note": "",
+   "lead": "Problem-led",
+   "id": "c4",
+   "title": "AB Systems - The five places enquiries go missing",
+   "type": "Checklist",
+   "format": "Carousel",
+   "length": "7 slides",
+   "pitch": "Phone, email, website form, social DMs, WhatsApp: where each one leaks and the one fix for each.",
+   "pain": "Leads arrive in five places and nobody owns all five.",
+   "hook": "Your enquiries come in five ways. You are probably watching two.",
+   "giveaway": "Comment LEAKS: the checklist to audit all five this week.",
+   "build": "The AB Sales System discovery checklist.",
+   "angle": "kallaway numbered list slides; recap grid at the end.",
+   "sources": [
+    {
+     "label": "kallawaymarketing: numbered framework carousel, 642 comments",
+     "url": "https://www.instagram.com/p/DgWU3bbjo7Z/"
+    }
+   ]
+  },
+  {
+   "industry": "Any enquiry-led business",
+   "star": false,
+   "needs": "",
+   "ticked": false,
+   "note": "",
+   "lead": "Problem-led",
+   "id": "c5",
+   "title": "AB Systems - The four systems every enquiry business runs on",
+   "type": "Framework",
+   "format": "Carousel",
+   "length": "7 slides",
+   "pitch": "Marketing, Sales, Fulfilment, Operations: what each one is, the one job in each that is usually manual, and what it looks like automated.",
+   "pain": "Owners buy tools one at a time without a picture of the whole.",
+   "hook": "Every business that wins work by enquiry runs on four systems",
+   "giveaway": "Comment SYSTEMS: the one-page map.",
+   "build": "AB's own four frameworks from absystems.io.",
+   "angle": "kallaway framework carousel (step, diagram, example).",
+   "sources": [
+    {
+     "label": "kallawaymarketing: numbered framework carousel, 642 comments",
+     "url": "https://www.instagram.com/p/DgWU3bbjo7Z/"
+    }
+   ]
+  },
+  {
+   "industry": "Any enquiry-led business",
+   "star": false,
+   "needs": "Verify every feature on screen is live and available in the UK before scripting.",
+   "ticked": false,
+   "note": "",
+   "lead": "Problem-led",
+   "id": "s2",
+   "title": "AB Systems - You can just ask your inbox",
+   "type": "News-led setup",
+   "format": "Short",
+   "length": "30 to 40 s",
+   "pitch": "Connect your email to an AI assistant and three admin jobs you can hand over this week, shown on screen.",
+   "pain": "Hours a week lost to searching and replying to the same emails.",
+   "hook": "Method hook 5: Fun fact you didn't know about your inbox...",
+   "giveaway": "Comment INBOX: the three prompts.",
+   "build": "Real connector setup on an AB test account.",
+   "angle": "kallaway \"/analyze\" (947k): one command, then the result; nateherkai short setup list after a news drop.",
+   "sources": [
+    {
+     "label": "kallawaymarketing: one command then the result, 947k",
+     "url": "https://www.instagram.com/reel/DZU1D_8OI62/",
+     "multiple": 14.6
+    },
+    {
+     "label": "nateherkai: setup list, comment for it",
+     "url": "https://www.instagram.com/reel/DgYpNU3RnUY/",
+     "multiple": 2.8
+    }
+   ]
+  },
+  {
+   "industry": "Any enquiry-led business",
+   "star": false,
+   "needs": "Archie runs the test first. No figures until it is done; never name the businesses.",
+   "ticked": false,
+   "note": "",
+   "lead": "Problem-led",
+   "id": "s3",
+   "title": "AB Systems - I enquired at five local businesses. Here is who replied",
+   "type": "Tear-down",
+   "format": "Short",
+   "length": "45 to 60 s",
+   "pitch": "A real test: the same enquiry to five businesses in one trade, timed, with what the fastest did differently.",
+   "pain": "Owners assume they reply quickly.",
+   "hook": "Method hook 6: I want you to think about this: [real result of the test]",
+   "giveaway": "none",
+   "build": "A test AB actually runs; businesses not named on screen.",
+   "angle": "aiwithremy lo-fi proof (real phone, real screen); raycfu figure in the first line.",
+   "sources": [
+    {
+     "label": "aiwithremy: lo-fi proof carousel, 2,298 comments (41x his carousel median)",
+     "url": "https://www.instagram.com/p/Df58IfRERQv/"
+    },
+    {
+     "label": "raycfu: the figure is the hook, 1.2M",
+     "url": "https://www.instagram.com/reel/DVzhP3Cj8ZL/",
+     "multiple": 53.3
+    }
+   ]
+  },
+  {
+   "industry": "Any enquiry-led business",
+   "star": false,
+   "needs": "Test data only on screen.",
+   "ticked": false,
+   "note": "",
+   "lead": "Problem-led",
+   "id": "c6",
+   "title": "AB Systems - Built it, here is the real screen",
+   "type": "Lo-fi proof",
+   "format": "Carousel",
+   "length": "4 slides",
+   "pitch": "Phone photos of a real AB build running on a laptop, two lines of text per slide, comment for the walkthrough.",
+   "pain": "Owners do not believe a system can be that simple to use.",
+   "hook": "This is what a missed enquiry looks like now",
+   "giveaway": "Comment BUILD: the walkthrough.",
+   "build": "Any real AB build (Prospect Scout alerts with test data is the easiest).",
+   "angle": "aiwithremy clipping carousel (2,298 comments) with AB type instead of Instagram text boxes.",
+   "sources": [
+    {
+     "label": "aiwithremy: lo-fi proof carousel, 2,298 comments (41x his carousel median)",
+     "url": "https://www.instagram.com/p/Df58IfRERQv/"
+    }
+   ]
+  },
+  {
+   "industry": "Trades (plumbing)",
+   "star": false,
+   "needs": "",
+   "ticked": false,
+   "note": "",
+   "lead": "Industry test",
+   "id": "i1",
+   "title": "AB Systems - 3 things I would automate first in a plumbing business",
+   "type": "Industry list",
+   "format": "Short",
+   "length": "35 to 45 s",
+   "pitch": "Missed-call text back, quote follow-up, review request after the job. One line each, why it pays.",
+   "pain": "Plumbers are on a job when the phone rings.",
+   "hook": "If I ran a plumbing business, these are the first three things I would automate",
+   "giveaway": "Comment PLUMBER: the three setups.",
+   "build": "Three AB builds that suit trades.",
+   "angle": "raycfu \"3 Claude plugins\" list (290k, 12.9x).",
+   "sources": [
+    {
+     "label": "raycfu: list of three, 290k",
+     "url": "https://www.instagram.com/reel/DWXcv2ljy0q/",
+     "multiple": 12.9
+    }
+   ]
+  },
+  {
+   "industry": "Estate and letting agents",
+   "star": false,
+   "needs": "",
+   "ticked": false,
+   "note": "",
+   "lead": "Industry test",
+   "id": "i2",
+   "title": "AB Systems - The viewing that books itself",
+   "type": "Industry build",
+   "format": "Carousel",
+   "length": "7 slides",
+   "pitch": "Portal enquiry in, viewing slot offered, reminder sent, feedback asked, all without a phone call.",
+   "pain": "Agents lose evenings chasing viewings.",
+   "hook": "How to build a viewing flow that books itself",
+   "giveaway": "Comment VIEWING: the flow.",
+   "build": "An AB booking and follow-up flow adapted to viewings.",
+   "angle": "raycfu build-walkthrough carousel.",
+   "sources": [
+    {
+     "label": "raycfu: build walkthrough carousel, 1,763 comments",
+     "url": "https://www.instagram.com/p/DgWKEQDFWIw/"
+    }
+   ]
+  },
+  {
+   "industry": "Clinics and dental",
+   "star": false,
+   "needs": "No no-show statistics unless sourced and verified.",
+   "ticked": false,
+   "note": "",
+   "lead": "Industry test",
+   "id": "i3",
+   "title": "AB Systems - Fewer no-shows without another phone call",
+   "type": "Industry list",
+   "format": "Short",
+   "length": "30 to 40 s",
+   "pitch": "Reminder timing, one-tap rebooking, and a waitlist that fills the gap.",
+   "pain": "No-shows leave empty chairs.",
+   "hook": "Method hook 3: The common approach to no-shows is misguided.",
+   "giveaway": "Comment NOSHOW: the reminder messages.",
+   "build": "A reminder and rebooking flow AB can build.",
+   "angle": "nateherkai setup list.",
+   "sources": [
+    {
+     "label": "nateherkai: comment for the skill, 393k",
+     "url": "https://www.instagram.com/reel/DeaxjcMBKBy/",
+     "multiple": 17.8
+    }
+   ]
+  },
+  {
+   "industry": "Accountants and bookkeepers",
+   "star": false,
+   "needs": "",
+   "ticked": false,
+   "note": "",
+   "lead": "Industry test",
+   "id": "i4",
+   "title": "AB Systems - Stop chasing clients for documents",
+   "type": "Industry build",
+   "format": "Carousel",
+   "length": "6 to 8 slides",
+   "pitch": "A checklist link per client, automatic nudges, and a dashboard of who has sent what.",
+   "pain": "Year-end is spent chasing paperwork.",
+   "hook": "How to build a document chaser your clients actually answer",
+   "giveaway": "Comment DOCS: the nudge messages.",
+   "build": "An AB client-portal style checklist and reminder flow.",
+   "angle": "raycfu build walkthrough.",
+   "sources": [
+    {
+     "label": "raycfu: build walkthrough carousel, 1,763 comments",
+     "url": "https://www.instagram.com/p/DgWKEQDFWIw/"
+    }
+   ]
+  },
+  {
+   "industry": "Auction houses",
+   "star": false,
+   "needs": "The client's OK and the real numbers they will share. No figures until then.",
+   "ticked": false,
+   "note": "",
+   "lead": "Proof",
+   "id": "p1",
+   "title": "AB Systems - Auction house enquiries, before and after",
+   "type": "Case study",
+   "format": "Carousel",
+   "length": "7 to 8 slides",
+   "pitch": "The real auction enquiry management build from absystems.io, step by step, with the before and after the client agrees to share.",
+   "pain": "Valuation enquiries pile up in one inbox.",
+   "hook": "How we rebuilt an auction house's enquiry inbox",
+   "giveaway": "none",
+   "build": "The auction enquiry management case study (absystems.io/work/auction-enquiry-management).",
+   "angle": "raycfu build walkthrough with a payoff slide.",
+   "sources": [
+    {
+     "label": "raycfu: build walkthrough carousel, 1,763 comments",
+     "url": "https://www.instagram.com/p/DgWKEQDFWIw/"
+    }
+   ]
+  }
+ ]
+}

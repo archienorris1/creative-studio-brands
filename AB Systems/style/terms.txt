@@ -1,0 +1,20 @@
+# AB Systems caption terms: written exactly as they should appear in captions.
+# Sent to whisper as its prompt, and close misspellings are corrected after transcription (tools/caption_text.py).
+# From the brief (2026-12-01) plus the tools named in AB scripts, ideas and projects.
+AB Systems
+Supabase
+Vercel
+Resend
+Miro
+Zapier
+n8n
+Airtable
+HubSpot
+Xero
+QuickBooks
+WhatsApp
+Notion
+Framer
+Figma
+ChatGPT
+Claude

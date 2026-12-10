@@ -1,0 +1,220 @@
+{
+ "name": "idea-03",
+ "brand": "Upper Floor",
+ "form": "short",
+ "source": "idea-03.mp4",
+ "studied_from": 0.0,
+ "studied_seconds": 60.0,
+ "original": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration": 61.7,
+  "shape": "vertical"
+ },
+ "cuts": {
+  "threshold": 0.45,
+  "method": "share of lit pixels changed, 10 fps",
+  "whole": {
+   "count": 18,
+   "per_10s": 3.0,
+   "average_shot": 3.16,
+   "longest_hold": 13.8,
+   "at": [
+    4.4,
+    5.9,
+    9.1,
+    10.1,
+    13.3,
+    14.6,
+    15.2,
+    29.0,
+    32.5,
+    35.3,
+    37.6,
+    40.1,
+    48.3,
+    49.9,
+    50.6,
+    54.8,
+    56.3,
+    59.0
+   ]
+  },
+  "top_half": {
+   "count": 20,
+   "per_10s": 3.33,
+   "average_shot": 2.86,
+   "longest_hold": 12.2,
+   "at": [
+    4.4,
+    5.5,
+    5.9,
+    10.1,
+    13.3,
+    14.6,
+    15.2,
+    27.4,
+    29.0,
+    29.4,
+    32.5,
+    35.3,
+    37.6,
+    40.1,
+    48.3,
+    49.9,
+    50.6,
+    54.8,
+    56.3,
+    59.0
+   ]
+  },
+  "bottom_half": {
+   "count": 18,
+   "per_10s": 3.0,
+   "average_shot": 3.16,
+   "longest_hold": 9.7,
+   "at": [
+    4.4,
+    5.9,
+    9.1,
+    13.3,
+    14.6,
+    15.2,
+    19.3,
+    29.0,
+    32.5,
+    35.3,
+    37.6,
+    40.1,
+    48.3,
+    49.9,
+    50.6,
+    54.8,
+    56.3,
+    59.0
+   ]
+  },
+  "soft_whole": {
+   "threshold": 0.12,
+   "note": "any visible picture change, incl. inset graphics and big gestures",
+   "count": 42,
+   "per_10s": 7.0,
+   "average_shot": 1.4,
+   "longest_hold": 4.4,
+   "at": [
+    4.4,
+    5.5,
+    5.9,
+    7.5,
+    8.9,
+    10.0,
+    10.3,
+    10.7,
+    11.8,
+    12.4,
+    13.3,
+    14.0,
+    14.6,
+    14.9,
+    15.5,
+    16.1,
+    16.5,
+    17.0,
+    19.3,
+    20.6,
+    21.7,
+    22.1,
+    23.1,
+    27.4,
+    28.5,
+    29.0,
+    29.3,
+    32.5,
+    35.3,
+    37.6,
+    40.1,
+    43.2,
+    43.6,
+    47.6,
+    48.3,
+    48.9,
+    49.6,
+    50.6,
+    52.3,
+    54.8,
+    56.3,
+    59.0
+   ]
+  }
+ },
+ "colors": {
+  "from": 0.0,
+  "to": 60.0,
+  "palette": [
+   {
+    "hex": "#F8F8F8",
+    "share": 41.3
+   },
+   {
+    "hex": "#080808",
+    "share": 11.6
+   },
+   {
+    "hex": "#382828",
+    "share": 10.0
+   },
+   {
+    "hex": "#686868",
+    "share": 7.9
+   },
+   {
+    "hex": "#C8C8C8",
+    "share": 6.1
+   },
+   {
+    "hex": "#F8B898",
+    "share": 2.7
+   },
+   {
+    "hex": "#989898",
+    "share": 2.6
+   },
+   {
+    "hex": "#987868",
+    "share": 2.3
+   },
+   {
+    "hex": "#784838",
+    "share": 2.1
+   },
+   {
+    "hex": "#5898E8",
+    "share": 2.1
+   }
+  ],
+  "accents": [
+   {
+    "hex": "#00448C",
+    "share": 0.98
+   },
+   {
+    "hex": "#CA2F92",
+    "share": 0.52
+   },
+   {
+    "hex": "#4F95EA",
+    "share": 0.43
+   },
+   {
+    "hex": "#6EA8F0",
+    "share": 0.42
+   }
+  ],
+  "brightness_median": 174,
+  "dark_share": 22.5,
+  "light_share": 44.1
+ },
+ "account": "bazouzii",
+ "url": "https://www.instagram.com/reel/DgLOghovJ7Z/"
+}

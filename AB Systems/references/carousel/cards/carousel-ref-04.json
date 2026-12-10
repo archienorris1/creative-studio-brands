@@ -1,0 +1,221 @@
+{
+ "name": "carousel-ref-04",
+ "account": "kallawaymarketing",
+ "code": "DgY1M54jpdX",
+ "url": "https://www.instagram.com/p/DgY1M54jpdX/",
+ "date": "November 30, 2026",
+ "likes": "135",
+ "comments": "194",
+ "slides_captured": 5,
+ "grounds": [
+  "#0F0D0E",
+  "#191715"
+ ],
+ "text_led_slides": 3,
+ "median_margins_pct_of_width": {
+  "left": 0.0,
+  "right": 0.0,
+  "top": 10.0,
+  "bottom": 11.7
+ },
+ "per_slide": [
+  {
+   "slide": "slide_01.png",
+   "ground": "#191715",
+   "flat_ground_share": 0.32,
+   "text_led": false,
+   "margins_pct_of_width": {
+    "left": 1.1,
+    "right": 0.0,
+    "top": 11.1,
+    "bottom": 11.7
+   },
+   "brightness": 67,
+   "palette": [
+    [
+     "#171815",
+     0.24
+    ],
+    [
+     "#353732",
+     0.22
+    ],
+    [
+     "#241917",
+     0.2
+    ],
+    [
+     "#6B6A69",
+     0.13
+    ],
+    [
+     "#BFBEBE",
+     0.12
+    ],
+    [
+     "#791011",
+     0.08
+    ]
+   ]
+  },
+  {
+   "slide": "slide_02.png",
+   "ground": "#0F0D0E",
+   "flat_ground_share": 0.44,
+   "text_led": false,
+   "margins_pct_of_width": {
+    "left": 0.0,
+    "right": 0.0,
+    "top": 10.0,
+    "bottom": 18.3
+   },
+   "brightness": 34,
+   "palette": [
+    [
+     "#0D0D0E",
+     0.4
+    ],
+    [
+     "#161824",
+     0.25
+    ],
+    [
+     "#2A2B31",
+     0.2
+    ],
+    [
+     "#6B6E73",
+     0.08
+    ],
+    [
+     "#0A0E13",
+     0.05
+    ],
+    [
+     "#210D0E",
+     0.03
+    ]
+   ]
+  },
+  {
+   "slide": "slide_03.png",
+   "ground": "#0F0D0E",
+   "flat_ground_share": 0.54,
+   "text_led": true,
+   "margins_pct_of_width": {
+    "left": 0.0,
+    "right": 11.7,
+    "top": 10.0,
+    "bottom": 11.7
+   },
+   "brightness": 36,
+   "palette": [
+    [
+     "#0E0D0E",
+     0.35
+    ],
+    [
+     "#16191F",
+     0.21
+    ],
+    [
+     "#323337",
+     0.15
+    ],
+    [
+     "#0B0C0D",
+     0.14
+    ],
+    [
+     "#737E78",
+     0.11
+    ],
+    [
+     "#230E10",
+     0.05
+    ]
+   ]
+  },
+  {
+   "slide": "slide_04.png",
+   "ground": "#0F0D0E",
+   "flat_ground_share": 0.67,
+   "text_led": true,
+   "margins_pct_of_width": {
+    "left": 16.1,
+    "right": 0.0,
+    "top": 10.0,
+    "bottom": 11.7
+   },
+   "brightness": 28,
+   "palette": [
+    [
+     "#0B0C0D",
+     0.26
+    ],
+    [
+     "#0E100E",
+     0.26
+    ],
+    [
+     "#211E1F",
+     0.2
+    ],
+    [
+     "#191313",
+     0.11
+    ],
+    [
+     "#150C0E",
+     0.09
+    ],
+    [
+     "#5D5B5C",
+     0.08
+    ]
+   ]
+  },
+  {
+   "slide": "slide_05.png",
+   "ground": "#0F0D0E",
+   "flat_ground_share": 0.72,
+   "text_led": true,
+   "margins_pct_of_width": {
+    "left": 0.0,
+    "right": 8.9,
+    "top": 10.0,
+    "bottom": 43.3
+   },
+   "brightness": 25,
+   "palette": [
+    [
+     "#0D0F0E",
+     0.29
+    ],
+    [
+     "#0C0C0D",
+     0.23
+    ],
+    [
+     "#151413",
+     0.2
+    ],
+    [
+     "#2E0B0D",
+     0.11
+    ],
+    [
+     "#180F0F",
+     0.1
+    ],
+    [
+     "#434141",
+     0.07
+    ]
+   ]
+  }
+ ],
+ "stills": "/Users/archienorris/Coding/Upper Floor/creative-studio/.runtime/ref-study/AB Systems/carousel-v3/DgY1M54jpdX",
+ "measured_with": "upper-floor carousel skill scripts/still_study.py, 2026-12-01",
+ "note": "Animated slides are captured mid-animation; a few stills show partial lines."
+}

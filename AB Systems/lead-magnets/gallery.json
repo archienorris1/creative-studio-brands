@@ -1,0 +1,107 @@
+[
+  {
+    "keyword": "STAFF",
+    "title": "The chief of staff prompt",
+    "type": "Builder",
+    "artifact": "https://claude.ai/artifact/Dr8YqAsgrzH5xn8wyCRXK1",
+    "source": "_2026-12-08/staff.html",
+    "date": "2026-12-08",
+    "score": null,
+    "better_than": "First AB round: sets the bar.",
+    "star": false,
+    "why": ""
+  },
+  {
+    "keyword": "REPLY",
+    "title": "The WhatsApp bot brief",
+    "type": "Builder",
+    "artifact": "https://claude.ai/artifact/7tuCF1TRAf6nvpC35iWpHh",
+    "source": "_2026-12-08/reply.html",
+    "date": "2026-12-08",
+    "score": null,
+    "better_than": "First AB round: sets the bar.",
+    "star": false,
+    "why": ""
+  },
+  {
+    "keyword": "WHATSAPP",
+    "title": "WhatsApp that answers itself: checklist + Grok brief",
+    "type": "Builder + Checklist",
+    "artifact": "https://claude.ai/artifact/LcjUXcfqSLqQfpWFRbZa5a",
+    "source": "_2026-12-08/whatsapp.html",
+    "date": "2026-12-08",
+    "score": null,
+    "better_than": "First AB round: sets the bar.",
+    "star": false,
+    "why": ""
+  },
+  {
+    "keyword": "NUMBER",
+    "title": "WhatsApp Business setup checklist",
+    "type": "Checklist",
+    "artifact": "https://claude.ai/artifact/TAMAGVLhQbLQZZqUjEmix7",
+    "source": "_2026-12-08/number.html",
+    "date": "2026-12-08",
+    "score": null,
+    "better_than": "First AB round: sets the bar.",
+    "star": false,
+    "why": ""
+  },
+  {
+    "keyword": "FAST",
+    "title": "The instant-reply template",
+    "type": "Picker + Builder",
+    "artifact": "https://claude.ai/artifact/PWfkgkTKXuMfe9ZNL8GLCe",
+    "source": "_2026-12-08/fast.html",
+    "date": "2026-12-08",
+    "score": null,
+    "better_than": "First AB round: sets the bar.",
+    "star": false,
+    "why": ""
+  },
+  {
+    "keyword": "DM",
+    "title": "The comment-to-DM flow map",
+    "type": "Map",
+    "artifact": "https://claude.ai/artifact/CdDmNscLbRzst6jFfSuqbR",
+    "source": "_2026-12-08/dm.html",
+    "date": "2026-12-08",
+    "score": null,
+    "better_than": "First AB round: sets the bar.",
+    "star": false,
+    "why": ""
+  },
+  {
+    "keyword": "AEO",
+    "title": "The free AEO audit skill",
+    "type": "Checklist",
+    "artifact": "https://claude.ai/artifact/LbEA68NTGJzHQwtYVdGgB8",
+    "source": "_2026-12-08/aeo.html",
+    "date": "2026-12-08",
+    "score": null,
+    "better_than": "First AB round: sets the bar.",
+    "star": false,
+    "why": ""
+  },
+  {
+    "keyword": "SPEED",
+    "title": "The reply speed and lead score checklist",
+    "type": "Builder + Calculator + Checklist",
+    "artifact": "https://claude.ai/artifact/GBozFLyQBMY7ydAx4nUqxp",
+    "source": "SPEED/page.py",
+    "date": "2026-12-10",
+    "score": [
+      5,
+      5,
+      4,
+      4,
+      5,
+      5,
+      4,
+      5
+    ],
+    "better_than": "First AB page to hand over a working Google Sheet (lead log with reply-minute formulas plus a channel summary) and tell them their best channel from their own numbers.",
+    "star": false,
+    "why": ""
+  }
+]

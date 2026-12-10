@@ -1,0 +1,123 @@
+{
+  "name": "ref-03",
+  "brand": "AB Systems",
+  "form": "short",
+  "source": "https://www.instagram.com/reel/DfcoOZ_NlZh/",
+  "studied_from": 0.0,
+  "studied_seconds": 48.04,
+  "original": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "duration": 48.13,
+    "shape": "vertical"
+  },
+  "cuts": {
+    "threshold": 0.45,
+    "method": "share of lit pixels changed, 10 fps",
+    "whole": {
+      "count": 4,
+      "per_10s": 0.83,
+      "average_shot": 9.6,
+      "longest_hold": 18.1,
+      "at": [
+        14.7,
+        32.8,
+        35.5,
+        41.5
+      ]
+    },
+    "top_half": {
+      "count": 6,
+      "per_10s": 1.25,
+      "average_shot": 6.86,
+      "longest_hold": 16.7,
+      "at": [
+        13.2,
+        14.7,
+        16.1,
+        32.8,
+        34.2,
+        35.5
+      ]
+    },
+    "bottom_half": {
+      "count": 3,
+      "per_10s": 0.62,
+      "average_shot": 12.0,
+      "longest_hold": 18.1,
+      "at": [
+        14.7,
+        32.8,
+        41.5
+      ]
+    }
+  },
+  "colors": {
+    "from": 0.0,
+    "to": 48.04,
+    "palette": [
+      {
+        "hex": "#080808",
+        "share": 54.5
+      },
+      {
+        "hex": "#785848",
+        "share": 23.7
+      },
+      {
+        "hex": "#483828",
+        "share": 9.9
+      },
+      {
+        "hex": "#687888",
+        "share": 5.2
+      },
+      {
+        "hex": "#A88868",
+        "share": 3.8
+      },
+      {
+        "hex": "#D89878",
+        "share": 0.6
+      },
+      {
+        "hex": "#F8F8E8",
+        "share": 0.6
+      },
+      {
+        "hex": "#989898",
+        "share": 0.5
+      },
+      {
+        "hex": "#485858",
+        "share": 0.5
+      },
+      {
+        "hex": "#A86838",
+        "share": 0.3
+      }
+    ],
+    "accents": [
+      {
+        "hex": "#AD6E32",
+        "share": 0.13
+      },
+      {
+        "hex": "#C9F513",
+        "share": 0.06
+      },
+      {
+        "hex": "#D07253",
+        "share": 0.06
+      },
+      {
+        "hex": "#D98968",
+        "share": 0.03
+      }
+    ],
+    "brightness_median": 37,
+    "dark_share": 61.6,
+    "light_share": 0.7
+  }
+}

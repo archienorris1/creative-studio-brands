@@ -1,0 +1,122 @@
+{
+ "round": "2026-11-27",
+ "brand": "AB Systems",
+ "format": "Shorts",
+ "summary": "First kickoff round: 179 reels from 6 creators over 90 days, 5 outlier transcripts, a news scan on missed calls and reply speed.",
+ "ideas": [
+  {
+   "id": "i1",
+   "title": "AB Systems - The 60 second window",
+   "star": true,
+   "build": "The instant lead alert: every enquiry lands as an alert the moment it arrives, as in Prospect Scout.",
+   "needs": "Which client or AB setup to show, and its real reply time before and after.",
+   "angle": "Missed-calls news (UK study: 47% of 142 small businesses didn't answer; YouGov: 37% would try a rival within 60 s). Verify both. Pace from a side-by-side proof outlier.",
+   "sources": [
+    {
+     "label": "Missed calls study (second-hand)",
+     "url": "https://www.instagram.com/p/DfuUgSWFC55/"
+    },
+    {
+     "label": "nateherkai side-by-side proof",
+     "url": "https://www.instagram.com/p/DdhR21VBfQH/",
+     "multiple": 25.5
+    }
+   ],
+   "hook": "Method hook 6: I want you to think about this: [figure]",
+   "format": "Short",
+   "length": "35 to 45 s",
+   "ticked": false,
+   "note": "",
+   "pitch": "Most enquiries are lost in the first minute. Show the alert that catches them."
+  },
+  {
+   "id": "i2",
+   "title": "AB Systems - Auction house enquiries",
+   "star": true,
+   "build": "The auction enquiry management case study on absystems.io.",
+   "needs": "The before and after numbers you can share: enquiries a week, reply time, hours saved.",
+   "angle": "Side-by-side proof: the old inbox against the new flow, numbers on screen.",
+   "sources": [
+    {
+     "label": "nateherkai side-by-side proof",
+     "url": "https://www.instagram.com/p/DdhR21VBfQH/",
+     "multiple": 25.5
+    }
+   ],
+   "hook": "Method hook 3: The common approach to handling enquiries is misguided.",
+   "format": "Short",
+   "length": "40 to 50 s",
+   "ticked": false,
+   "note": "",
+   "pitch": "A real client's inbox before and after, with the numbers on screen."
+  },
+  {
+   "id": "i3",
+   "title": "AB Systems - Every lead pings the team",
+   "star": true,
+   "build": "Prospect Scout's alert for each website check and booking.",
+   "needs": "OK to show it with test data only (no real lead names).",
+   "angle": "Proof on screen by 1.5 s: an enquiry arriving and the alert landing.",
+   "sources": [
+    {
+     "label": "nateherkai setup list",
+     "url": "https://www.instagram.com/p/DgDaC_BjwGM/",
+     "multiple": 15.9
+    }
+   ],
+   "hook": "Method hook 1: Why is no one talking about enquiries that sit unread for a day?",
+   "format": "Short",
+   "length": "30 to 40 s",
+   "ticked": false,
+   "note": "",
+   "pitch": "An enquiry lands and the whole team knows in a second."
+  },
+  {
+   "id": "i4",
+   "title": "AB Systems - You don't need another CRM",
+   "star": false,
+   "build": "The discovery step: mapping how work comes in before choosing a tool.",
+   "needs": "One client where the answer was not a new tool.",
+   "angle": "Calm opinion on where the market is going; context, lean, snap hook.",
+   "sources": [
+    {
+     "label": "aiwithremy opinion",
+     "url": "https://www.instagram.com/p/Df5hPWfpHRE/",
+     "multiple": 25
+    },
+    {
+     "label": "kallawaymarketing hook method",
+     "url": "https://www.instagram.com/p/De_5mQ0R8PE/",
+     "multiple": 23.3
+    }
+   ],
+   "hook": "Method hook 4: They'll tell you a new CRM is crucial. Really it's about how enquiries come in.",
+   "format": "Short",
+   "length": "40 to 50 s",
+   "ticked": false,
+   "note": "",
+   "pitch": "The fix is usually how work comes in, not another tool."
+  },
+  {
+   "id": "i5",
+   "title": "AB Systems - The operations check giveaway",
+   "star": false,
+   "build": "The absystems.io operations check.",
+   "needs": "Whether you want comment-a-keyword CTAs at all.",
+   "angle": "Giveaway CTA pattern from 4 of 6 transcribed outliers.",
+   "sources": [],
+   "hook": "Method hook 5: Fun fact you didn't know about admin hours...",
+   "format": "Short",
+   "length": "30 to 40 s",
+   "ticked": false,
+   "note": "",
+   "pitch": "Give away the operations check and let comments do the reach."
+  }
+ ],
+ "stats": {
+  "reels": 179,
+  "creators": 6,
+  "transcripts": 5,
+  "news": 5
+ }
+}

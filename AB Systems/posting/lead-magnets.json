@@ -1,0 +1,58 @@
+[
+  {
+    "keyword": "STAFF",
+    "title": "The chief of staff prompt",
+    "page": "https://claude.ai/artifact/Dr8YqAsgrzH5xn8wyCRXK1",
+    "url": null,
+    "dm": "Here's the chief of staff prompt, plus a one-job prompt for each bot. Rename the bots to yours and copy. Quick one: how many AI chats are you juggling right now?"
+  },
+  {
+    "keyword": "REPLY",
+    "title": "The WhatsApp bot brief",
+    "page": "https://claude.ai/artifact/7tuCF1TRAf6nvpC35iWpHh",
+    "url": null,
+    "dm": "Here's the brief we give Grok for our WhatsApp. Fill in your details and it writes the whole brief for you. What kind of business is it for?"
+  },
+  {
+    "keyword": "WHATSAPP",
+    "title": "WhatsApp that answers itself: checklist + Grok brief",
+    "page": "https://claude.ai/artifact/LcjUXcfqSLqQfpWFRbZa5a",
+    "url": null,
+    "dm": "Here's the full setup checklist and the Grok brief from the video. It remembers your ticks, so you can do it over a few days. What business are you setting it up for?"
+  },
+  {
+    "keyword": "NUMBER",
+    "title": "WhatsApp Business setup checklist",
+    "page": "https://claude.ai/artifact/TAMAGVLhQbLQZZqUjEmix7",
+    "url": null,
+    "dm": "Here's the setup checklist, with quick replies you can copy. About 15 minutes start to finish. Are you running the business off your personal number right now?"
+  },
+  {
+    "keyword": "FAST",
+    "title": "The instant-reply template",
+    "page": "https://claude.ai/artifact/PWfkgkTKXuMfe9ZNL8GLCe",
+    "url": null,
+    "dm": "Here's the instant-reply template. Pick your trade, add your next free slot, copy. Honestly, how fast do you reply to enquiries right now?"
+  },
+  {
+    "keyword": "DM",
+    "title": "The comment-to-DM flow map",
+    "page": "https://claude.ai/artifact/CdDmNscLbRzst6jFfSuqbR",
+    "url": null,
+    "dm": "You just went through it. Here's the full flow map, plus the questions we use to start the chat. Like this one: what would you give away on your own posts?"
+  },
+  {
+    "keyword": "AEO",
+    "title": "The free AEO audit skill",
+    "page": "https://claude.ai/artifact/LbEA68NTGJzHQwtYVdGgB8",
+    "url": null,
+    "dm": "Here's the free AEO skill (made by SNLabat on GitHub, full credit to him) and how to install it in 5 steps. When you asked AI, were you named?"
+  },
+  {
+    "keyword": "SPEED",
+    "title": "The reply speed and lead score checklist",
+    "page": "https://claude.ai/artifact/GBozFLyQBMY7ydAx4nUqxp",
+    "url": null,
+    "dm": "Here's the reply speed and lead score checklist, with the sheet ready to copy: {link}\n\nWhich channel sends you the most enquiries right now?"
+  }
+]

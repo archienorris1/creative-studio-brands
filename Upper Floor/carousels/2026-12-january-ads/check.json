@@ -1,0 +1,117 @@
+{
+ "brand": "Upper Floor",
+ "slug": "2026-12-january-ads",
+ "rendered": "2026-12-01T09:36:01.674Z",
+ "pack": "/Users/archienorris/Coding/Upper Floor/creative-studio/workspaces/Upper Floor/style/carousel.json",
+ "style_cards": [
+  "carousel-ref-01.md",
+  "carousel-ref-02.md",
+  "carousel-ref-03.md",
+  "carousel-ref-04.md",
+  "carousel-ref-05.md"
+ ],
+ "slides": [
+  {
+   "n": 1,
+   "type": "cover",
+   "file": "slide_01.png",
+   "issues": [],
+   "shrunk": [],
+   "fonts": {
+    "sans": true,
+    "accent": true
+   }
+  },
+  {
+   "n": 2,
+   "type": "problem",
+   "file": "slide_02.png",
+   "issues": [],
+   "shrunk": [],
+   "fonts": {
+    "sans": true,
+    "accent": true
+   }
+  },
+  {
+   "n": 3,
+   "type": "list",
+   "file": "slide_03.png",
+   "issues": [],
+   "shrunk": [],
+   "fonts": {
+    "sans": true,
+    "accent": true
+   }
+  },
+  {
+   "n": 4,
+   "type": "list",
+   "file": "slide_04.png",
+   "issues": [],
+   "shrunk": [],
+   "fonts": {
+    "sans": true,
+    "accent": true
+   }
+  },
+  {
+   "n": 5,
+   "type": "list",
+   "file": "slide_05.png",
+   "issues": [],
+   "shrunk": [],
+   "fonts": {
+    "sans": true,
+    "accent": true
+   }
+  },
+  {
+   "n": 6,
+   "type": "list",
+   "file": "slide_06.png",
+   "issues": [],
+   "shrunk": [],
+   "fonts": {
+    "sans": true,
+    "accent": true
+   }
+  },
+  {
+   "n": 7,
+   "type": "list",
+   "file": "slide_07.png",
+   "issues": [],
+   "shrunk": [],
+   "fonts": {
+    "sans": true,
+    "accent": true
+   }
+  },
+  {
+   "n": 8,
+   "type": "recap",
+   "file": "slide_08.png",
+   "issues": [],
+   "shrunk": [],
+   "fonts": {
+    "sans": true,
+    "accent": true
+   }
+  },
+  {
+   "n": 9,
+   "type": "cta",
+   "file": "slide_09.png",
+   "issues": [],
+   "shrunk": [],
+   "fonts": {
+    "sans": true,
+    "accent": true
+   }
+  }
+ ],
+ "lint": [],
+ "structure": [],
+ "pass": true
+}

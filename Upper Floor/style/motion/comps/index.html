@@ -1,0 +1,78 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:OSS;src:url(../../fonts/open-sauce-sans-latin-500-normal.woff2);font-weight:400}
+@font-face{font-family:OSS;src:url(../../fonts/open-sauce-sans-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:OSS;src:url(../../fonts/open-sauce-sans-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:Ovo;src:url(../../fonts/ovo-latin-400-normal.woff2)}
+:root{--ink:#0A0A0A;--cream:#F3EEE1;--green:#1B8A3F;--dg:#0F5E29}
+body{margin:0;background:#2a2a2a;display:flex;gap:40px;padding:40px;font-family:OSS}
+.f{width:1080px;height:1920px;position:relative;overflow:hidden;flex:none}
+.lab{position:absolute;bottom:-1px;left:0;right:0}
+.ink{background:var(--ink)}
+.person{position:absolute;background:radial-gradient(ellipse at 50% 30%,#6b5a48,#2b221b 70%);display:flex;align-items:center;justify-content:center;color:#cbb9a2;font:600 34px OSS;letter-spacing:.04em}
+.person .head{position:absolute;width:34%;aspect-ratio:1/1.2;border-radius:50%;background:#8a7259;top:22%}
+.person .body{position:absolute;width:70%;height:45%;border-radius:50% 50% 0 0;background:#3a4a5e;bottom:0}
+.person span{position:relative;z-index:2;margin-top:60%}
+.cap{position:absolute;left:0;right:0;text-align:center;color:var(--cream);font:700 64px OSS}
+/* frame 1 */
+.t1{position:absolute;left:90px;right:90px;top:150px;color:var(--cream);font:700 92px/1.02 OSS;letter-spacing:-.02em}
+.t1 em{font-family:Ovo;font-style:normal;color:var(--green);font-weight:400}
+.bloom{position:absolute;left:60px;top:120px;width:420px;height:260px;background:radial-gradient(closest-side,rgba(27,138,63,.35),transparent);filter:blur(10px)}
+.rows{position:absolute;left:90px;right:90px;top:430px;display:flex;flex-direction:column;gap:22px}
+.row{height:120px;border-radius:18px;background:#161616;border:1px solid #232323;display:flex;align-items:center;padding:0 34px;color:var(--cream);font:600 46px OSS;gap:28px}
+.row b{font:700 40px OSS;color:#777}
+.row.on{border-left:8px solid var(--green)} .row.on b{color:var(--green)}
+.row.off{filter:blur(8px);opacity:.45}
+.inset{left:40px;right:40px;top:1380px;height:500px;border-radius:24px}
+/* frame 2 */
+.room{background:radial-gradient(ellipse at 20% 15%,#7a5634 0%,#2c1d12 45%,#120c08 100%)}
+.lamp{position:absolute;left:60px;top:1150px;width:180px;height:120px;border-radius:50%;background:radial-gradient(#ffe7b5,#d89a4c 60%,transparent 72%);filter:blur(4px)}
+.stack{position:absolute;left:108px;top:260px;color:var(--cream)}
+.s1{font:400 46px OSS}.s1 b{font-weight:700}
+.s2{font:700 112px/1 OSS;letter-spacing:-.01em;text-transform:uppercase}
+.s2 .lead{color:var(--green)}
+.s3{font:400 46px OSS;margin-top:8px}.s3 em{font:84px Ovo;font-style:normal;color:var(--green)}
+/* frame 3 */
+.cream{background:var(--cream)}
+.pill{position:absolute;left:150px;right:150px;top:150px;height:110px;border-radius:55px;background:var(--ink);color:var(--cream);font:700 54px/110px OSS;text-align:center}
+.pill em{font:52px Ovo;font-style:normal;color:#7fd39a}
+.list{position:absolute;left:120px;top:310px;columns:2;column-gap:80px;font:400 34px/1.55 OSS;color:#2b2b2b;width:840px}
+.list i{font-style:normal;color:#9a9486}
+.slot{position:absolute;left:50%;transform:translateX(-50%);top:930px;width:400px;height:600px;border-radius:18px;background:linear-gradient(160deg,#e7dfcc,#cfc5ae);box-shadow:0 30px 60px rgba(0,0,0,.18);overflow:hidden}
+.slot .prod{position:absolute;left:110px;top:150px;width:180px;height:280px;border-radius:30px 30px 20px 20px;background:linear-gradient(#1B8A3F,#0F5E29)}
+.slot .hl{position:absolute;left:30px;right:30px;top:40px;font:700 40px/1.05 OSS;color:var(--ink)}
+.slot .hl em{font:40px Ovo;font-style:normal;color:var(--green)}
+.slot .tag{position:absolute;bottom:24px;left:30px;font:600 22px OSS;color:#555;letter-spacing:.1em}
+.person.full{left:0;right:0;top:0;bottom:0}
+.kw{position:absolute;left:50%;transform:translateX(-50%);bottom:120px;white-space:nowrap;background:var(--ink);color:var(--cream);font:700 46px OSS;padding:18px 38px;border-radius:40px}
+</style></head><body>
+
+<div class="f ink">
+  <div class="bloom"></div>
+  <div class="t1">The 3-Ad <em>Testing</em> Rule</div>
+  <div class="rows">
+    <div class="row on"><b>01</b>One angle, three hooks</div>
+    <div class="row off"><b>02</b>Kill at 2x target CPA</div>
+    <div class="row off"><b>03</b>Scale the winner, not the ad set</div>
+  </div>
+  <div class="cap" style="top:1300px">three hooks</div>
+  <div class="person inset"><div class="head"></div><div class="body"></div></div>
+</div>
+
+<div class="f room">
+  <div class="person full" style="background:none"><div class="head" style="top:40%;background:#7a634c"></div><div class="body" style="height:36%;background:#2f3d4f"></div></div>
+  <div class="lamp"></div>
+  <div class="stack">
+    <div class="s1"><b>What if</b> a candle brand</div>
+    <div class="s2">Sold like a <span class="lead">PER</span>FUME</div>
+    <div class="s3">and the ad was a <em>film</em></div>
+  </div>
+  <div class="cap" style="top:1330px">sold like perfume</div>
+</div>
+
+<div class="f cream">
+  <div class="pill">21 Meta ad formats to <em>steal</em></div>
+  <div class="list">1. Founder POV<br>2. Us vs them<br>3. 1/10 vs 10/10<br>4. Unboxing ASMR<br>5. Review stack<br>6. Problem close-up<br>7. Street interview<br>8. <i>…</i><br>9. <i>…</i><br>10. <i>…</i><br>11. <i>…</i><br>12. <i>…</i><br>13. <i>…</i><br>14. <i>…</i></div>
+  <div class="slot"><div class="hl">Your skin, <em>before</em> the coffee</div><div class="prod"></div><div class="tag">UPPER FLOOR WORK HERE</div></div>
+  <div class="kw">Comment FORMATS</div>
+</div>
+</body></html>

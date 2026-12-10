@@ -1,0 +1,197 @@
+{
+ "medians": {
+  "aiwithremy": 2461,
+  "kallawaymarketing": 55016,
+  "brodyautomates": 8995,
+  "olivermerrick___": 1332,
+  "nateherkai": 21544,
+  "raycfu": 21359
+ },
+ "skipped_creators": [
+  "foundeross",
+  "markbrazil",
+  "scottwiththeice"
+ ],
+ "outliers": [
+  {
+   "owner": "aiwithremy",
+   "url": "https://www.instagram.com/p/Dfu1-QGzEls/",
+   "views": 175711,
+   "likes": 3726,
+   "comments": 294,
+   "posted": "2026-11-14T18:26:38.000Z",
+   "seconds": 96.848976,
+   "caption": "I deleted claude code AND my entire folder structure",
+   "creator_median": 2461,
+   "multiple": 71.38
+  },
+  {
+   "owner": "olivermerrick___",
+   "url": "https://www.instagram.com/p/DfuhDbdy190/",
+   "views": 61102,
+   "likes": 4126,
+   "comments": 32,
+   "posted": "2026-11-14T15:22:15.000Z",
+   "seconds": 6.801995,
+   "caption": "Imagine they had Fable",
+   "creator_median": 1332,
+   "multiple": 45.87
+  },
+  {
+   "owner": "nateherkai",
+   "url": "https://www.instagram.com/p/DdhR21VBfQH/",
+   "views": 549398,
+   "likes": 14929,
+   "comments": 3477,
+   "posted": "2026-09-20T18:59:07.000Z",
+   "seconds": 64.213333,
+   "caption": "Comment \"JEV\" and I'll send you the tool.",
+   "creator_median": 21544,
+   "multiple": 25.5
+  },
+  {
+   "owner": "aiwithremy",
+   "url": "https://www.instagram.com/p/Df5hPWfpHRE/",
+   "views": 61638,
+   "likes": 1000,
+   "comments": 22,
+   "posted": "2026-11-18T21:55:06.000Z",
+   "seconds": 59.673832,
+   "caption": "",
+   "creator_median": 2461,
+   "multiple": 25.04
+  },
+  {
+   "owner": "kallawaymarketing",
+   "url": "https://www.instagram.com/p/De_5mQ0R8PE/",
+   "views": 1279580,
+   "likes": 48068,
+   "comments": 15407,
+   "posted": "2026-10-27T12:56:43.000Z",
+   "seconds": 134.160004,
+   "caption": "Here\u2019s how to write a hook so good it is scientifically impossible to skip.\u2028\nThis is called the Triple Hook Method.\n\nAnd if you do this right, it will hypnotize the viewer in a way where they physically cannot scroll away.\n\nNow to help you learn how to do this in practice, I\u2019ve g",
+   "creator_median": 55016,
+   "multiple": 23.26
+  },
+  {
+   "owner": "nateherkai",
+   "url": "https://www.instagram.com/p/DeaxjcMBKBy/",
+   "views": 388598,
+   "likes": 8784,
+   "comments": 10422,
+   "posted": "2026-10-13T02:52:18.000Z",
+   "seconds": 90.517334,
+   "caption": "Comment \"ROASTROOM\" for the FREE skill.",
+   "creator_median": 21544,
+   "multiple": 18.04
+  },
+  {
+   "owner": "nateherkai",
+   "url": "https://www.instagram.com/p/DgDaC_BjwGM/",
+   "views": 341593,
+   "likes": 6836,
+   "comments": 5037,
+   "posted": "2026-11-22T18:07:33.000Z",
+   "seconds": 34.517334,
+   "caption": "Comment \u2018CRAFT\u2019 and I\u2019ll send it over.",
+   "creator_median": 21544,
+   "multiple": 15.86
+  },
+  {
+   "owner": "brodyautomates",
+   "url": "https://www.instagram.com/p/DfQjdC4NgJi/",
+   "views": 120985,
+   "likes": 2654,
+   "comments": 4068,
+   "posted": "2026-11-03T00:17:58.000Z",
+   "seconds": 68.288437,
+   "caption": "Comment \u201cFounder\u201d and I\u2019ll send you access",
+   "creator_median": 8995,
+   "multiple": 13.45
+  },
+  {
+   "owner": "aiwithremy",
+   "url": "https://www.instagram.com/p/DffZXsNT4Qe/",
+   "views": 30137,
+   "likes": 849,
+   "comments": 27,
+   "posted": "2026-11-08T18:29:26.000Z",
+   "seconds": 53.172245,
+   "caption": "empathetic people build the best products",
+   "creator_median": 2461,
+   "multiple": 12.24
+  },
+  {
+   "owner": "aiwithremy",
+   "url": "https://www.instagram.com/p/Df3ktKizffk/",
+   "views": 29924,
+   "likes": 734,
+   "comments": 904,
+   "posted": "2026-11-18T03:48:42.000Z",
+   "seconds": 71.404739,
+   "caption": "improving your skills is making them worse\u2026",
+   "creator_median": 2461,
+   "multiple": 12.16
+  },
+  {
+   "owner": "aiwithremy",
+   "url": "https://www.instagram.com/p/Df95W5ERIfI/",
+   "views": 29771,
+   "likes": 654,
+   "comments": 55,
+   "posted": "2026-11-20T14:44:36.000Z",
+   "seconds": 78.73333,
+   "caption": "the \u201cI can make it better\u201d claude guy",
+   "creator_median": 2461,
+   "multiple": 12.09
+  },
+  {
+   "owner": "nateherkai",
+   "url": "https://www.instagram.com/p/DgF_NQ3DlKu/",
+   "views": 209692,
+   "likes": 4551,
+   "comments": 10031,
+   "posted": "2026-11-23T18:11:14.000Z",
+   "seconds": 31.167999,
+   "caption": "Comment \u2018PREVIEW\u2019 and I\u2019ll send it over.",
+   "creator_median": 21544,
+   "multiple": 9.73
+  },
+  {
+   "owner": "aiwithremy",
+   "url": "https://www.instagram.com/p/Df95613xUVZ/",
+   "views": 20853,
+   "likes": 650,
+   "comments": 8,
+   "posted": "2026-11-20T14:51:30.000Z",
+   "seconds": 94.333336,
+   "caption": "the \u201cI can make it better\u201d claude guy",
+   "creator_median": 2461,
+   "multiple": 8.47
+  },
+  {
+   "owner": "nateherkai",
+   "url": "https://www.instagram.com/p/Df8YHq0tVYc/",
+   "views": 164990,
+   "likes": 3861,
+   "comments": 6038,
+   "posted": "2026-11-20T00:34:18.000Z",
+   "seconds": 61.933334,
+   "caption": "Comment \"Kenji\" for the FREE setup guide",
+   "creator_median": 21544,
+   "multiple": 7.66
+  },
+  {
+   "owner": "olivermerrick___",
+   "url": "https://www.instagram.com/p/DfyiQzkSBOr/",
+   "views": 9571,
+   "likes": 122,
+   "comments": 113,
+   "posted": "2026-11-16T04:49:41.000Z",
+   "seconds": 11.004807,
+   "caption": "Your competitors have already published a lot of the material you need.\n\nTheir offers. Their positioning. Their prices where listed. The promises they put on the page.\n\nHere is how to turn that into a useful research brief.\n\nCollect five public-page excerpts with their URLs and c",
+   "creator_median": 1332,
+   "multiple": 7.19
+  }
+ ]
+}

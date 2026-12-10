@@ -1,0 +1,14 @@
+{
+ "_what": "AB Systems shared talking-head look (organic, AB only). FilmCraft Color Grading params, tools/lumetri.py.",
+ "_from": "Fitted 2026-12-01 from Ben's raw camera (Short 3) to Ben's finished edit: skin, shirt blacks, room whites.",
+ "_status": "live since 2026-12-01 (Archie approved): baked to luts/brand.cube; old teal LUT kept as luts/brand-teal-backup-2026-12-01.cube",
+ "exposure": 0.11,
+ "contrast": 93.3,
+ "highlights": -100.0,
+ "shadows": -95.6,
+ "whites": 5.0,
+ "blacks": 2.9,
+ "temperature": 4.5,
+ "tint": 11.0,
+ "saturation": 107.5
+}

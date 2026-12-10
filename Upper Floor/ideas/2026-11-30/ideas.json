@@ -1,0 +1,579 @@
+{
+ "round": "2026-11-30",
+ "brand": "Upper Floor",
+ "format": "Shorts and carousels",
+ "summary": "Built from 114 outliers across Archie's 15 accounts. Teaching posts that give away a real workflow lead, then spec work (concept brands, Day 1 series, product-to-ad), a few opinions, one proof slot. Every idea rests on Upper Floor's own work or a brand that agrees; nothing invented. Spec concepts added 2026-11-30 from Archie's 'MacBook Lite' idea: every concept is labelled as a concept, never passed off as the brand's own work.",
+ "stats": {
+  "reels": 434,
+  "creators": 15,
+  "transcripts": 30,
+  "news": 0
+ },
+ "ideas": [
+  {
+   "id": "u1",
+   "title": "Upper Floor - 21 Meta ad formats to steal",
+   "type": "Format bank",
+   "lead": "Teaching",
+   "star": true,
+   "format": "Short",
+   "length": "35 to 45 s",
+   "pitch": "Twenty-one ad formats that sell, one real example each, flipping every second.",
+   "pain": "Brands run the same three ad formats until they fatigue.",
+   "giveaway": "Comment FORMATS: the list with a one-line brief for each.",
+   "build": "Upper Floor's own format list, each example made by Upper Floor (own or spec work).",
+   "needs": "One example ad per format, ours or spec, no other brands' ads passed off as ours.",
+   "angle": "byjoeym 36 formats (17.7x), kolton.hustles 21 formats (31.6x).",
+   "hook": "'21 Meta ad formats to steal for January' with the empty list on frame 1.",
+   "sources": [
+    {
+     "label": "byjoeym: 36 ad formats",
+     "url": "https://www.instagram.com/reel/DfxyLtdzPMr/",
+     "multiple": 17.7
+    },
+    {
+     "label": "kolton.hustles: 21 formats",
+     "url": "https://www.instagram.com/reel/DftZvNZoFlN/",
+     "multiple": 31.6
+    }
+   ],
+   "industry": "Ecom brands (any category)",
+   "ticked": false,
+   "note": ""
+  },
+  {
+   "id": "u2",
+   "title": "Upper Floor - What if a candle brand was sold like perfume",
+   "type": "Concept brand",
+   "lead": "Spec work",
+   "star": true,
+   "format": "Short",
+   "length": "45 to 60 s",
+   "pitch": "We take a boring product and give it a fashion-house campaign, start to finish.",
+   "pain": "Brands in plain categories think their product can't look premium.",
+   "giveaway": "Comment FILM: the prompts and shot list.",
+   "build": "A concept brand built with Upper Floor's AI workflow: renders, then a campaign.",
+   "needs": "Higgsfield generation: quote credits first. Product category Archie picks.",
+   "angle": "dash.directed umbrella-as-sneaker (16.5x) and Gentle Monster spec ad (366x).",
+   "hook": "'What if a [plain product] was marketed like a [luxury category]?'",
+   "sources": [
+    {
+     "label": "dash.directed: umbrella brand",
+     "url": "https://www.instagram.com/reel/DgOiMWbulJE/",
+     "multiple": 16.5
+    },
+    {
+     "label": "dash.directed: spec ad",
+     "url": "https://www.instagram.com/reel/Df5gBT4oRku/",
+     "multiple": 366.5
+    }
+   ],
+   "industry": "Ecom brands (any category)",
+   "ticked": false,
+   "note": ""
+  },
+  {
+   "id": "u3",
+   "title": "Upper Floor - Day 1 of making free ads for an ecom brand",
+   "type": "Series",
+   "lead": "Spec work",
+   "star": true,
+   "format": "Short",
+   "length": "45 to 60 s",
+   "pitch": "A running series: a real follower's brand gets a free Upper Floor ad, thought process shown.",
+   "pain": "Small ecom brands can't afford a studio and don't know what good looks like.",
+   "giveaway": "",
+   "build": "A real brand that applies and agrees to be featured; the ad made with Upper Floor's workflow.",
+   "needs": "A brand that says yes to being shown. Generation credits quoted first. Archie's call whether the ad is free.",
+   "angle": "dash.directed 'Day 1' free ads series (38.7x).",
+   "hook": "'Day 1 of making Hollywood-level ads for ecom brands, for free.'",
+   "sources": [
+    {
+     "label": "dash.directed: Day 1 free ads",
+     "url": "https://www.instagram.com/reel/DgGgCqMB8rD/",
+     "multiple": 38.7
+    }
+   ],
+   "industry": "Ecom brands (any category)",
+   "ticked": false,
+   "note": ""
+  },
+  {
+   "id": "u4",
+   "title": "Upper Floor - 1/10 vs 10/10 Meta ad",
+   "type": "Ranking ladder",
+   "lead": "Teaching",
+   "star": false,
+   "format": "Short",
+   "length": "40 to 55 s",
+   "pitch": "Same product, five ads, each one fix better, until it's a 10.",
+   "pain": "Founders can't see why their ad isn't working.",
+   "giveaway": "Comment LADDER: the 10-point ad checklist.",
+   "build": "Five versions of one ad made by Upper Floor for a concept or own product, each adding one fix.",
+   "needs": "",
+   "angle": "bazouzii 1/10 vs 10/10 collection page (21.7x), byjoeym 1/10 vs 10/10 AI creatives.",
+   "hook": "'This is a 1 out of 10 Meta ad. By the end, it's a 10.'",
+   "sources": [
+    {
+     "label": "bazouzii: 1/10 vs 10/10",
+     "url": "https://www.instagram.com/reel/DgGAqI7PrC1/",
+     "multiple": 21.7
+    },
+    {
+     "label": "byjoeym: 1/10 vs 10/10 AI creatives",
+     "url": "https://www.instagram.com/reel/Df8B6JYy08t/",
+     "multiple": 5.7
+    }
+   ],
+   "industry": "Ecom brands (any category)",
+   "ticked": false,
+   "note": ""
+  },
+  {
+   "id": "u5",
+   "title": "Upper Floor - The Claude skills we use to brief a week of ads",
+   "type": "Giveaway how-to",
+   "lead": "Teaching",
+   "star": false,
+   "format": "Short",
+   "length": "30 to 40 s",
+   "pitch": "Each skill, one line, the command typed then its real output.",
+   "pain": "Briefing creative every week eats the founder's time.",
+   "giveaway": "Comment SKILLS: the skill files.",
+   "build": "Upper Floor's own briefing skills, shown with outputs from own or concept brands only.",
+   "needs": "Archie to choose which skills can be given away; no client data on screen.",
+   "angle": "byjoeym skills bank (16.3x, 3,204 comments), mobileeditingclub Claude launch skills carousel.",
+   "hook": "'This Claude skill writes a week of ad briefs.' repeated per skill.",
+   "sources": [
+    {
+     "label": "byjoeym: skills bank",
+     "url": "https://www.instagram.com/reel/DfgtFI_Pz-V/",
+     "multiple": 16.3
+    }
+   ],
+   "industry": "Ecom brands (any category)",
+   "ticked": false,
+   "note": ""
+  },
+  {
+   "id": "u6",
+   "title": "Upper Floor - One product photo to a luxury ad",
+   "type": "Giveaway how-to",
+   "lead": "Teaching",
+   "star": false,
+   "format": "Short",
+   "length": "15 to 25 s",
+   "pitch": "Plain product photo, the prompt, the finished cinematic ad, side by side.",
+   "pain": "Product photos look flat next to big brands' ads.",
+   "giveaway": "Comment PROMPT: the prompt structure.",
+   "build": "A real generation from Upper Floor's workflow on a concept or own product.",
+   "needs": "Generation credits quoted first.",
+   "angle": "numeri.studio product + prompt + result (15x, 909 comments), opheliacanvas model vs model (58.8x).",
+   "hook": "'Product photo in, luxury ad out.' with all three panels on frame 1.",
+   "sources": [
+    {
+     "label": "numeri.studio: product to commercial",
+     "url": "https://www.instagram.com/reel/DePMyq4MepJ/",
+     "multiple": 15.0
+    },
+    {
+     "label": "opheliacanvas: prompt structure",
+     "url": "https://www.instagram.com/reel/DdPkihhyprc/",
+     "multiple": 58.8
+    }
+   ],
+   "industry": "Ecom brands (any category)",
+   "ticked": false,
+   "note": ""
+  },
+  {
+   "id": "u7",
+   "title": "Upper Floor - January ads you need to launch before Christmas",
+   "type": "Seasonal list",
+   "lead": "Teaching",
+   "star": false,
+   "format": "Short",
+   "length": "30 to 45 s",
+   "pitch": "Five January ad types, why each works, set up before the holidays.",
+   "pain": "Brands go dark after Christmas and lose the January buyer.",
+   "giveaway": "Comment JANUARY: the five briefs.",
+   "build": "Upper Floor's own seasonal brief list; examples made by Upper Floor.",
+   "needs": "Post by mid-December.",
+   "angle": "tim.techhustles Black Friday ads list (14.2x), kolton.hustles BF prompts (24.5x).",
+   "hook": "'January ads you need to launch before Christmas. Wait and you're late.'",
+   "sources": [
+    {
+     "label": "tim.techhustles: BF ads list",
+     "url": "https://www.instagram.com/reel/DeaOP75qMMF/",
+     "multiple": 14.2
+    }
+   ],
+   "industry": "Ecom brands (any category)",
+   "ticked": false,
+   "note": ""
+  },
+  {
+   "id": "u8",
+   "title": "Upper Floor - Can't AI just make my ads?",
+   "type": "Opinion",
+   "lead": "Opinion",
+   "star": false,
+   "format": "Short",
+   "length": "30 to 45 s",
+   "pitch": "AI makes ads fast, but only if you already know what a good ad is.",
+   "pain": "Founders expect AI tools to replace strategy.",
+   "giveaway": "",
+   "build": "Archie's view from running Meta accounts and AI creative.",
+   "needs": "",
+   "angle": "aiwithremy 'Can't AI just do my Facebook ads?' (8.7x).",
+   "hook": "The question as a quote card: 'Can't AI just make my ads?'",
+   "sources": [
+    {
+     "label": "aiwithremy: can't AI do my ads",
+     "url": "https://www.instagram.com/reel/DgDl8TIlHD3/",
+     "multiple": 8.7
+    }
+   ],
+   "industry": "Ecom brands (any category)",
+   "ticked": false,
+   "note": ""
+  },
+  {
+   "id": "u9",
+   "title": "Upper Floor - Brand guidelines are killing your Meta ads",
+   "type": "Opinion",
+   "lead": "Opinion",
+   "star": false,
+   "format": "Short",
+   "length": "35 to 50 s",
+   "pitch": "Over-branded ads narrow who Meta shows them to. Here's the balance.",
+   "pain": "Brand teams block ad variety in the name of consistency.",
+   "giveaway": "",
+   "build": "Archie's view from accounts Upper Floor runs (no client names or figures unless real and cleared).",
+   "needs": "",
+   "angle": "bazouzii brand vs performance (28x).",
+   "hook": "'How much does branding matter in Meta ads now? Less than you think.'",
+   "sources": [
+    {
+     "label": "bazouzii: brand in Meta ads",
+     "url": "https://www.instagram.com/reel/DgLOghovJ7Z/",
+     "multiple": 28.0
+    }
+   ],
+   "industry": "Ecom brands (any category)",
+   "ticked": false,
+   "note": ""
+  },
+  {
+   "id": "u10",
+   "title": "Upper Floor - The hook rule we use on every ad",
+   "type": "Giveaway how-to",
+   "lead": "Teaching",
+   "star": false,
+   "format": "Short",
+   "length": "40 to 60 s",
+   "pitch": "A three-step hook method for ads, shown on a real script with the lines lit up.",
+   "pain": "Ads lose people in the first second.",
+   "giveaway": "Comment HOOK: the hook template.",
+   "build": "Upper Floor's own hook method from its ad scripts.",
+   "needs": "Archie to confirm the method he wants to teach.",
+   "angle": "kallawaymarketing triple hook (1.3M, 20x), desire hook (391K).",
+   "hook": "'Here's the hook rule we put on every ad we make.'",
+   "sources": [
+    {
+     "label": "kallawaymarketing: triple hook",
+     "url": "https://www.instagram.com/reel/De_5mQ0R8PE/",
+     "multiple": 20.3
+    }
+   ],
+   "industry": "Ecom brands (any category)",
+   "ticked": false,
+   "note": ""
+  },
+  {
+   "id": "u11",
+   "title": "Upper Floor - The ad that told people not to buy",
+   "type": "Brand story",
+   "lead": "Story",
+   "star": false,
+   "format": "Short",
+   "length": "45 to 60 s",
+   "pitch": "A famous campaign told as a mini film, and the lesson for an ecom brand.",
+   "pain": "Brands copy ad formats without the idea behind them.",
+   "giveaway": "",
+   "build": "A well-documented real campaign, facts checked, visuals made by Upper Floor.",
+   "needs": "Facts checked against the source; generation credits quoted first.",
+   "angle": "dash.directed Patagonia story (22.1x).",
+   "hook": "'What if the best way to sell more is to tell people not to buy?'",
+   "sources": [
+    {
+     "label": "dash.directed: Patagonia story",
+     "url": "https://www.instagram.com/reel/DgIgPJksaM3/",
+     "multiple": 22.1
+    }
+   ],
+   "industry": "Ecom brands (any category)",
+   "ticked": false,
+   "note": ""
+  },
+  {
+   "id": "u12",
+   "title": "Upper Floor - AI UGC: what works and what looks fake",
+   "type": "Giveaway how-to",
+   "lead": "Teaching",
+   "star": false,
+   "format": "Short",
+   "length": "35 to 45 s",
+   "pitch": "Three AI UGC clips, the tells that give them away, and how we fix them.",
+   "pain": "Brands want UGC volume without paying creators, but AI UGC looks off.",
+   "giveaway": "Comment UGC: the realism checklist.",
+   "build": "Upper Floor's own AI UGC tests (own or concept products), labelled as AI.",
+   "needs": "Generation credits quoted first.",
+   "angle": "bymaximade AI UGC (22.2x, 13K comments), AI character reveal (30x).",
+   "hook": "'Most AI UGC looks fake for one reason.'",
+   "sources": [
+    {
+     "label": "bymaximade: AI realism",
+     "url": "https://www.instagram.com/reel/DZQSR7LKleh/",
+     "multiple": 22.2
+    },
+    {
+     "label": "bymaximade: AI character",
+     "url": "https://www.instagram.com/reel/DdjdiG8Kppw/",
+     "multiple": 30.1
+    }
+   ],
+   "industry": "Ecom brands (any category)",
+   "ticked": false,
+   "note": ""
+  },
+  {
+   "id": "u13",
+   "title": "Upper Floor - New tool, same day: what it means for your ads",
+   "type": "News react",
+   "lead": "News",
+   "star": false,
+   "format": "Short",
+   "length": "20 to 30 s",
+   "pitch": "When a big creative tool launches, Archie shows what it changes for a brand's ads that day.",
+   "pain": "Founders hear about launches but not what to do with them.",
+   "giveaway": "",
+   "build": "Whatever launches next (Meta, Higgsfield, Adobe, Shopify), tested by Upper Floor.",
+   "needs": "A launch worth covering; post within 24 hours.",
+   "angle": "mobileeditingclub Adobe launch (267x).",
+   "hook": "'[Tool] just launched. Here's what it changes for your ads.'",
+   "sources": [
+    {
+     "label": "mobileeditingclub: Adobe launch",
+     "url": "https://www.instagram.com/reel/Dfmx0_NRlcq/",
+     "multiple": 267.4
+    }
+   ],
+   "industry": "Ecom brands (any category)",
+   "ticked": false,
+   "note": ""
+  },
+  {
+   "id": "u14",
+   "title": "Upper Floor - How we made [client]'s best ad",
+   "type": "Proof",
+   "lead": "Proof",
+   "star": false,
+   "format": "Short",
+   "length": "40 to 60 s",
+   "pitch": "One real client ad, the brief, the build, and the real result.",
+   "pain": "Founders want to see it work for a brand like theirs.",
+   "giveaway": "",
+   "build": "A real Upper Floor client ad with real figures.",
+   "needs": "The client's OK to show the brand and the figures, and the real numbers from Archie. Proof stays at most 1 in 5.",
+   "angle": "Proof slot, kept rare.",
+   "hook": "Result first: the real figure on frame 1.",
+   "sources": [],
+   "industry": "Ecom brands (any category)",
+   "ticked": false,
+   "note": ""
+  },
+  {
+   "id": "u15",
+   "title": "Upper Floor - Stop prompting product shots like this (carousel)",
+   "type": "Carousel",
+   "lead": "Teaching",
+   "star": false,
+   "format": "Carousel",
+   "length": "9 slides",
+   "pitch": "Why generic prompts make generic product shots, and the four questions that fix them.",
+   "pain": "AI product images all look the same.",
+   "giveaway": "Comment GUIDE: the prompt framework.",
+   "build": "Upper Floor's prompt method with own or concept product imagery.",
+   "needs": "Generation credits quoted first.",
+   "angle": "mobileeditingclub teaching carousel (2,378 comments) re-run two weeks later.",
+   "hook": "Cover: 'Stop generating product shots like this'.",
+   "sources": [
+    {
+     "label": "mobileeditingclub: stop generating",
+     "url": "https://www.instagram.com/p/Dfv3WDeGQuw/"
+    }
+   ],
+   "industry": "Ecom brands (any category)",
+   "ticked": false,
+   "note": ""
+  },
+  {
+   "id": "u16",
+   "title": "Upper Floor - What if this product had a fashion campaign (photo series)",
+   "type": "Carousel",
+   "lead": "Spec work",
+   "star": false,
+   "format": "Carousel",
+   "length": "8 frames",
+   "pitch": "A cinematic photo series for one everyday product, no text, like a campaign shoot.",
+   "pain": "Product brands don't see themselves as campaign-worthy.",
+   "giveaway": "",
+   "build": "Spec photo series made with Upper Floor's workflow; labelled spec.",
+   "needs": "Generation credits quoted first; product category Archie picks.",
+   "angle": "iamnotsrc cinematic photo series (up to 1.3M likes).",
+   "hook": "Frame 1 is the most striking still.",
+   "sources": [
+    {
+     "label": "iamnotsrc: photo series",
+     "url": "https://www.instagram.com/p/DdRTWjmDLIe/"
+    }
+   ],
+   "industry": "Ecom brands (any category)",
+   "ticked": false,
+   "note": ""
+  },
+  {
+   "id": "c1",
+   "title": "Upper Floor - MacBook Lite, if we ran Apple's design team",
+   "type": "Spec concept",
+   "length": "40 to 55 s",
+   "star": true,
+   "pitch": "We design a product Apple never made, then launch it like Apple would.",
+   "pain": "Brands can't picture what a premium launch could look like for them.",
+   "giveaway": "Comment LAUNCH: the prompts and shot list.",
+   "build": "Upper Floor concept: product renders, a 15 s launch film, 3 launch statics. Labelled 'concept, not affiliated with Apple'.",
+   "needs": "Higgsfield generation (about 8 images, 4 video clips): quote before any spend.",
+   "angle": "Archie's idea, 2026-11-30; dash.directed what-if builds (16.5x to 366x).",
+   "hook": "'If we ran Apple's design team, this is the MacBook we'd launch.'",
+   "sources": [
+    {
+     "label": "dash.directed: what-if concept brand",
+     "url": "https://www.instagram.com/reel/DgOiMWbulJE/",
+     "multiple": 16.5
+    }
+   ],
+   "industry": "Ecom brands (any category)",
+   "lead": "Spec work",
+   "format": "Short",
+   "ticked": false,
+   "note": ""
+  },
+  {
+   "id": "c2",
+   "title": "Upper Floor - Heinz, but it's a luxury fragrance",
+   "type": "Spec concept",
+   "length": "35 to 45 s",
+   "pitch": "An everyday icon gets a perfume campaign: bottle, film, billboard.",
+   "pain": "Brands in everyday categories think premium creative isn't for them.",
+   "giveaway": "Comment SCENT: the prompts.",
+   "build": "Concept bottle renders plus a 10 s perfume-ad film; labelled concept.",
+   "needs": "Higgsfield generation (about 6 images, 3 clips): quote first.",
+   "angle": "Category swap, dash.directed umbrella-as-sneaker.",
+   "hook": "'What if Heinz launched a fragrance?'",
+   "sources": [],
+   "industry": "Ecom brands (any category)",
+   "lead": "Spec work",
+   "format": "Short",
+   "ticked": false,
+   "note": "",
+   "star": false
+  },
+  {
+   "id": "c3",
+   "title": "Upper Floor - We remade [brand]'s Christmas sale ad",
+   "type": "Offer rework",
+   "length": "35 to 50 s",
+   "star": true,
+   "pitch": "A big DTC brand's live offer, from their current ad to the version we'd run.",
+   "pain": "Brands run the same sale ad every year.",
+   "giveaway": "Comment REWORK: the brief we wrote.",
+   "build": "A public ad from the Meta Ad Library as the 'before'; Upper Floor's spec version as the 'after'. Labelled spec, kind to the original.",
+   "needs": "Archie picks the brand. Generation quote first.",
+   "angle": "bazouzii 'let me fix this for you' (8.7x), 1/10 vs 10/10 ladders.",
+   "hook": "'[Brand]'s Christmas ad is fine. Here's the one we'd run.'",
+   "sources": [
+    {
+     "label": "bazouzii: let me fix this",
+     "url": "https://www.instagram.com/reel/DgGnkRHACU0/",
+     "multiple": 8.7
+    }
+   ],
+   "industry": "Ecom brands (any category)",
+   "lead": "Spec work",
+   "format": "Short",
+   "ticked": false,
+   "note": ""
+  },
+  {
+   "id": "c4",
+   "title": "Upper Floor - IKEA lamp, sold like Bang & Olufsen",
+   "type": "Spec concept",
+   "length": "35 to 45 s",
+   "pitch": "A cheap product with a flagship-tech launch: same lamp, completely different perceived price.",
+   "pain": "Brands compete on price because their creative looks cheap.",
+   "giveaway": "",
+   "build": "Spec product film and statics; labelled concept.",
+   "needs": "Higgsfield generation: quote first.",
+   "angle": "Category swap, dash.directed.",
+   "hook": "'Same \u00a320 lamp. Watch what the ad does to the price.'",
+   "sources": [],
+   "industry": "Ecom brands (any category)",
+   "lead": "Spec work",
+   "format": "Short",
+   "ticked": false,
+   "note": "",
+   "star": false
+  },
+  {
+   "id": "c5",
+   "title": "Upper Floor - If Oatly made a protein bar",
+   "type": "Spec concept",
+   "length": "40 to 50 s",
+   "pitch": "A real brand's voice stretched into a product it doesn't sell, packaging to ad.",
+   "pain": "Brands launching a new line struggle to keep their voice.",
+   "giveaway": "Comment EXTEND: the brand-voice prompt.",
+   "build": "Concept packaging renders and 3 ads in the brand's tone; labelled concept.",
+   "needs": "Generation quote first.",
+   "angle": "Brand-extension concepts, iamnotsrc-style 'what if this was real'.",
+   "hook": "'If Oatly made a protein bar, this is the ad.'",
+   "sources": [],
+   "industry": "Ecom brands (any category)",
+   "lead": "Spec work",
+   "format": "Short",
+   "ticked": false,
+   "note": "",
+   "star": false
+  },
+  {
+   "id": "c6",
+   "title": "Upper Floor - Your product, 5 ads in 5 worlds (follower submission)",
+   "type": "Series",
+   "length": "40 to 55 s",
+   "pitch": "A follower's real product dropped into five ad worlds: luxury, UGC, anime, film noir, sport.",
+   "pain": "Founders don't know which creative direction fits their product.",
+   "giveaway": "",
+   "build": "A real follower product with their OK, five spec ads from Upper Floor's workflow.",
+   "needs": "A brand that agrees to be shown; generation quote first.",
+   "angle": "kolton.hustles 21 formats (31.6x), uixmax restyles.",
+   "hook": "'You sent us your product. Here it is in five different ads.'",
+   "sources": [],
+   "industry": "Ecom brands (any category)",
+   "lead": "Spec work",
+   "format": "Short",
+   "ticked": false,
+   "note": "",
+   "star": false
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "_what": "Archie's camera fix, applied before the AB look (grade.py --source archie).",
+ "_from": "Fitted 2026-12-01 on a still from an old video of Archie (already processed by the phone). Refit on real AB camera footage before trusting it.",
+ "_status": "live since 2026-12-01: luts/archie.cube, used with grade.py --source archie. Refit on real AB camera footage when it exists.",
+ "_how": "tools/lumetri.py fit (Basic Correction sliders to patch targets)",
+ "exposure": 0.18,
+ "contrast": -16.6,
+ "highlights": 10.0,
+ "shadows": 21.4,
+ "whites": 8.6,
+ "blacks": 12.2,
+ "temperature": -3.7,
+ "tint": -4.8,
+ "saturation": 94.0
+}

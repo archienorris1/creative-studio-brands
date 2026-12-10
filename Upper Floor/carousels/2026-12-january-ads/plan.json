@@ -1,0 +1,187 @@
+{
+ "brand": "Upper Floor",
+ "slug": "2026-12-january-ads",
+ "title": "January ads to set up before Christmas",
+ "idea": "ideas/2026-11-30 u7 (Upper Floor - January ads you need to launch before Christmas)",
+ "save_test": "Pass: a five-part framework a media buyer can brief from, saved to use in mid-December.",
+ "status": "draft",
+ "keyword": "JANUARY",
+ "tools": 5,
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "The 5 January\nads you *need*",
+   "body": "Build them in December. Launch them on the 1st.",
+   "cue": "THE FIVE",
+   "stack": [
+    {
+     "k": "01",
+     "v": "New routine"
+    },
+    {
+     "k": "02",
+     "v": "Gift money"
+    },
+    {
+     "k": "03",
+     "v": "Honest sale"
+    },
+    {
+     "k": "04",
+     "v": "Second order"
+    },
+    {
+     "k": "05",
+     "v": "Proof"
+    }
+   ],
+   "kicker": "Set these up before Christmas"
+  },
+  {
+   "type": "problem",
+   "headline": "Most brands switch off on Boxing Day.\nTheir buyers *don't*.",
+   "body": "January buyers have gift money, new routines and a reason to try something. The brands with ads ready on the 1st meet them first."
+  },
+  {
+   "type": "list",
+   "n": "01",
+   "headline": "The new *routine* ad",
+   "body": "Show where the product fits into the plan they made on the 1st.",
+   "rows": [
+    {
+     "k": "Hook",
+     "v": "“The one change that made my mornings stick”"
+    },
+    {
+     "k": "Show",
+     "v": "The product inside a real daily routine"
+    },
+    {
+     "k": "Why",
+     "v": "Resolutions need a first step. Be it."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "n": "02",
+   "headline": "The gift *money* ad",
+   "body": "Plenty of people start January with vouchers and cash they were given.",
+   "rows": [
+    {
+     "k": "Hook",
+     "v": "“What to spend your Christmas money on”"
+    },
+    {
+     "k": "Show",
+     "v": "The product as the thing they wanted but did not get"
+    },
+    {
+     "k": "Why",
+     "v": "It gives permission to buy for themselves."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "n": "03",
+   "headline": "The *honest* sale ad",
+   "body": "If you run a January offer, say it plainly and say when it ends.",
+   "rows": [
+    {
+     "k": "Hook",
+     "v": "Your real offer, in the first three words"
+    },
+    {
+     "k": "Show",
+     "v": "Product, price, end date. Nothing else."
+    },
+    {
+     "k": "Why",
+     "v": "Sale buyers scan. Make it easy to read."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "n": "04",
+   "headline": "The *second* order ad",
+   "body": "Talk to everyone who bought from you in December.",
+   "rows": [
+    {
+     "k": "Hook",
+     "v": "“Loved it? Here is what goes with it”"
+    },
+    {
+     "k": "Show",
+     "v": "The refill, the add-on or the next size up"
+    },
+    {
+     "k": "Why",
+     "v": "They already trust you. Ask again."
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "n": "05",
+   "headline": "The *proof* ad",
+   "body": "New buyers in January are careful with money. Let customers do the selling.",
+   "rows": [
+    {
+     "k": "Hook",
+     "v": "A real review line, word for word"
+    },
+    {
+     "k": "Show",
+     "v": "Three short reviews stacked over the product"
+    },
+    {
+     "k": "Why",
+     "v": "Proof lowers the risk of trying you."
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "headline": "Your January *line-up*",
+   "tiles": [
+    {
+     "k": "01",
+     "v": "New routine"
+    },
+    {
+     "k": "02",
+     "v": "Gift money"
+    },
+    {
+     "k": "03",
+     "v": "Honest sale"
+    },
+    {
+     "k": "04",
+     "v": "Second order"
+    },
+    {
+     "k": "05",
+     "v": "Proof"
+    },
+    {
+     "k": "WHEN",
+     "v": "Built in December, live on the 1st",
+     "dark": true
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "headline": "Comment [[JANUARY]]\nfor all five *briefs*",
+   "gets": [
+    "Hook, shot list and copy for each ad",
+    "Ready to hand to your designer or editor"
+   ],
+   "note": "Upper Floor makes Meta ads for ecom brands."
+  }
+ ],
+ "caption": "Comment JANUARY and we'll send you all five briefs.\n\nMost brands switch their ads off on Boxing Day. Their buyers don't.\n\nSet these five up in December so they're live on the 1st:\n\n1. The new routine ad\n2. The gift money ad\n3. The honest sale ad\n4. The second order ad\n5. The proof ad\n\nEach brief has the hook, the shot list and the copy.\n\n#metaads #ecommerce #facebookads"
+}

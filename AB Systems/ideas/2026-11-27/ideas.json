@@ -1,0 +1,356 @@
+{
+ "round": "2026-11-27",
+ "brand": "AB Systems",
+ "format": "Shorts and long form",
+ "summary": "Problem-led first: most ideas solve one problem any enquiry-led business has, so we can test what resonates. A few industry pieces test one industry each (construction, clinics, trades, auction houses). Proof kept to one.",
+ "ideas": [
+  {
+   "id": "s1",
+   "title": "AB Systems - The 3 follow-ups that win back quotes",
+   "type": "Giveaway how-to",
+   "industry": "Any enquiry-led business",
+   "format": "Short",
+   "length": "35 to 45 s",
+   "star": true,
+   "pitch": "Most quotes die because nobody chases them. Here are the three messages that do.",
+   "pain": "Quotes go out and nobody follows up.",
+   "hook": "Method hook 3: The common approach to chasing quotes is misguided.",
+   "giveaway": "Comment QUOTE: the 3 follow-up messages and when to send each.",
+   "build": "A 3-step follow-up sequence AB sets up for clients, shown on screen.",
+   "angle": "Comment-for-the-resource outliers.",
+   "sources": [
+    {
+     "label": "nateherkai: comment for the tool",
+     "url": "https://www.instagram.com/p/DdhR21VBfQH/",
+     "multiple": 25.5
+    },
+    {
+     "label": "brodyautomates: comment for access",
+     "url": "https://www.instagram.com/p/DfQjdC4NgJi/",
+     "multiple": 13.4
+    }
+   ],
+   "needs": "",
+   "ticked": false,
+   "note": "",
+   "lead": "Problem-led"
+  },
+  {
+   "id": "s2",
+   "title": "AB Systems - Build a lead tracker in 60 seconds",
+   "type": "Giveaway how-to",
+   "industry": "Any enquiry-led business",
+   "format": "Short",
+   "length": "40 to 50 s",
+   "star": true,
+   "pitch": "Every lead in one place, built live in a free spreadsheet.",
+   "pain": "Leads scattered across email, WhatsApp and missed calls.",
+   "hook": "Method hook 1: Why is no one talking about the leads sitting in your inbox?",
+   "giveaway": "Comment LEADS: the lead tracker template.",
+   "build": "A simple lead tracker built on screen.",
+   "angle": "Setup-list pace: one problem, 4 quick steps, a giveaway.",
+   "sources": [
+    {
+     "label": "nateherkai: 4-step setup list",
+     "url": "https://www.instagram.com/p/DgDaC_BjwGM/",
+     "multiple": 15.9
+    },
+    {
+     "label": "nateherkai: comment for the tool",
+     "url": "https://www.instagram.com/p/DdhR21VBfQH/",
+     "multiple": 25.5
+    }
+   ],
+   "needs": "",
+   "ticked": false,
+   "note": "",
+   "lead": "Problem-led"
+  },
+  {
+   "id": "s3",
+   "title": "AB Systems - 3 things I'd automate first in any service business",
+   "type": "Problem list",
+   "industry": "Any enquiry-led business",
+   "format": "Short",
+   "length": "40 to 50 s",
+   "pitch": "Three jobs almost every service business still does by hand.",
+   "pain": "Quotes, scheduling and chasing paperwork done by hand.",
+   "hook": "Method hook 2: The biggest myth about automation is that it needs new software.",
+   "giveaway": "Comment AUTOMATE: the checklist of all three.",
+   "build": "Three small automations, one screen each.",
+   "angle": "List format with a giveaway.",
+   "sources": [
+    {
+     "label": "nateherkai: 4-step setup list",
+     "url": "https://www.instagram.com/p/DgDaC_BjwGM/",
+     "multiple": 15.9
+    }
+   ],
+   "star": false,
+   "needs": "",
+   "ticked": false,
+   "note": "",
+   "lead": "Problem-led"
+  },
+  {
+   "id": "s4",
+   "title": "AB Systems - The missed-call text that saves the enquiry",
+   "type": "Giveaway how-to",
+   "industry": "Any enquiry-led business",
+   "format": "Short",
+   "length": "30 to 40 s",
+   "pitch": "A missed call becomes a text reply in seconds, so the lead doesn't ring someone else.",
+   "pain": "Calls missed while you're busy go to a competitor.",
+   "hook": "Method hook 6: I want you to think about this: [verified missed-calls figure].",
+   "giveaway": "Comment CALLS: the text-back wording and setup steps.",
+   "build": "A missed-call text-back shown working on a phone.",
+   "angle": "News scan on missed calls, side-by-side proof pace.",
+   "sources": [
+    {
+     "label": "nateherkai: comment for the tool",
+     "url": "https://www.instagram.com/p/DdhR21VBfQH/",
+     "multiple": 25.5
+    }
+   ],
+   "needs": "Missed-calls figure gets verified at the original study before filming.",
+   "star": false,
+   "ticked": false,
+   "note": "",
+   "lead": "Problem-led"
+  },
+  {
+   "id": "s5",
+   "title": "AB Systems - You don't need another CRM",
+   "type": "Opinion",
+   "industry": "Any enquiry-led business",
+   "format": "Short",
+   "length": "40 to 50 s",
+   "pitch": "The fix is usually how work comes in, not another tool.",
+   "pain": "Owners buy tool after tool and nothing changes.",
+   "hook": "Method hook 4: They'll tell you a new CRM is crucial. Really it's about how enquiries come in.",
+   "giveaway": "",
+   "build": "Mapping how enquiries come in, drawn on screen.",
+   "angle": "Calm opinion; context, lean, snap.",
+   "sources": [
+    {
+     "label": "aiwithremy: calm opinion",
+     "url": "https://www.instagram.com/p/Df5hPWfpHRE/",
+     "multiple": 25
+    },
+    {
+     "label": "kallawaymarketing: context, lean, snap",
+     "url": "https://www.instagram.com/p/De_5mQ0R8PE/",
+     "multiple": 23.3
+    }
+   ],
+   "star": false,
+   "needs": "",
+   "ticked": false,
+   "note": "",
+   "lead": "Problem-led"
+  },
+  {
+   "id": "s6",
+   "title": "AB Systems - Stop chasing clients for documents",
+   "type": "Giveaway how-to",
+   "industry": "Any enquiry-led business",
+   "format": "Short",
+   "length": "40 to 50 s",
+   "pitch": "An automatic chase for missing paperwork, so nobody has to send the reminder.",
+   "pain": "Staff chase clients for forms, photos and paperwork by hand.",
+   "hook": "Method hook 5: Fun fact you didn't know about chasing paperwork...",
+   "giveaway": "Comment DOCS: the chase sequence and setup.",
+   "build": "A document-chasing flow shown on screen.",
+   "angle": "List format with a giveaway.",
+   "sources": [
+    {
+     "label": "nateherkai: 4-step setup list",
+     "url": "https://www.instagram.com/p/DgDaC_BjwGM/",
+     "multiple": 15.9
+    },
+    {
+     "label": "olivermerrick: competitor research guide",
+     "url": "https://www.instagram.com/p/DfyiQzkSBOr/",
+     "multiple": 7.2
+    }
+   ],
+   "star": false,
+   "needs": "",
+   "ticked": false,
+   "note": "",
+   "lead": "Problem-led"
+  },
+  {
+   "id": "s7",
+   "title": "AB Systems - How an auction house answers every enquiry",
+   "type": "Proof",
+   "industry": "Auction houses",
+   "format": "Short",
+   "length": "40 to 50 s",
+   "pitch": "A real client's inbox before and after. Kept to one case study per round.",
+   "pain": "Hundreds of valuation enquiries a week, answered by hand.",
+   "hook": "Method hook 3: The common approach to handling enquiries is misguided.",
+   "giveaway": "",
+   "build": "The auction enquiry management case study on absystems.io.",
+   "angle": "Side-by-side proof.",
+   "sources": [
+    {
+     "label": "nateherkai: comment for the tool",
+     "url": "https://www.instagram.com/p/DdhR21VBfQH/",
+     "multiple": 25.5
+    }
+   ],
+   "needs": "The before and after numbers you can share.",
+   "star": false,
+   "ticked": false,
+   "note": "",
+   "lead": "Industry test"
+  },
+  {
+   "id": "l1",
+   "title": "AB Systems - What I'd do if I ran a construction company to save time",
+   "type": "If I ran",
+   "industry": "Construction",
+   "format": "Long",
+   "length": "12 to 18 min",
+   "star": false,
+   "pitch": "Walk through a building firm's week, find where time leaks, then build the fix live.",
+   "pain": "Enquiries, quotes, scheduling and site updates all handled by hand.",
+   "hook": "Method hook 6: I want you to think about this: how many hours a week a site manager spends on admin.",
+   "giveaway": "Comment SITE: the MVP template from the video.",
+   "build": "Custom MVP built on camera: enquiry form to quote to job schedule.",
+   "angle": "Industry teardown plus build-along, a series format.",
+   "sources": [
+    {
+     "label": "brodyautomates: comment for access",
+     "url": "https://www.instagram.com/p/DfQjdC4NgJi/",
+     "multiple": 13.4
+    },
+    {
+     "label": "olivermerrick: competitor research guide",
+     "url": "https://www.instagram.com/p/DfyiQzkSBOr/",
+     "multiple": 7.2
+    }
+   ],
+   "needs": "",
+   "ticked": false,
+   "note": "",
+   "lead": "Industry test"
+  },
+  {
+   "id": "l2",
+   "title": "AB Systems - How to build a CRM for all your leads",
+   "type": "Build-along",
+   "industry": "Any enquiry-led business",
+   "format": "Long",
+   "length": "15 to 20 min",
+   "star": true,
+   "pitch": "From zero to one place for every lead, built step by step.",
+   "pain": "Leads lost between inbox, phone and WhatsApp.",
+   "hook": "Method hook 1: Why is no one talking about how many leads never get a reply?",
+   "giveaway": "Comment CRM: the finished build to copy.",
+   "build": "A simple CRM built on camera, from enquiry capture to follow-up reminders.",
+   "angle": "Setup-guide outliers, done long form.",
+   "sources": [
+    {
+     "label": "nateherkai: 4-step setup list",
+     "url": "https://www.instagram.com/p/DgDaC_BjwGM/",
+     "multiple": 15.9
+    },
+    {
+     "label": "brodyautomates: comment for access",
+     "url": "https://www.instagram.com/p/DfQjdC4NgJi/",
+     "multiple": 13.4
+    }
+   ],
+   "needs": "",
+   "ticked": false,
+   "note": "",
+   "lead": "Problem-led"
+  },
+  {
+   "id": "l3",
+   "title": "AB Systems - What I'd automate if I ran a clinic",
+   "type": "If I ran",
+   "industry": "Clinics and dental",
+   "format": "Long",
+   "length": "12 to 15 min",
+   "pitch": "Bookings, reminders and no-shows, fixed with one small build.",
+   "pain": "No-shows and phone tag over appointments.",
+   "hook": "Method hook 2: The biggest myth about no-shows is that patients just forget.",
+   "giveaway": "Comment CLINIC: the reminder and waitlist setup.",
+   "build": "Custom MVP: reminders plus a waitlist that fills cancelled slots.",
+   "angle": "Industry teardown plus build-along.",
+   "sources": [
+    {
+     "label": "olivermerrick: competitor research guide",
+     "url": "https://www.instagram.com/p/DfyiQzkSBOr/",
+     "multiple": 7.2
+    }
+   ],
+   "star": false,
+   "needs": "",
+   "ticked": false,
+   "note": "",
+   "lead": "Industry test"
+  },
+  {
+   "id": "l4",
+   "title": "AB Systems - From missed call to booked job: a trades business rebuilt",
+   "type": "If I ran",
+   "industry": "Trades",
+   "format": "Long",
+   "length": "12 to 15 min",
+   "pitch": "Follow one enquiry through a plumbing firm and rebuild every step it touches.",
+   "pain": "Owner on the tools, phone ringing, jobs slipping.",
+   "hook": "Method hook 4: They'll tell you you need more leads. Really it's about the ones you already miss.",
+   "giveaway": "Comment TRADES: the booking flow.",
+   "build": "Custom MVP: missed-call text-back, booking link and job card.",
+   "angle": "Industry teardown plus build-along.",
+   "sources": [
+    {
+     "label": "nateherkai: comment for the tool",
+     "url": "https://www.instagram.com/p/DdhR21VBfQH/",
+     "multiple": 25.5
+    }
+   ],
+   "star": false,
+   "needs": "",
+   "ticked": false,
+   "note": "",
+   "lead": "Industry test"
+  },
+  {
+   "id": "l5",
+   "title": "AB Systems - How to build a booking system that fills itself",
+   "type": "Build-along",
+   "industry": "Any enquiry-led business",
+   "format": "Long",
+   "length": "12 to 15 min",
+   "pitch": "Online booking, reminders and a waitlist for cancelled slots, built from zero.",
+   "pain": "Phone tag over appointments and empty cancelled slots.",
+   "hook": "Method hook 1: Why is no one talking about the slots that go empty every week?",
+   "giveaway": "Comment BOOK: the finished build to copy.",
+   "build": "Booking flow built on camera: booking link, reminders, waitlist.",
+   "angle": "Build-along; tested on any appointment-based business.",
+   "sources": [
+    {
+     "label": "olivermerrick: competitor research guide",
+     "url": "https://www.instagram.com/p/DfyiQzkSBOr/",
+     "multiple": 7.2
+    }
+   ],
+   "star": true,
+   "needs": "",
+   "ticked": false,
+   "note": "",
+   "lead": "Problem-led"
+  }
+ ],
+ "stats": {
+  "reels": 179,
+  "creators": 6,
+  "transcripts": 5,
+  "news": 5
+ }
+}

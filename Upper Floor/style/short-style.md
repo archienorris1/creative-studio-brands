@@ -1,0 +1,55 @@
+# Upper Floor: Short style (DRAFT, measured 2026-11-30; dark stage and warm room approved by Archie 2026-11-30)
+
+Measured from the 14 editing cards in `../references/short/cards/` (byjoeym, dash.directed, aiwithremy, kallawaymarketing) with `tools/refstudy.py`, plus the 16 ideas outliers for format and hooks. Status: DRAFT until Archie approves. Nothing here comes from AB Systems' pack.
+
+## The numbers we're matching
+
+- **Pace:** about 10 picture changes per 10 s on teaching posts (median of the 14), 5 to 7 on talk-to-camera opinion. Longest hold about 4 s. Full-frame cuts only about 3 per 10 s: the presenter stays one take and the graphics do the cutting.
+- **Ground:** dark stage (brightness 16 to 40) for teaching and product; a real warm room (86 to 152) for talking.
+- **Frame 1 shows the point:** a title plus an empty list, a document, a product, or "Day 1". Never an introduction.
+- **CTA:** comment a keyword in 10 of 14. Spoken, in the caption, and as a small label on screen for the last 3 to 4 s.
+
+## Upper Floor's pack (from upperfloor.co, `~/Coding/Upper Floor/Websites`)
+
+| Role | Value |
+|---|---|
+| Ground (stage) | Ink `#0A0A0A` |
+| Ground (light cards, carousels) | Cream `#F3EEE1` |
+| Accent, one per graphic | Upper Floor Green `#1B8A3F` |
+| Accent on dark (deeper fills, rules) | Dark Green `#0F5E29` |
+| Type | Open Sauce Sans 500/600/700 (`fonts/`; the website package's 400 file is broken, so 500 stands in as regular) |
+| Accent type | Instrument Serif Italic (`fonts/`), one word per line |
+| Logo | `logos/logo-white.png`, `logos/logo-black.png` (slanted UPPER, spaced FLOOR) |
+
+**Accent word (approved by Archie 2026-11-30):** Instrument Serif Italic (OFL, `fonts/instrument-serif-400-italic.woff2`), one word per line, Green. Ovo stays the website serif but isn't used in video. Stills: `motion/comps/accent-options.jpg` (option B). On the dark stage, Green #1B8A3F is dim on Ink, so accent words there may need a lighter tint of the same green; to test in the first build.
+
+## Three layouts (rotate them, about every 3 s per the studio rules)
+
+1. **Stage** (teaching posts, from ref-12 to 14): Ink ground. Graphic in the top 70% (y 5 to 70%). Archie in a rounded inset strip at the bottom (y 72 to 96%, 24 px radius, 40 px side margins). Cut to full-face Archie for 2 to 3 s on emphasis lines, then back.
+2. **Room with type** (opinion, series, concept builds, from ref-06 and 08): Archie full frame in a warm room. Kinetic type stack top left (left margin 10%, y 15 to 30%), mixed sizes, one Ovo accent word in Green. Full-screen inserts of the work.
+3. **The work is the post** (spec ads, from ref-05 and 07): no presenter. 9:16 native or 16:9 letterboxed, cuts every 1 to 1.5 s, film grade, subtitle captions small at the bottom, Upper Floor logo end card only.
+
+## Captions
+
+- Stage and room: 1 to 3 words, Open Sauce Sans 700, Cream, centred. Stage: just above the inset (y about 68%). Room: on the chest (y about 70%), never over the mouth.
+- When kinetic type is on screen it is the caption. No second caption line.
+- Spec ads: subtitle style, sentence case, Open Sauce Sans 500, 1 line, bottom 12%, one key phrase in Green.
+
+## Motion
+
+See `motion/DIRECTION.md`. In short: blur-locked lists, write-on type with a Green leading edge, the proof flip, command-then-result, render-to-campaign. One accent colour, no glow beyond a soft Green bloom behind titles.
+
+## Sound (to build: Upper Floor sound set in `sounds/`)
+
+Soft UI ticks on list reveals, a low whoosh on full-face cuts, a cinematic hit on spec-ad cuts. Music bed quiet under voice. Epidemic Sound, chosen fresh for Upper Floor (nothing from AB's set).
+
+## Who's on camera
+
+Archie for now. Jack joins later.
+
+## Decisions (Archie, 2026-11-30)
+
+- All three layouts in `motion/comps/comps.jpg` approved (Archie, 14:38): dark stage with locked list, warm room with write-on type, Cream format bank. Mix both grounds: Ink stage and Cream cards both belong to Upper Floor. Video teaching posts sit on Ink; Cream is used for cards, quote cards and full-screen title beats inside videos, and for carousels. Rotating the two keeps the 3 s look-swap rule.
+- Archie films in a warm room with practical lamps.
+- Proof (client results): at most 1 in 5, assumed until Archie says otherwise.
+- Accent font: Instrument Serif Italic (option B). Ovo stays on the website only.

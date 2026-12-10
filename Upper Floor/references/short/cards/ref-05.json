@@ -1,0 +1,225 @@
+{
+ "name": "ref-05",
+ "brand": "Upper Floor",
+ "form": "short",
+ "source": "ref-05.mp4",
+ "studied_from": 0.0,
+ "studied_seconds": 28.96,
+ "original": {
+  "width": 960,
+  "height": 720,
+  "fps": 24.0,
+  "duration": 28.93,
+  "shape": "landscape"
+ },
+ "cuts": {
+  "threshold": 0.45,
+  "method": "share of lit pixels changed, 10 fps",
+  "whole": {
+   "count": 23,
+   "per_10s": 7.96,
+   "average_shot": 1.2,
+   "longest_hold": 3.5,
+   "at": [
+    0.3,
+    0.6,
+    0.9,
+    1.3,
+    1.6,
+    2.0,
+    2.6,
+    3.6,
+    4.0,
+    4.5,
+    5.2,
+    6.2,
+    9.3,
+    11.0,
+    12.6,
+    13.3,
+    15.3,
+    18.3,
+    19.3,
+    20.8,
+    21.5,
+    25.0,
+    26.5
+   ]
+  },
+  "top_half": {
+   "count": 24,
+   "per_10s": 8.3,
+   "average_shot": 1.16,
+   "longest_hold": 3.5,
+   "at": [
+    0.3,
+    0.6,
+    0.9,
+    1.3,
+    1.6,
+    2.1,
+    2.6,
+    3.6,
+    4.7,
+    5.2,
+    5.7,
+    6.2,
+    9.3,
+    11.0,
+    12.6,
+    13.6,
+    15.3,
+    18.3,
+    18.9,
+    19.3,
+    20.8,
+    21.5,
+    25.0,
+    26.5
+   ]
+  },
+  "bottom_half": {
+   "count": 24,
+   "per_10s": 8.3,
+   "average_shot": 1.16,
+   "longest_hold": 3.5,
+   "at": [
+    0.3,
+    0.6,
+    0.9,
+    1.3,
+    1.6,
+    2.0,
+    2.6,
+    3.6,
+    4.0,
+    4.4,
+    4.8,
+    5.2,
+    6.2,
+    9.3,
+    11.0,
+    12.6,
+    13.3,
+    15.3,
+    18.3,
+    19.3,
+    20.8,
+    21.5,
+    25.0,
+    26.5
+   ]
+  },
+  "soft_whole": {
+   "threshold": 0.12,
+   "note": "any visible picture change, incl. inset graphics and big gestures",
+   "count": 32,
+   "per_10s": 11.07,
+   "average_shot": 0.88,
+   "longest_hold": 3.1,
+   "at": [
+    0.3,
+    0.6,
+    0.9,
+    1.3,
+    1.6,
+    2.0,
+    2.6,
+    3.0,
+    3.6,
+    4.0,
+    4.4,
+    4.8,
+    5.2,
+    5.7,
+    6.2,
+    9.3,
+    11.0,
+    12.6,
+    13.3,
+    14.5,
+    15.3,
+    15.7,
+    18.3,
+    18.8,
+    19.3,
+    20.8,
+    21.3,
+    22.0,
+    23.3,
+    23.6,
+    25.0,
+    26.5
+   ]
+  }
+ },
+ "colors": {
+  "from": 0.0,
+  "to": 28.96,
+  "palette": [
+   {
+    "hex": "#080808",
+    "share": 45.4
+   },
+   {
+    "hex": "#380808",
+    "share": 25.8
+   },
+   {
+    "hex": "#583828",
+    "share": 14.8
+   },
+   {
+    "hex": "#786858",
+    "share": 8.5
+   },
+   {
+    "hex": "#A88878",
+    "share": 2.0
+   },
+   {
+    "hex": "#E8E8E8",
+    "share": 1.7
+   },
+   {
+    "hex": "#680808",
+    "share": 0.8
+   },
+   {
+    "hex": "#B8A8A8",
+    "share": 0.4
+   },
+   {
+    "hex": "#785898",
+    "share": 0.3
+   },
+   {
+    "hex": "#282838",
+    "share": 0.1
+   }
+  ],
+  "accents": [
+   {
+    "hex": "#790808",
+    "share": 0.12
+   },
+   {
+    "hex": "#84110A",
+    "share": 0.06
+   },
+   {
+    "hex": "#91261B",
+    "share": 0.01
+   },
+   {
+    "hex": "#A65333",
+    "share": 0.01
+   }
+  ],
+  "brightness_median": 21,
+  "dark_share": 75.8,
+  "light_share": 1.6
+ },
+ "account": "dash.directed",
+ "url": "https://www.instagram.com/reel/Df5gBT4oRku/"
+}

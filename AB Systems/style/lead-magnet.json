@@ -1,0 +1,28 @@
+{
+  "brand": "AB Systems",
+  "lang": "en-GB",
+  "keyword_style": "terminal",
+  "colours": {
+    "strip": "#191A19"
+  },
+  "cta": {
+    "title": "Want this built for you?",
+    "button": "Book a call",
+    "url": "https://absystems.io/book",
+    "line": "We build systems for businesses that generate leads, close deals and scale."
+  },
+  "footer": "AB Systems · absystems.io · @absystems.io",
+  "notes": "Real AB mark (cobalt A, black B, from absystems.io) on an Ivory top bar, never on Ink; CTA to absystems.io/book, which opens the calendar with no click (Archie, 9 Dec 2026; was cal.com/absystems/intro).",
+  "fonts": {
+    "mono": {
+      "family": "IBM Plex Mono",
+      "files": {
+        "500": "fonts/ibm-plex-mono-500n-latin.woff2",
+        "600": "fonts/ibm-plex-mono-600n-latin.woff2"
+      }
+    }
+  },
+  "header": "light",
+  "logo_file": "logo-ab-mark.png",
+  "logo_height": 32
+}

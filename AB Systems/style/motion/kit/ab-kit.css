@@ -1,0 +1,48 @@
+/* AB Systems motion kit (design system v2, 2026-11-28). AB Systems only.
+   Load after brand.css. Rules 98-104 in styles/rules.json; spec in ../SYSTEM.md. */
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400;1,500&display=swap');
+@font-face { font-family: 'Plex'; src: url('fonts/ibm-plex-sans-400n-latin.woff2') format('woff2'); font-weight: 400; }
+@font-face { font-family: 'Plex'; src: url('fonts/ibm-plex-sans-500n-latin.woff2') format('woff2'); font-weight: 500; }
+@font-face { font-family: 'Plex'; src: url('fonts/ibm-plex-sans-600n-latin.woff2') format('woff2'); font-weight: 600; }
+@font-face { font-family: 'Plex'; src: url('fonts/ibm-plex-sans-700n-latin.woff2') format('woff2'); font-weight: 700; }
+@font-face { font-family: 'Plex Mono'; src: url('fonts/ibm-plex-mono-500n-latin.woff2') format('woff2'); font-weight: 500; }
+@font-face { font-family: 'Plex Mono'; src: url('fonts/ibm-plex-mono-600n-latin.woff2') format('woff2'); font-weight: 600; }
+@font-face { font-family: 'Plex Mono'; src: url('fonts/ibm-plex-mono-700n-latin.woff2') format('woff2'); font-weight: 700; }
+:root {
+  --sans: 'Plex', 'IBM Plex Sans', sans-serif;
+  --serif: 'IBM Plex Serif', serif;
+  --mono2: 'Plex Mono', 'IBM Plex Mono', monospace;
+  --paper-2: #E8E4DA; --line: #D4CFC3; --track: #353634; --hair: rgba(243,240,233,.09);
+  --glow: rgba(43,60,241,.75);
+  --shadow: 0 1px 2px rgba(0,0,0,.35), 0 14px 34px rgba(0,0,0,.42), 0 40px 90px rgba(0,0,0,.32);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { overflow: hidden; background: var(--ground); }
+#root { position: relative; overflow: hidden; background: var(--ground); color: var(--on-ground); font-family: var(--sans); }
+.abs { position: absolute; white-space: nowrap; }
+
+/* lit ground: ink, one cobalt light, film grain, soft vignette */
+.ab-ground { position: absolute; inset: 0; pointer-events: none; }
+.ab-light { position: absolute; width: 1100px; height: 1100px; margin: -550px 0 0 -550px; border-radius: 50%;
+  background: radial-gradient(closest-side, var(--glow), rgba(43,60,241,.16) 45%, transparent 100%); filter: blur(20px); }
+.ab-grain { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .07; mix-blend-mode: screen; }
+.ab-vig { position: absolute; inset: 0; background: radial-gradient(80% 70% at 50% 45%, transparent 50%, rgba(6,6,6,.6) 100%); }
+
+/* cards: ivory with a light top edge and layered shadow; glass for dark panels */
+.ab-card { position: absolute; background: var(--paper); color: var(--on-paper); border-radius: 28px;
+  box-shadow: var(--shadow), inset 0 1px 0 rgba(255,255,255,.85); }
+.ab-glass { position: absolute; background: rgba(40,41,40,.78); color: var(--on-ground); border-radius: 28px;
+  border: 1px solid var(--hair); box-shadow: var(--shadow), inset 0 1px 0 rgba(255,255,255,.07); }
+
+/* type voices: sans for everything, serif italic for the one accent, mono for system text */
+.serif { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.num { font-family: var(--serif); font-style: normal; font-weight: 400; letter-spacing: -0.03em; }
+.mono { font-family: var(--mono2); font-weight: 500; }
+.kicker { font-family: var(--mono2); font-weight: 500; font-size: 26px; letter-spacing: .14em; text-transform: uppercase; opacity: .7; }
+.hero { font-family: var(--sans); font-weight: 600; letter-spacing: -0.05em; line-height: .9; }
+.mask { overflow: hidden; display: inline-block; vertical-align: bottom; padding-bottom: .1em; }
+.mask > span { display: inline-block; }
+
+/* the owned motif: interlocking chain links (absystems.io) */
+.ab-chain { position: absolute; overflow: visible; }
+.ab-chain path { fill: none; stroke-linecap: round; }

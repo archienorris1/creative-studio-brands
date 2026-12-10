@@ -1,0 +1,171 @@
+{
+  "name": "ref-14",
+  "brand": "AB Systems",
+  "form": "short",
+  "source": "ref14.mp4",
+  "studied_from": 0.0,
+  "studied_seconds": 60.0,
+  "original": {
+    "width": 720,
+    "height": 1280,
+    "fps": 25.0,
+    "duration": 61.04,
+    "shape": "vertical"
+  },
+  "cuts": {
+    "threshold": 0.45,
+    "method": "share of lit pixels changed, 10 fps",
+    "whole": {
+      "count": 16,
+      "per_10s": 2.67,
+      "average_shot": 3.53,
+      "longest_hold": 8.4,
+      "at": [
+        0.2,
+        1.6,
+        2.7,
+        5.2,
+        8.6,
+        12.4,
+        16.8,
+        17.5,
+        21.2,
+        25.7,
+        28.2,
+        33.2,
+        35.3,
+        39.2,
+        47.6,
+        54.3
+      ]
+    },
+    "top_half": {
+      "count": 15,
+      "per_10s": 2.5,
+      "average_shot": 3.75,
+      "longest_hold": 15.1,
+      "at": [
+        0.2,
+        1.6,
+        2.7,
+        5.2,
+        8.6,
+        12.4,
+        16.8,
+        17.5,
+        21.2,
+        25.7,
+        28.2,
+        33.2,
+        35.3,
+        39.2,
+        54.3
+      ]
+    },
+    "bottom_half": {
+      "count": 20,
+      "per_10s": 3.33,
+      "average_shot": 2.86,
+      "longest_hold": 4.5,
+      "at": [
+        1.6,
+        2.7,
+        5.2,
+        8.6,
+        12.4,
+        15.8,
+        17.5,
+        21.2,
+        25.7,
+        29.9,
+        33.2,
+        35.3,
+        39.2,
+        41.1,
+        42.2,
+        44.7,
+        47.6,
+        50.1,
+        54.3,
+        56.5
+      ]
+    }
+  },
+  "colors": {
+    "from": 0.0,
+    "to": 60.0,
+    "palette": [
+      {
+        "hex": "#484848",
+        "share": 36.0
+      },
+      {
+        "hex": "#F8F8F8",
+        "share": 19.8
+      },
+      {
+        "hex": "#080808",
+        "share": 18.3
+      },
+      {
+        "hex": "#788898",
+        "share": 6.5
+      },
+      {
+        "hex": "#C8D8E8",
+        "share": 6.1
+      },
+      {
+        "hex": "#786858",
+        "share": 5.8
+      },
+      {
+        "hex": "#98A8C8",
+        "share": 2.4
+      },
+      {
+        "hex": "#A87868",
+        "share": 2.0
+      },
+      {
+        "hex": "#C8C8B8",
+        "share": 0.9
+      },
+      {
+        "hex": "#382818",
+        "share": 0.7
+      }
+    ],
+    "accents": [
+      {
+        "hex": "#305AB5",
+        "share": 0.12
+      },
+      {
+        "hex": "#2A4BF0",
+        "share": 0.04
+      },
+      {
+        "hex": "#183BF2",
+        "share": 0.03
+      },
+      {
+        "hex": "#748BF2",
+        "share": 0.02
+      }
+    ],
+    "brightness_median": 87,
+    "dark_share": 29.7,
+    "light_share": 23.3
+  },
+  "take_from": "graphics + layout + captions",
+  "best": [
+    18,
+    25
+  ],
+  "signature_moves": [
+    "stage cards switching with the words",
+    "series title with tilted cobalt tag",
+    "highlighter swipe on the real number"
+  ]
+}

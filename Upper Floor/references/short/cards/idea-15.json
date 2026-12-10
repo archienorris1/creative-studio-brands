@@ -1,0 +1,136 @@
+{
+ "name": "idea-15",
+ "brand": "Upper Floor",
+ "form": "short",
+ "source": "idea-15.mp4",
+ "studied_from": 0.0,
+ "studied_seconds": 60.0,
+ "original": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration": 61.8,
+  "shape": "vertical"
+ },
+ "cuts": {
+  "threshold": 0.45,
+  "method": "share of lit pixels changed, 10 fps",
+  "whole": {
+   "count": 0,
+   "per_10s": 0.0,
+   "average_shot": 60.0,
+   "longest_hold": 60.0,
+   "at": []
+  },
+  "top_half": {
+   "count": 0,
+   "per_10s": 0.0,
+   "average_shot": 60.0,
+   "longest_hold": 60.0,
+   "at": []
+  },
+  "bottom_half": {
+   "count": 0,
+   "per_10s": 0.0,
+   "average_shot": 60.0,
+   "longest_hold": 60.0,
+   "at": []
+  },
+  "soft_whole": {
+   "threshold": 0.12,
+   "note": "any visible picture change, incl. inset graphics and big gestures",
+   "count": 17,
+   "per_10s": 2.83,
+   "average_shot": 3.33,
+   "longest_hold": 8.3,
+   "at": [
+    0.1,
+    0.7,
+    1.0,
+    1.3,
+    1.9,
+    5.3,
+    10.1,
+    15.5,
+    21.5,
+    24.6,
+    32.9,
+    38.5,
+    41.4,
+    48.9,
+    53.5,
+    55.7,
+    57.4
+   ]
+  }
+ },
+ "colors": {
+  "from": 0.0,
+  "to": 60.0,
+  "palette": [
+   {
+    "hex": "#887868",
+    "share": 46.9
+   },
+   {
+    "hex": "#584838",
+    "share": 15.3
+   },
+   {
+    "hex": "#B89878",
+    "share": 11.6
+   },
+   {
+    "hex": "#D8C8B8",
+    "share": 8.0
+   },
+   {
+    "hex": "#281818",
+    "share": 5.8
+   },
+   {
+    "hex": "#F8F8F8",
+    "share": 5.0
+   },
+   {
+    "hex": "#A8A8C8",
+    "share": 2.1
+   },
+   {
+    "hex": "#884838",
+    "share": 1.9
+   },
+   {
+    "hex": "#585868",
+    "share": 1.4
+   },
+   {
+    "hex": "#787898",
+    "share": 0.5
+   }
+  ],
+  "accents": [
+   {
+    "hex": "#51CA6B",
+    "share": 0.12
+   },
+   {
+    "hex": "#348EEB",
+    "share": 0.03
+   },
+   {
+    "hex": "#F94667",
+    "share": 0.02
+   },
+   {
+    "hex": "#A97030",
+    "share": 0.02
+   }
+  ],
+  "brightness_median": 124,
+  "dark_share": 10.7,
+  "light_share": 8.2
+ },
+ "account": "tim.techhustles",
+ "url": "https://www.instagram.com/reel/Dez6Bwwq6JL/"
+}

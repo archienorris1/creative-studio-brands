@@ -29,7 +29,12 @@
   "updated_at": "2026-12-10T12:47:47.166141Z",
   "drafting": null,
   "draft_error": null,
-  "drafted_at": "2026-12-10T12:29:40.333Z"
+  "drafted_at": "2026-12-10T12:29:40.333Z",
+  "dm_sync": {
+   "state": "needs",
+   "note": "Add the public link to the giveaway",
+   "at": "2026-12-12T23:12:25.832Z"
+  }
  },
  {
   "id": "pmxhixj9tkxs",
@@ -37,12 +42,11 @@
   "version": "original",
   "file": "media/final-v10.mp4",
   "cover": "media/thumb.jpg",
-  "trial": false,
+  "trial": true,
   "title": "Creative Studio walkthrough Short",
-  "at": "2026-12-11T18:00",
+  "at": "2026-12-12T17:00",
   "platforms": [
-   "instagram",
-   "facebook"
+   "instagram"
   ],
   "caption": "This video was edited by software we built ourselves.\n\nEvery week we post. Every video used to mean the same job by hand: captions, colour, sound, then rounds of notes. So we built Creative Studio. Drop in the camera and screen recordings and it builds the first cut, in our own style.\n\nWant a change? Pause, type a note, hit Make these changes. A new version comes back.\n\nOff the shelf tools make you work their way. A custom one works yours.\n\nComment STUDIO and I'll send you the map of how it's built.\n\n#ABSystems #CustomSoftware #BuiltInHouse #SoftwareForTrades",
   "keyword": "STUDIO",
@@ -50,17 +54,176 @@
   "resource": {
    "title": "The map of how Creative Studio is built",
    "file": "studio-map.html",
-   "url": null
+   "url": null,
+   "page": null,
+   "published": null
   },
   "post_from": null,
   "collaborators": [],
-  "auto": false,
-  "state": "draft",
+  "auto": true,
+  "state": "scheduled",
   "prepared": "done",
   "created_at": "2026-12-10T12:19:09.905Z",
-  "updated_at": "2026-12-10T12:19:09.905Z",
+  "updated_at": "2026-12-12T16:49:49.840Z",
   "drafting": null,
   "draft_error": null,
-  "drafted_at": "2026-12-10T12:20:05.185Z"
+  "drafted_at": "2026-12-10T12:20:05.185Z",
+  "batch": "trials-ab-systems-creative-studio-walkthrough-short",
+  "dm_sync": {
+   "state": "needs",
+   "note": "Add the public link to the giveaway",
+   "at": "2026-12-12T23:12:25.832Z"
+  },
+  "posting": null,
+  "posted_to": {},
+  "post_tries": {
+   "instagram": 1
+  },
+  "post_errors": {
+   "instagram": "HTTP 400"
+  },
+  "post_error": "instagram: HTTP 400",
+  "posted_at": null,
+  "posted_by": null
+ },
+ {
+  "id": "pmxknhbf4r4d1",
+  "project": "ab-systems-creative-studio-walkthrough-short",
+  "version": "payoff-first",
+  "file": "media/trials/20261201-191919-payoff-first.mp4",
+  "cover": "media/trials/20261201-191919-payoff-first.jpg",
+  "trial": true,
+  "title": "Creative Studio walkthrough Short",
+  "at": "2026-12-12T18:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "This video was edited by software we built ourselves.\n\nEvery week we post. Every video used to mean the same job by hand: captions, colour, sound, then rounds of notes. So we built Creative Studio. Drop in the camera and screen recordings and it builds the first cut, in our own style.\n\nWant a change? Pause, type a note, hit Make these changes. A new version comes back.\n\nOff the shelf tools make you work their way. A custom one works yours.\n\nComment STUDIO and I'll send you the map of how it's built.\n\n#ABSystems #CustomSoftware #BuiltInHouse #SoftwareForTrades",
+  "keyword": "STUDIO",
+  "dm": "Hey! Here's the map of how our in house video software is built, step by step: {link}\n\nThanks for watching, and for commenting STUDIO.",
+  "resource": {
+   "title": "The map of how Creative Studio is built",
+   "file": "studio-map.html",
+   "url": null,
+   "page": null,
+   "published": null
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-creative-studio-walkthrough-short",
+  "state": "scheduled",
+  "updated_at": "2026-12-12T16:49:49.840Z",
+  "created_at": "2026-12-12T16:49:49.840Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "needs",
+   "note": "Add the public link to the giveaway",
+   "at": "2026-12-12T23:12:25.832Z"
+  }
+ },
+ {
+  "id": "pmxknhbf4zvg2",
+  "project": "ab-systems-creative-studio-walkthrough-short",
+  "version": "proof-first",
+  "file": "media/trials/20261201-191919-proof-first.mp4",
+  "cover": "media/trials/20261201-191919-proof-first.jpg",
+  "trial": true,
+  "title": "Creative Studio walkthrough Short",
+  "at": "2026-12-12T19:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "This video was edited by software we built ourselves.\n\nEvery week we post. Every video used to mean the same job by hand: captions, colour, sound, then rounds of notes. So we built Creative Studio. Drop in the camera and screen recordings and it builds the first cut, in our own style.\n\nWant a change? Pause, type a note, hit Make these changes. A new version comes back.\n\nOff the shelf tools make you work their way. A custom one works yours.\n\nComment STUDIO and I'll send you the map of how it's built.\n\n#ABSystems #CustomSoftware #BuiltInHouse #SoftwareForTrades",
+  "keyword": "STUDIO",
+  "dm": "Hey! Here's the map of how our in house video software is built, step by step: {link}\n\nThanks for watching, and for commenting STUDIO.",
+  "resource": {
+   "title": "The map of how Creative Studio is built",
+   "file": "studio-map.html",
+   "url": null,
+   "page": null,
+   "published": null
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-creative-studio-walkthrough-short",
+  "state": "scheduled",
+  "updated_at": "2026-12-12T16:49:49.840Z",
+  "created_at": "2026-12-12T16:49:49.840Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "needs",
+   "note": "Add the public link to the giveaway",
+   "at": "2026-12-12T23:12:25.832Z"
+  }
+ },
+ {
+  "id": "pmxknhbf53n73",
+  "project": "ab-systems-creative-studio-walkthrough-short",
+  "version": "tight",
+  "file": "media/trials/20261201-191919-tight.mp4",
+  "cover": "media/trials/20261201-191919-tight.jpg",
+  "trial": true,
+  "title": "Creative Studio walkthrough Short",
+  "at": "2026-12-12T20:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "This video was edited by software we built ourselves.\n\nEvery week we post. Every video used to mean the same job by hand: captions, colour, sound, then rounds of notes. So we built Creative Studio. Drop in the camera and screen recordings and it builds the first cut, in our own style.\n\nWant a change? Pause, type a note, hit Make these changes. A new version comes back.\n\nOff the shelf tools make you work their way. A custom one works yours.\n\nComment STUDIO and I'll send you the map of how it's built.\n\n#ABSystems #CustomSoftware #BuiltInHouse #SoftwareForTrades",
+  "keyword": "STUDIO",
+  "dm": "Hey! Here's the map of how our in house video software is built, step by step: {link}\n\nThanks for watching, and for commenting STUDIO.",
+  "resource": {
+   "title": "The map of how Creative Studio is built",
+   "file": "studio-map.html",
+   "url": null,
+   "page": null,
+   "published": null
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-creative-studio-walkthrough-short",
+  "state": "scheduled",
+  "updated_at": "2026-12-12T16:49:49.840Z",
+  "created_at": "2026-12-12T16:49:49.840Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "needs",
+   "note": "Add the public link to the giveaway",
+   "at": "2026-12-12T23:12:25.832Z"
+  }
+ },
+ {
+  "id": "pmxknhbf5nvs4",
+  "project": "ab-systems-creative-studio-walkthrough-short",
+  "version": "punch-in",
+  "file": "media/trials/20261201-191919-punch-in.mp4",
+  "cover": "media/trials/20261201-191919-punch-in.jpg",
+  "trial": true,
+  "title": "Creative Studio walkthrough Short",
+  "at": "2026-12-12T21:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "This video was edited by software we built ourselves.\n\nEvery week we post. Every video used to mean the same job by hand: captions, colour, sound, then rounds of notes. So we built Creative Studio. Drop in the camera and screen recordings and it builds the first cut, in our own style.\n\nWant a change? Pause, type a note, hit Make these changes. A new version comes back.\n\nOff the shelf tools make you work their way. A custom one works yours.\n\nComment STUDIO and I'll send you the map of how it's built.\n\n#ABSystems #CustomSoftware #BuiltInHouse #SoftwareForTrades",
+  "keyword": "STUDIO",
+  "dm": "Hey! Here's the map of how our in house video software is built, step by step: {link}\n\nThanks for watching, and for commenting STUDIO.",
+  "resource": {
+   "title": "The map of how Creative Studio is built",
+   "file": "studio-map.html",
+   "url": null,
+   "page": null,
+   "published": null
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-creative-studio-walkthrough-short",
+  "state": "scheduled",
+  "updated_at": "2026-12-12T16:49:49.840Z",
+  "created_at": "2026-12-12T16:49:49.840Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "needs",
+   "note": "Add the public link to the giveaway",
+   "at": "2026-12-12T23:12:25.832Z"
+  }
  }
 ]

@@ -1,11 +1,78 @@
 {
- "at": "2026-12-12T09:18:34+00:00",
+ "at": "2026-12-12T21:19:28+00:00",
  "median_views": {
-  "instagram": 0,
+  "instagram": 105.5,
   "youtube": 0
  },
- "posts": [],
- "errors": {
-  "instagram": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
- }
+ "posts": [
+  {
+   "platform": "instagram",
+   "id": "18121395592812501",
+   "url": "https://www.instagram.com/reel/DgZ5fr2In8k/",
+   "title": "This portal saves my agency a day per specialist \u23f1\ufe0f",
+   "thumb": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/940697699_18121745894059684_2528519822605958093_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=NsDz6907sbQQ7kNvwHpfRvd&_nc_oc=AdpldQTseVaO5SN5oy5x8IaEHaUIzPwr5uCG5ESx104yb52CAQQcOnsoGWEFqy5M6CzGw6wGdq35L5kJHnD-09vC&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=UaC4ZH51MRwqF8muO7iNxA&_nc_tpa=Q5bMBQKSWzqrKcPvD47QZx5Vpn7k0cdAJZBbA_HasPPWwHCI2s7mLASckauvkBS245Yzw1QDuqTMRO4Jqg&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQX1FXyKWwtNqfF_YNJtX_fB4N1IFEdqqKNUewe3ejoYGQ&oe=6B2389AC",
+   "at": "2026-12-01T11:43:52+0000",
+   "views": 186,
+   "reach": 138,
+   "likes": 6,
+   "comments": 1,
+   "saves": 0,
+   "shares": 3,
+   "watch_s": 8.4,
+   "x": 1.8,
+   "outlier": false
+  },
+  {
+   "platform": "instagram",
+   "id": "17898546102616176",
+   "url": "https://www.instagram.com/reel/Dge7Jd_zR5P/",
+   "title": "Inside our MCP is a library of 132 tools: short instructions, a bit like skills.",
+   "thumb": "https://scontent-lhr6-2.cdninstagram.com/v/t51.82787-15/935790492_1798517091208155_7075923249389947384_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=9dP5bF4c1xkQ7kNvwHLj98Q&_nc_oc=Adp5vRlF6gf6olTx8AD85SLa-_jFPOvGnQL-5oAjw_sph7Q5p5ebHa7JCFf7l26lZ5q0IY9XGKEYDyWACgb7h1be&_nc_zt=23&_nc_ht=scontent-lhr6-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=UaC4ZH51MRwqF8muO7iNxA&_nc_tpa=Q5bMBQJaTjI3tG4XxR03uz9efQOeGO4ChCt6L76HD5f9oIzcOmTExT4_MnSlaA5oCo6sZ90t-4nshcaA6Q&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQUwMRDHYDW7iwWPamxSeTHJENPniFH63xa7hEumJIa5AA&oe=6B238F71",
+   "at": "2026-12-03T10:34:43+0000",
+   "views": 155,
+   "reach": 125,
+   "likes": 4,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "watch_s": 4.6,
+   "x": 1.5,
+   "outlier": false
+  },
+  {
+   "platform": "instagram",
+   "id": "17922834312501197",
+   "url": "https://www.instagram.com/reel/DgkuR3zTMn8/",
+   "title": "From a shared inbox to a smart portal \ud83d\udce5\u27a1\ufe0f\u26a1",
+   "thumb": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/946258888_18122059748059684_1973680288056262517_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=FaznWEcChpQQ7kNvwEe0rGX&_nc_oc=AdqkllVIHYCfaC22n8rhukT7TzRx1q5px7DuR3Ac25_OV91Hwq50yqeJ6Ie3bQPrBXuZwBCJ_lMwdt4DwhKrPEoh&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=UaC4ZH51MRwqF8muO7iNxA&_nc_tpa=Q5bMBQJ0bv-AbH6Th4uASUwD2RweKZej8-A1sOPa-5pEEKPoZgm4QXBub_sCAWr3FOEljjP51j8wh_2DtQ&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQUmS1pCKYsTszIypm8GTgn8Zo6Ag1JkcVpJuGj5XJ1TAA&oe=6B237B76",
+   "at": "2026-12-05T16:36:52+0000",
+   "views": 56,
+   "reach": 49,
+   "likes": 3,
+   "comments": 1,
+   "saves": 0,
+   "shares": 0,
+   "watch_s": 2.4,
+   "x": 0.5,
+   "outlier": false
+  },
+  {
+   "platform": "instagram",
+   "id": "18170978950471782",
+   "url": "https://www.instagram.com/reel/DgiNjZwTNAb/",
+   "title": "Cutting out the middle step \ud83c\udfaf",
+   "thumb": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/943356858_18121984394059684_1385462976156362387_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=R_hh6Ajx4GUQ7kNvwHOTZd4&_nc_oc=AdoYJQUS2hxZ4Z_X3tQMLazyczDTlM7-1aUqtA4EoKpEo70_Aq8EevgEG5ng13nqjwDcMTomP9mwceGG_OtS97pu&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=UaC4ZH51MRwqF8muO7iNxA&_nc_tpa=Q5bMBQKjTeYrtwGOnAv7QOkHFDU7DEPofTdIVz63cKrbE3zK9ZdUSXvoaxczZUv-X46jFQy1KAMpow4I6A&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQUJZ7EPBPFPeYNmEQdVP7Bwcl2zbY5p7Nbyiplg6sDKPQ&oe=6B239386",
+   "at": "2026-12-04T17:12:26+0000",
+   "views": 56,
+   "reach": 47,
+   "likes": 2,
+   "comments": 0,
+   "saves": 0,
+   "shares": 0,
+   "watch_s": 2.0,
+   "x": 0.5,
+   "outlier": false
+  }
+ ],
+ "errors": null
 }

@@ -1,9 +1,11 @@
 {
- "at": "2026-12-11T21:11:43+00:00",
+ "at": "2026-12-12T09:18:34+00:00",
  "median_views": {
   "instagram": 0,
   "youtube": 0
  },
  "posts": [],
- "errors": null
+ "errors": {
+  "instagram": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+ }
 }

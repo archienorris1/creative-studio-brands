@@ -33,7 +33,7 @@
   "dm_sync": {
    "state": "needs",
    "note": "Add the public link to the giveaway",
-   "at": "2026-12-12T23:12:25.832Z"
+   "at": "2026-12-13T11:31:56.743Z"
   }
  },
  {
@@ -44,7 +44,7 @@
   "cover": "media/thumb.jpg",
   "trial": true,
   "title": "Creative Studio walkthrough Short",
-  "at": "2026-12-12T17:00",
+  "at": "2026-12-13T18:00",
   "platforms": [
    "instagram"
   ],
@@ -54,9 +54,9 @@
   "resource": {
    "title": "The map of how Creative Studio is built",
    "file": "studio-map.html",
-   "url": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/studio",
    "page": null,
-   "published": null
+   "published": "2026-12-13T11:31:11.345Z"
   },
   "post_from": null,
   "collaborators": [],
@@ -64,27 +64,29 @@
   "state": "scheduled",
   "prepared": "done",
   "created_at": "2026-12-10T12:19:09.905Z",
-  "updated_at": "2026-12-12T16:49:49.840Z",
+  "updated_at": "2026-12-13T11:31:11.345Z",
   "drafting": null,
   "draft_error": null,
   "drafted_at": "2026-12-10T12:20:05.185Z",
   "batch": "trials-ab-systems-creative-studio-walkthrough-short",
   "dm_sync": {
-   "state": "needs",
-   "note": "Add the public link to the giveaway",
-   "at": "2026-12-12T23:12:25.832Z"
+   "state": "live",
+   "id": 1,
+   "media": "next",
+   "at": "2026-12-13T11:31:56.743Z"
   },
   "posting": null,
   "posted_to": {},
-  "post_tries": {
-   "instagram": 1
-  },
-  "post_errors": {
-   "instagram": "HTTP 400"
-  },
-  "post_error": "instagram: HTTP 400",
+  "post_tries": {},
+  "post_errors": {},
+  "post_error": null,
   "posted_at": null,
-  "posted_by": null
+  "posted_by": null,
+  "cloud": {
+   "state": "ready",
+   "sig": "f8a808d2aab7d843",
+   "at": "2026-12-13T11:28:22.366Z"
+  }
  },
  {
   "id": "pmxknhbf4r4d1",
@@ -94,7 +96,7 @@
   "cover": "media/trials/20261201-191919-payoff-first.jpg",
   "trial": true,
   "title": "Creative Studio walkthrough Short",
-  "at": "2026-12-12T18:00",
+  "at": "2026-12-13T19:00",
   "platforms": [
    "instagram"
   ],
@@ -104,21 +106,31 @@
   "resource": {
    "title": "The map of how Creative Studio is built",
    "file": "studio-map.html",
-   "url": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/studio",
    "page": null,
-   "published": null
+   "published": "2026-12-13T11:31:11.716Z"
   },
   "post_from": null,
   "collaborators": [],
   "batch": "trials-ab-systems-creative-studio-walkthrough-short",
   "state": "scheduled",
-  "updated_at": "2026-12-12T16:49:49.840Z",
+  "updated_at": "2026-12-13T11:31:11.716Z",
   "created_at": "2026-12-12T16:49:49.840Z",
   "auto": true,
   "dm_sync": {
-   "state": "needs",
-   "note": "Add the public link to the giveaway",
-   "at": "2026-12-12T23:12:25.832Z"
+   "state": "draft",
+   "id": 2,
+   "media": null,
+   "at": "2026-12-13T11:31:56.927Z"
+  },
+  "post_tries": {},
+  "post_errors": {},
+  "post_error": null,
+  "posting": null,
+  "cloud": {
+   "state": "ready",
+   "sig": "1359b1d0b6800e0c",
+   "at": "2026-12-13T11:28:23.673Z"
   }
  },
  {
@@ -129,7 +141,7 @@
   "cover": "media/trials/20261201-191919-proof-first.jpg",
   "trial": true,
   "title": "Creative Studio walkthrough Short",
-  "at": "2026-12-12T19:00",
+  "at": "2026-12-13T20:00",
   "platforms": [
    "instagram"
   ],
@@ -139,21 +151,31 @@
   "resource": {
    "title": "The map of how Creative Studio is built",
    "file": "studio-map.html",
-   "url": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/studio",
    "page": null,
-   "published": null
+   "published": "2026-12-13T11:31:11.906Z"
   },
   "post_from": null,
   "collaborators": [],
   "batch": "trials-ab-systems-creative-studio-walkthrough-short",
   "state": "scheduled",
-  "updated_at": "2026-12-12T16:49:49.840Z",
+  "updated_at": "2026-12-13T11:31:11.906Z",
   "created_at": "2026-12-12T16:49:49.840Z",
   "auto": true,
   "dm_sync": {
-   "state": "needs",
-   "note": "Add the public link to the giveaway",
-   "at": "2026-12-12T23:12:25.832Z"
+   "state": "draft",
+   "id": 3,
+   "media": null,
+   "at": "2026-12-13T11:31:57.039Z"
+  },
+  "post_tries": {},
+  "post_errors": {},
+  "post_error": null,
+  "posting": null,
+  "cloud": {
+   "state": "ready",
+   "sig": "8bf2fd2e7e799ca8",
+   "at": "2026-12-13T11:28:24.737Z"
   }
  },
  {
@@ -164,7 +186,7 @@
   "cover": "media/trials/20261201-191919-tight.jpg",
   "trial": true,
   "title": "Creative Studio walkthrough Short",
-  "at": "2026-12-12T20:00",
+  "at": "2026-12-13T21:00",
   "platforms": [
    "instagram"
   ],
@@ -174,21 +196,31 @@
   "resource": {
    "title": "The map of how Creative Studio is built",
    "file": "studio-map.html",
-   "url": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/studio",
    "page": null,
-   "published": null
+   "published": "2026-12-13T11:31:12.110Z"
   },
   "post_from": null,
   "collaborators": [],
   "batch": "trials-ab-systems-creative-studio-walkthrough-short",
   "state": "scheduled",
-  "updated_at": "2026-12-12T16:49:49.840Z",
+  "updated_at": "2026-12-13T11:31:12.110Z",
   "created_at": "2026-12-12T16:49:49.840Z",
   "auto": true,
   "dm_sync": {
-   "state": "needs",
-   "note": "Add the public link to the giveaway",
-   "at": "2026-12-12T23:12:25.832Z"
+   "state": "draft",
+   "id": 4,
+   "media": null,
+   "at": "2026-12-13T11:31:57.128Z"
+  },
+  "post_tries": {},
+  "post_errors": {},
+  "post_error": null,
+  "posting": null,
+  "cloud": {
+   "state": "ready",
+   "sig": "eb4b854e8c53bfdb",
+   "at": "2026-12-13T11:28:25.726Z"
   }
  },
  {
@@ -199,7 +231,7 @@
   "cover": "media/trials/20261201-191919-punch-in.jpg",
   "trial": true,
   "title": "Creative Studio walkthrough Short",
-  "at": "2026-12-12T21:00",
+  "at": "2026-12-13T22:00",
   "platforms": [
    "instagram"
   ],
@@ -209,21 +241,31 @@
   "resource": {
    "title": "The map of how Creative Studio is built",
    "file": "studio-map.html",
-   "url": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/studio",
    "page": null,
-   "published": null
+   "published": "2026-12-13T11:31:12.249Z"
   },
   "post_from": null,
   "collaborators": [],
   "batch": "trials-ab-systems-creative-studio-walkthrough-short",
   "state": "scheduled",
-  "updated_at": "2026-12-12T16:49:49.840Z",
+  "updated_at": "2026-12-13T11:31:12.249Z",
   "created_at": "2026-12-12T16:49:49.840Z",
   "auto": true,
   "dm_sync": {
-   "state": "needs",
-   "note": "Add the public link to the giveaway",
-   "at": "2026-12-12T23:12:25.832Z"
+   "state": "draft",
+   "id": 5,
+   "media": null,
+   "at": "2026-12-13T11:31:57.213Z"
+  },
+  "post_tries": {},
+  "post_errors": {},
+  "post_error": null,
+  "posting": null,
+  "cloud": {
+   "state": "ready",
+   "sig": "e8e4ee8778a80588",
+   "at": "2026-12-13T11:28:26.718Z"
   }
  }
 ]

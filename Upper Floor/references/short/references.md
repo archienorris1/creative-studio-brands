@@ -30,6 +30,7 @@ Each picked from the creator's top outliers. "Soft changes" counts any visible p
 | ref-12 | kallawaymarketing | https://www.instagram.com/reel/De_5mQ0R8PE/ | 1.3M (20.3x) | graphics + layout + captions (the strongest system here) | 0 to 10 s |
 | ref-13 | kallawaymarketing | https://www.instagram.com/reel/Dfc59rPsETD/ | 391K (6.1x) | graphics + zooms+swaps | 0 to 10 s |
 | ref-14 | kallawaymarketing | https://www.instagram.com/reel/DfPXiP0RhNl/ | 249K (3.9x) | graphics (grid of real examples) | 0 to 8 s |
+| ref-15 | (from Archie, 16 Dec 2026) | https://www.instagram.com/reel/Dg3QnUqN3W1/ | n/a | graphics + pacing ("how it's made" breakdown: line cards, photo-card bench, arrow, result) | 11 to 21 s |
 
 Cards: `cards/ref-NN.md` (one page each) and `cards/ref-NN.json` (numbers). What they agree on: `cards/summary.md`.
 

@@ -1,0 +1,545 @@
+{
+  "name": "ref-15",
+  "brand": "Upper Floor",
+  "form": "short",
+  "source": "https://www.instagram.com/reel/Dg3QnUqN3W1/",
+  "studied_from": 0.0,
+  "studied_seconds": 52.8,
+  "original": {
+    "width": 960,
+    "height": 720,
+    "fps": 30.0,
+    "duration": 52.89,
+    "shape": "landscape"
+  },
+  "cuts": {
+    "threshold": 0.45,
+    "method": "share of lit pixels changed, 10 fps",
+    "whole": {
+      "count": 15,
+      "per_10s": 2.84,
+      "average_shot": 3.3,
+      "longest_hold": 10.4,
+      "at": [
+        10.4,
+        11.3,
+        13.1,
+        15.0,
+        20.0,
+        22.9,
+        26.1,
+        32.1,
+        33.1,
+        36.1,
+        39.4,
+        40.6,
+        42.2,
+        44.8,
+        49.1
+      ]
+    },
+    "top_half": {
+      "count": 20,
+      "per_10s": 3.79,
+      "average_shot": 2.51,
+      "longest_hold": 10.4,
+      "at": [
+        10.4,
+        11.3,
+        13.1,
+        15.0,
+        20.0,
+        22.9,
+        23.6,
+        26.1,
+        31.9,
+        33.1,
+        34.1,
+        36.1,
+        39.4,
+        40.6,
+        41.0,
+        42.2,
+        44.8,
+        45.1,
+        46.9,
+        49.1
+      ]
+    },
+    "bottom_half": {
+      "count": 17,
+      "per_10s": 3.22,
+      "average_shot": 2.93,
+      "longest_hold": 10.1,
+      "at": [
+        10.1,
+        10.4,
+        11.3,
+        13.1,
+        15.0,
+        16.9,
+        20.0,
+        21.3,
+        22.9,
+        26.1,
+        33.1,
+        36.1,
+        39.4,
+        40.6,
+        42.2,
+        44.8,
+        49.1
+      ]
+    }
+  },
+  "colors": {
+    "from": 0.0,
+    "to": 52.8,
+    "palette": [
+      {
+        "hex": "#181818",
+        "share": 28.0
+      },
+      {
+        "hex": "#C8C8B8",
+        "share": 23.3
+      },
+      {
+        "hex": "#888858",
+        "share": 17.7
+      },
+      {
+        "hex": "#387858",
+        "share": 8.1
+      },
+      {
+        "hex": "#484848",
+        "share": 7.4
+      },
+      {
+        "hex": "#78A8D8",
+        "share": 5.2
+      },
+      {
+        "hex": "#888888",
+        "share": 3.1
+      },
+      {
+        "hex": "#D89878",
+        "share": 2.3
+      },
+      {
+        "hex": "#784838",
+        "share": 1.3
+      },
+      {
+        "hex": "#F8E8E8",
+        "share": 0.5
+      }
+    ],
+    "accents": [
+      {
+        "hex": "#6A99E4",
+        "share": 0.26
+      },
+      {
+        "hex": "#71A6EB",
+        "share": 0.17
+      },
+      {
+        "hex": "#668FD9",
+        "share": 0.16
+      },
+      {
+        "hex": "#5594E7",
+        "share": 0.15
+      }
+    ],
+    "brightness_median": 114,
+    "dark_share": 29.4,
+    "light_share": 9.8
+  },
+  "hf": {
+    "cuts": {
+      "ok": true,
+      "video": "study.mp4",
+      "start": 0,
+      "end": 52.8,
+      "fps": 30,
+      "cuts": [
+        {
+          "t": 11.333,
+          "frame": 340,
+          "change": 128.1
+        },
+        {
+          "t": 13.067,
+          "frame": 392,
+          "change": 94.4
+        },
+        {
+          "t": 15,
+          "frame": 450,
+          "change": 70.5
+        },
+        {
+          "t": 17.5,
+          "frame": 525,
+          "change": 12.3
+        },
+        {
+          "t": 19.967,
+          "frame": 599,
+          "frames": 2,
+          "change": 92.5
+        },
+        {
+          "t": 21.267,
+          "frame": 638,
+          "change": 28.1
+        },
+        {
+          "t": 22.1,
+          "frame": 663,
+          "change": 18.7
+        },
+        {
+          "t": 22.867,
+          "frame": 686,
+          "change": 95
+        },
+        {
+          "t": 26.133,
+          "frame": 784,
+          "change": 77
+        },
+        {
+          "t": 32.1,
+          "frame": 963,
+          "change": 39.6
+        },
+        {
+          "t": 33.1,
+          "frame": 993,
+          "frames": 2,
+          "change": 122.9
+        },
+        {
+          "t": 36.067,
+          "frame": 1082,
+          "change": 112.8
+        },
+        "... 6 more"
+      ],
+      "not_cuts": [],
+      "shots": [
+        {
+          "start": 0,
+          "end": 11.333,
+          "seconds": 11.33
+        },
+        {
+          "start": 11.333,
+          "end": 13.067,
+          "seconds": 1.73
+        },
+        {
+          "start": 13.067,
+          "end": 15,
+          "seconds": 1.93
+        },
+        {
+          "start": 15,
+          "end": 17.5,
+          "seconds": 2.5
+        },
+        {
+          "start": 17.5,
+          "end": 19.967,
+          "seconds": 2.47
+        },
+        {
+          "start": 19.967,
+          "end": 21.267,
+          "seconds": 1.3
+        },
+        {
+          "start": 21.267,
+          "end": 22.1,
+          "seconds": 0.83
+        },
+        {
+          "start": 22.1,
+          "end": 22.867,
+          "seconds": 0.77
+        },
+        {
+          "start": 22.867,
+          "end": 26.133,
+          "seconds": 3.27
+        },
+        {
+          "start": 26.133,
+          "end": 32.1,
+          "seconds": 5.97
+        },
+        {
+          "start": 32.1,
+          "end": 33.1,
+          "seconds": 1
+        },
+        {
+          "start": 33.1,
+          "end": 36.067,
+          "seconds": 2.97
+        },
+        "... 7 more"
+      ],
+      "_meta": {
+        "version": "0.10.46",
+        "latestVersion": "0.10.46",
+        "updateAvailable": false,
+        "checkedAt": "2026-12-16T22:01:26.934Z"
+      }
+    },
+    "events": {
+      "ok": true,
+      "video": "study.mp4",
+      "roi": [
+        0,
+        0,
+        960,
+        720
+      ],
+      "start": 0,
+      "end": 52.8,
+      "fps": 30,
+      "frames": 1584,
+      "thr": 5,
+      "counts": {
+        "cut": 22,
+        "flash": 0,
+        "appear": 0,
+        "disappear": 0,
+        "change": 34,
+        "hold": 10
+      },
+      "holds": {
+        "longest_s": 1.5,
+        "median_s": 0.63,
+        "count": 10
+      },
+      "events": [
+        {
+          "type": "cut",
+          "frame": 21,
+          "t": 0.7,
+          "magnitude": 8
+        },
+        {
+          "type": "cut",
+          "frame": 31,
+          "t": 1.033,
+          "magnitude": 10.7
+        },
+        {
+          "type": "change",
+          "frame": 96,
+          "t": 3.2,
+          "frames": 96,
+          "magnitude": 27.3
+        },
+        {
+          "type": "cut",
+          "frame": 198,
+          "t": 6.6,
+          "magnitude": 12
+        },
+        {
+          "type": "change",
+          "frame": 214,
+          "t": 7.133,
+          "frames": 29,
+          "magnitude": 5.1
+        },
+        {
+          "type": "change",
+          "frame": 245,
+          "t": 8.167,
+          "frames": 48,
+          "magnitude": 17.1
+        },
+        {
+          "type": "change",
+          "frame": 297,
+          "t": 9.9,
+          "frames": 33,
+          "magnitude": 26.6
+        },
+        {
+          "type": "cut",
+          "frame": 340,
+          "t": 11.333,
+          "magnitude": 129.5
+        },
+        {
+          "type": "hold",
+          "frame": 340,
+          "t": 11.333,
+          "seconds": 0.63
+        },
+        {
+          "type": "hold",
+          "frame": 359,
+          "t": 11.967,
+          "seconds": 1.1
+        },
+        {
+          "type": "cut",
+          "frame": 392,
+          "t": 13.067,
+          "magnitude": 95.8
+        },
+        {
+          "type": "cut",
+          "frame": 450,
+          "t": 15,
+          "magnitude": 71.9
+        },
+        "... 54 more"
+      ],
+      "_meta": {
+        "version": "0.10.46",
+        "latestVersion": "0.10.46",
+        "updateAvailable": false,
+        "checkedAt": "2026-12-16T22:01:26.934Z"
+      }
+    },
+    "look": {
+      "ok": true,
+      "video": "study.mp4",
+      "start": 0,
+      "end": 52.8,
+      "frames": 106,
+      "luma": 114,
+      "contrast": 48,
+      "saturation": 0.243,
+      "bw_share": 0.08,
+      "warmth": 8.7,
+      "_meta": {
+        "version": "0.10.46",
+        "latestVersion": "0.10.46",
+        "updateAvailable": false,
+        "checkedAt": "2026-12-16T22:01:26.934Z"
+      }
+    },
+    "curve": {
+      "ok": true,
+      "video": "study.mp4",
+      "start": 17,
+      "seconds": 2,
+      "roi": [
+        125,
+        382,
+        350,
+        245
+      ],
+      "fps": 30,
+      "bg": [
+        49,
+        118,
+        82
+      ],
+      "moves": [
+        {
+          "prop": "y",
+          "pulse": true,
+          "from": 494.3,
+          "peak": 486.3,
+          "start_s": 17,
+          "duration_s": 0.167,
+          "frames": 5
+        },
+        {
+          "prop": "h",
+          "from": 224.6,
+          "to": 207.1,
+          "start_s": 17,
+          "duration_s": 0.933,
+          "frames": 28,
+          "overshoot_pct": 150.3,
+          "anticipation_pct": 100,
+          "ease": "power4.inOut",
+          "rmse": 0.832,
+          "next": [
+            "power3.inOut 0.852",
+            "power2.inOut 0.88"
+          ]
+        },
+        {
+          "prop": "w",
+          "pulse": true,
+          "from": 282.9,
+          "peak": 338.3,
+          "start_s": 17.033,
+          "duration_s": 1.233,
+          "frames": 37
+        },
+        {
+          "prop": "ink",
+          "from": 26.8,
+          "to": 63.3,
+          "start_s": 17.067,
+          "duration_s": 0.9,
+          "frames": 27,
+          "overshoot_pct": 147.1,
+          "anticipation_pct": 60.2,
+          "ease": "power4.inOut",
+          "rmse": 0.796,
+          "next": [
+            "power3.inOut 0.81",
+            "power2.inOut 0.83"
+          ]
+        },
+        {
+          "prop": "x",
+          "from": 291.3,
+          "to": 302.9,
+          "start_s": 17.167,
+          "duration_s": 0.4,
+          "frames": 12,
+          "overshoot_pct": 19,
+          "anticipation_pct": 31.9,
+          "ease": "power3.inOut",
+          "rmse": 0.341,
+          "next": [
+            "power2.inOut 0.343",
+            "power4.inOut 0.344"
+          ]
+        },
+        {
+          "prop": "y",
+          "from": 503,
+          "to": 487,
+          "start_s": 17.4,
+          "duration_s": 0.7,
+          "frames": 21,
+          "overshoot_pct": 0,
+          "anticipation_pct": 200.6,
+          "ease": "power4.in",
+          "rmse": 1.091,
+          "next": [
+            "power3.in 1.095",
+            "power2.in 1.111"
+          ]
+        }
+      ],
+      "_meta": {
+        "version": "0.10.46",
+        "latestVersion": "0.10.46",
+        "updateAvailable": false,
+        "checkedAt": "2026-12-16T22:01:26.934Z"
+      }
+    }
+  }
+}

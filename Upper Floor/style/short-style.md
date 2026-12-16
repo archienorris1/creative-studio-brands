@@ -53,3 +53,17 @@ Archie for now. Jack joins later.
 - Archie films in a warm room with practical lamps.
 - Proof (client results): at most 1 in 5, assumed until Archie says otherwise.
 - Accent font: Instrument Serif Italic (option B). Ovo stays on the website only.
+
+## Optional review lens: the demo reel shape (Brody's reel shape, added 16 Dec 2026)
+
+Upper Floor own-brand only (not paid, not AB, which keeps its own script method). A lens to review a script or cut that shows something built or a result, never a template to write from. Ideas only, our own words. Problem-led Shorts don't use it. The same shape is the optional "demo Short" in `.claude/skills/content-script/SKILL.md`.
+
+1. The hook is said on frame 1: no lead-in, no logo, no breath first.
+2. Proof is on screen in the first seconds, and the line points at it ("as you can see…").
+3. Name it: the thing gets a short name the viewer can repeat.
+4. The promise: what it does for them, in one line.
+5. The pain it removes, in their words.
+6. 2 to 3 steps, no more.
+7. The comment-keyword CTA (cta-card treatment, keyword from the post).
+8. Exact strings (URLs, prompts, prices, settings) are on screen while the voice says the gist, never read out in full.
+9. About 210 words a minute (3.5 a second, a touch under our usual 4 a second estimate): time the script at that pace.

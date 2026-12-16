@@ -33,7 +33,7 @@
   "dm_sync": {
    "state": "needs",
    "note": "Add the public link to the giveaway",
-   "at": "2026-12-13T11:31:56.743Z"
+   "at": "2026-12-15T10:50:16.765Z"
   }
  },
  {
@@ -61,7 +61,7 @@
   "post_from": null,
   "collaborators": [],
   "auto": true,
-  "state": "scheduled",
+  "state": "posted",
   "prepared": "done",
   "created_at": "2026-12-10T12:19:09.905Z",
   "updated_at": "2026-12-13T11:31:11.345Z",
@@ -72,21 +72,29 @@
   "dm_sync": {
    "state": "live",
    "id": 1,
-   "media": "next",
-   "at": "2026-12-13T11:31:56.743Z"
+   "media": "18032696651871994",
+   "at": "2026-12-15T10:50:16.765Z"
   },
   "posting": null,
-  "posted_to": {},
+  "posted_to": {
+   "instagram": {
+    "ig_media_id": "18032696651871994",
+    "ig_url": "https://www.instagram.com/reel/Dg5eXiCgIcm/",
+    "at": "2026-12-13T18:02:32.662Z"
+   }
+  },
   "post_tries": {},
   "post_errors": {},
   "post_error": null,
-  "posted_at": null,
-  "posted_by": null,
+  "posted_at": "2026-12-15T10:50:16.761Z",
+  "posted_by": "HellaChat",
   "cloud": {
    "state": "ready",
    "sig": "f8a808d2aab7d843",
    "at": "2026-12-13T11:28:22.366Z"
-  }
+  },
+  "ig_media_id": "18032696651871994",
+  "ig_url": "https://www.instagram.com/reel/Dg5eXiCgIcm/"
  },
  {
   "id": "pmxknhbf4r4d1",
@@ -113,15 +121,15 @@
   "post_from": null,
   "collaborators": [],
   "batch": "trials-ab-systems-creative-studio-walkthrough-short",
-  "state": "scheduled",
+  "state": "posted",
   "updated_at": "2026-12-13T11:31:11.716Z",
   "created_at": "2026-12-12T16:49:49.840Z",
   "auto": true,
   "dm_sync": {
-   "state": "draft",
+   "state": "live",
    "id": 2,
-   "media": null,
-   "at": "2026-12-13T11:31:56.927Z"
+   "media": "18039770561665556",
+   "at": "2026-12-15T10:50:16.889Z"
   },
   "post_tries": {},
   "post_errors": {},
@@ -131,7 +139,18 @@
    "state": "ready",
    "sig": "1359b1d0b6800e0c",
    "at": "2026-12-13T11:28:23.673Z"
-  }
+  },
+  "posted_to": {
+   "instagram": {
+    "ig_media_id": "18039770561665556",
+    "ig_url": "https://www.instagram.com/reel/Dg5lJtUhM7n/",
+    "at": "2026-12-13T19:01:32.615Z"
+   }
+  },
+  "ig_media_id": "18039770561665556",
+  "ig_url": "https://www.instagram.com/reel/Dg5lJtUhM7n/",
+  "posted_at": "2026-12-15T10:50:16.762Z",
+  "posted_by": "HellaChat"
  },
  {
   "id": "pmxknhbf4zvg2",
@@ -158,15 +177,15 @@
   "post_from": null,
   "collaborators": [],
   "batch": "trials-ab-systems-creative-studio-walkthrough-short",
-  "state": "scheduled",
+  "state": "posted",
   "updated_at": "2026-12-13T11:31:11.906Z",
   "created_at": "2026-12-12T16:49:49.840Z",
   "auto": true,
   "dm_sync": {
-   "state": "draft",
+   "state": "live",
    "id": 3,
-   "media": null,
-   "at": "2026-12-13T11:31:57.039Z"
+   "media": "18152444524605015",
+   "at": "2026-12-15T10:50:17.320Z"
   },
   "post_tries": {},
   "post_errors": {},
@@ -176,7 +195,18 @@
    "state": "ready",
    "sig": "8bf2fd2e7e799ca8",
    "at": "2026-12-13T11:28:24.737Z"
-  }
+  },
+  "posted_to": {
+   "instagram": {
+    "ig_media_id": "18152444524605015",
+    "ig_url": "https://www.instagram.com/reel/Dg5sA9_u5lt/",
+    "at": "2026-12-13T20:01:32.647Z"
+   }
+  },
+  "ig_media_id": "18152444524605015",
+  "ig_url": "https://www.instagram.com/reel/Dg5sA9_u5lt/",
+  "posted_at": "2026-12-15T10:50:16.763Z",
+  "posted_by": "HellaChat"
  },
  {
   "id": "pmxknhbf53n73",
@@ -203,15 +233,15 @@
   "post_from": null,
   "collaborators": [],
   "batch": "trials-ab-systems-creative-studio-walkthrough-short",
-  "state": "scheduled",
+  "state": "posted",
   "updated_at": "2026-12-13T11:31:12.110Z",
   "created_at": "2026-12-12T16:49:49.840Z",
   "auto": true,
   "dm_sync": {
-   "state": "draft",
+   "state": "live",
    "id": 4,
-   "media": null,
-   "at": "2026-12-13T11:31:57.128Z"
+   "media": "18167844007499645",
+   "at": "2026-12-15T10:50:17.434Z"
   },
   "post_tries": {},
   "post_errors": {},
@@ -221,7 +251,18 @@
    "state": "ready",
    "sig": "eb4b854e8c53bfdb",
    "at": "2026-12-13T11:28:25.726Z"
-  }
+  },
+  "posted_to": {
+   "instagram": {
+    "ig_media_id": "18167844007499645",
+    "ig_url": "https://www.instagram.com/reel/Dg5y438t7Ez/",
+    "at": "2026-12-13T21:01:32.910Z"
+   }
+  },
+  "ig_media_id": "18167844007499645",
+  "ig_url": "https://www.instagram.com/reel/Dg5y438t7Ez/",
+  "posted_at": "2026-12-15T10:50:16.763Z",
+  "posted_by": "HellaChat"
  },
  {
   "id": "pmxknhbf5nvs4",
@@ -248,15 +289,15 @@
   "post_from": null,
   "collaborators": [],
   "batch": "trials-ab-systems-creative-studio-walkthrough-short",
-  "state": "scheduled",
+  "state": "posted",
   "updated_at": "2026-12-13T11:31:12.249Z",
   "created_at": "2026-12-12T16:49:49.840Z",
   "auto": true,
   "dm_sync": {
-   "state": "draft",
+   "state": "live",
    "id": 5,
-   "media": null,
-   "at": "2026-12-13T11:31:57.213Z"
+   "media": "18462950587132350",
+   "at": "2026-12-15T10:50:17.561Z"
   },
   "post_tries": {},
   "post_errors": {},
@@ -266,6 +307,17 @@
    "state": "ready",
    "sig": "e8e4ee8778a80588",
    "at": "2026-12-13T11:28:26.718Z"
-  }
+  },
+  "posted_to": {
+   "instagram": {
+    "ig_media_id": "18462950587132350",
+    "ig_url": "https://www.instagram.com/reel/Dg55v-nqSSg/",
+    "at": "2026-12-13T22:01:32.422Z"
+   }
+  },
+  "ig_media_id": "18462950587132350",
+  "ig_url": "https://www.instagram.com/reel/Dg55v-nqSSg/",
+  "posted_at": "2026-12-15T10:50:16.763Z",
+  "posted_by": "HellaChat"
  }
 ]

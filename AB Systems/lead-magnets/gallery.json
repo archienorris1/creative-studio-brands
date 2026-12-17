@@ -103,5 +103,110 @@
     "better_than": "First AB page to hand over a working Google Sheet (lead log with reply-minute formulas plus a channel summary) and tell them their best channel from their own numbers.",
     "star": false,
     "why": ""
+  },
+  {
+    "keyword": "LEAK",
+    "title": "The leak finder",
+    "type": "Calculator + map",
+    "artifact": "https://claude.ai/artifact/UCrTYUTprWBK2ELjgTqvb3",
+    "source": "LEAK/index.html",
+    "date": "2026-12-17",
+    "score": [
+      5,
+      5,
+      4,
+      5,
+      5,
+      4,
+      5,
+      4
+    ],
+    "better_than": "Live funnel bars name the biggest drop and its first fix as you type.",
+    "star": false,
+    "why": ""
+  },
+  {
+    "keyword": "CALLS",
+    "title": "AI receptionist scorecard",
+    "type": "Scorecard",
+    "artifact": "https://claude.ai/artifact/9eAKXEXeJ7DDyYpiQrmbhP",
+    "source": "CALLS/index.html",
+    "date": "2026-12-17",
+    "score": [
+      5,
+      4,
+      5,
+      4,
+      5,
+      4,
+      5,
+      4
+    ],
+    "better_than": "Gives a straight verdict (get one, fix the after-call first, not yet), not just a checklist.",
+    "star": false,
+    "why": ""
+  },
+  {
+    "keyword": "WRAPPED",
+    "title": "Your 2026 Wrapped builder",
+    "type": "Calculator + shareable card",
+    "artifact": "https://claude.ai/artifact/PNVxhxKm46ZMQiRS3AmUJK",
+    "source": "WRAPPED/index.html",
+    "date": "2026-12-17",
+    "score": [
+      5,
+      5,
+      5,
+      4,
+      5,
+      4,
+      5,
+      5
+    ],
+    "better_than": "Makes a screenshot-ready year card, so the giveaway itself gets shared.",
+    "star": false,
+    "why": ""
+  },
+  {
+    "keyword": "HANDOFF",
+    "title": "Won-job handover sheet",
+    "type": "Builder + checklist",
+    "artifact": "https://claude.ai/artifact/2e74mEgSi9ffpK7wMPejuR",
+    "source": "HANDOFF/index.html",
+    "date": "2026-12-17",
+    "score": [
+      5,
+      4,
+      4,
+      5,
+      5,
+      4,
+      4,
+      4
+    ],
+    "better_than": "Business-type picker changes the fields, then the CRM steps to make it fill itself.",
+    "star": false,
+    "why": ""
+  },
+  {
+    "keyword": "SETTER",
+    "title": "The setter board",
+    "type": "Live board on sample data",
+    "artifact": "https://claude.ai/artifact/8VhEE6Jmd2shc7aGzE1QE4",
+    "source": "SETTER/index.html",
+    "date": "2026-12-17",
+    "score": [
+      5,
+      5,
+      4,
+      5,
+      5,
+      5,
+      5,
+      4
+    ],
+    "better_than": "A working board to click through, plus the real 40% to 85% show-up sequence.",
+    "star": false,
+    "why": ""
   }
 ]

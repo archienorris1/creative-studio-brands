@@ -54,5 +54,40 @@
     "page": "https://claude.ai/artifact/GBozFLyQBMY7ydAx4nUqxp",
     "url": null,
     "dm": "Here's the reply speed and lead score checklist, with the sheet ready to copy: {link}\n\nWhich channel sends you the most enquiries right now?"
+  },
+  {
+    "keyword": "LEAK",
+    "title": "The leak finder",
+    "page": "https://claude.ai/artifact/UCrTYUTprWBK2ELjgTqvb3",
+    "url": null,
+    "dm": "Here's the leak finder. Put in your last ten enquiries and it shows where they drop off and what to fix first. What kind of business is it for?"
+  },
+  {
+    "keyword": "CALLS",
+    "title": "AI receptionist scorecard",
+    "page": "https://claude.ai/artifact/9eAKXEXeJ7DDyYpiQrmbhP",
+    "url": null,
+    "dm": "Here's the scorecard. Eight quick questions and it tells you if an AI receptionist is worth it for you, and what it has to do after the call. Roughly how many calls do you miss in a week?"
+  },
+  {
+    "keyword": "WRAPPED",
+    "title": "Your 2026 Wrapped builder",
+    "page": "https://claude.ai/artifact/PNVxhxKm46ZMQiRS3AmUJK",
+    "url": null,
+    "dm": "Here's your Wrapped builder. Five numbers, and it makes your year card and shows where most enquiries dropped off. What was your best month this year?"
+  },
+  {
+    "keyword": "HANDOFF",
+    "title": "Won-job handover sheet",
+    "page": "https://claude.ai/artifact/2e74mEgSi9ffpK7wMPejuR",
+    "url": null,
+    "dm": "Here's the handover sheet. Pick your business type and it gives you the fields your team needs before day one. Who does the handover in your business right now?"
+  },
+  {
+    "keyword": "SETTER",
+    "title": "The setter board",
+    "page": "https://claude.ai/artifact/8VhEE6Jmd2shc7aGzE1QE4",
+    "url": null,
+    "dm": "Here's the setter board from the video. It runs on sample data so you can see how it works, then swap in yours. How many leads a week does your team handle?"
   }
 ]

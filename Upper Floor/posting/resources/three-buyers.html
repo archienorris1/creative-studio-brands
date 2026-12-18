@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Find your 3 buyers</title>
+<style>
+  @font-face {
+    font-family: "Inter Tight";
+    src: local("Inter Tight");
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #0E0E0E;
+    color: #EDEEEE;
+    font-family: "Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    padding: 0 0 48px;
+    line-height: 1.5;
+  }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 0 20px; }
+  .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 20px;
+    border-bottom: 1px solid rgba(237,238,238,0.1);
+    margin-bottom: 28px;
+  }
+  .mark {
+    font-weight: 900;
+    letter-spacing: -0.04em;
+    font-size: 15px;
+    text-transform: lowercase;
+  }
+  .mark .slant { display: inline-block; transform: skewX(-12deg); color: #EA340E; }
+  .pill {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    background: rgba(234,52,14,0.14);
+    color: #EA340E;
+    border-radius: 999px;
+    padding: 5px 12px;
+  }
+  h1 {
+    font-size: 28px;
+    font-weight: 900;
+    letter-spacing: -0.045em;
+    line-height: 1.15;
+    margin: 0 0 10px;
+    text-transform: lowercase;
+  }
+  h1 .slant { display: inline-block; transform: skewX(-12deg); color: #EA340E; }
+  .sub {
+    color: #B9B7AF;
+    font-size: 15px;
+    margin: 0 0 28px;
+  }
+  .tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    color: #8E8B82;
+    background: rgba(237,238,238,0.06);
+    border-radius: 8px;
+    padding: 3px 8px;
+    margin-bottom: 20px;
+  }
+  .card {
+    background: rgba(237,238,238,0.04);
+    border: 1px solid rgba(237,238,238,0.12);
+    border-radius: 16px;
+    padding: 18px 18px 16px;
+    margin-bottom: 14px;
+  }
+  .card .num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 8px;
+    background: #EA340E;
+    color: #0E0E0E;
+    font-weight: 900;
+    font-size: 13px;
+    margin-bottom: 10px;
+  }
+  .card label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    color: #8E8B82;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    margin: 12px 0 6px;
+  }
+  .card label:first-of-type { margin-top: 2px; }
+  .card input, .card textarea {
+    width: 100%;
+    background: #0E0E0E;
+    border: 1px solid rgba(237,238,238,0.18);
+    border-radius: 10px;
+    color: #EDEEEE;
+    font-family: inherit;
+    font-size: 14px;
+    padding: 10px 12px;
+    resize: vertical;
+  }
+  .card textarea { min-height: 54px; }
+  .rule {
+    background: rgba(234,52,14,0.1);
+    border: 1px dashed rgba(234,52,14,0.4);
+    border-radius: 16px;
+    padding: 16px 18px;
+    margin: 22px 0;
+    font-size: 15px;
+  }
+  .rule strong { color: #EA340E; }
+  .save {
+    width: 100%;
+    background: #EA340E;
+    color: #0E0E0E;
+    border: none;
+    border-radius: 12px;
+    padding: 14px;
+    font-family: inherit;
+    font-weight: 900;
+    font-size: 14px;
+    letter-spacing: -0.02em;
+    text-transform: lowercase;
+    cursor: pointer;
+    margin-top: 6px;
+  }
+  .saved-msg {
+    text-align: center;
+    font-size: 13px;
+    color: #8E8B82;
+    margin-top: 10px;
+    height: 16px;
+  }
+  footer {
+    margin-top: 40px;
+    text-align: center;
+    font-size: 13px;
+    color: #8E8B82;
+  }
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="mark">u<span class="slant">pper</span> floor</div>
+  <div class="pill">BRAND</div>
+</div>
+
+<div class="wrap">
+  <h1>find your <span class="slant">three</span> buyers</h1>
+  <p class="sub">One product. Three different people buy it for three different reasons. Write the ad each of them actually wants.</p>
+  <span class="tag">Example filled in. Type over it.</span>
+
+  <div class="card">
+    <span class="num">1</span>
+    <div style="font-weight:800;font-size:16px;">The gift buyer</div>
+    <label for="b1-who">Who they're buying it for</label>
+    <input id="b1-who" type="text" value="His girlfriend, for period pain">
+    <label for="b1-reason">What they're actually worried about</label>
+    <textarea id="b1-reason">Not the pain itself, just what to get her.</textarea>
+    <label for="b1-open">The line that opens the ad</label>
+    <input id="b1-open" type="text" value="Before her next one.">
+    <label for="b1-close">The line that closes it</label>
+    <input id="b1-close" type="text" value="Every month, not once.">
+  </div>
+
+  <div class="card">
+    <span class="num">2</span>
+    <div style="font-weight:800;font-size:16px;">The for-themselves buyer</div>
+    <label for="b2-who">Who they are</label>
+    <input id="b2-who" type="text" value="The student who can't miss another lecture">
+    <label for="b2-reason">The moment they're in</label>
+    <textarea id="b2-reason">Hoodie, kitchen, lecture hall. No cord, nobody can tell.</textarea>
+    <label for="b2-open">The line that opens the ad</label>
+    <input id="b2-open" type="text" value="Another lecture, same problem.">
+    <label for="b2-close">The line that closes it</label>
+    <input id="b2-close" type="text" value="No cord. Nobody can tell.">
+  </div>
+
+  <div class="card">
+    <span class="num">3</span>
+    <div style="font-weight:800;font-size:16px;">The occasion buyer</div>
+    <label for="b3-who">What's coming up for them</label>
+    <input id="b3-who" type="text" value="Going home for Christmas">
+    <label for="b3-reason">What went wrong last time</label>
+    <textarea id="b3-reason">Spent half of it on the sofa. This year it's packed first.</textarea>
+    <label for="b3-open">The line that opens the ad</label>
+    <input id="b3-open" type="text" value="Last year she spent half of it on the sofa.">
+    <label for="b3-close">The line that closes it</label>
+    <input id="b3-close" type="text" value="This year it's packed first.">
+  </div>
+
+  <div class="rule">
+    <strong>One ad for everyone</strong> is an ad for no one. Same product, three ads, three buyers.
+  </div>
+
+  <button class="save" onclick="saveIt()">save my 3 buyers</button>
+  <div class="saved-msg" id="saved-msg"></div>
+
+  <footer>Upper Floor</footer>
+</div>
+
+<script>
+  var ids = ['b1-who','b1-reason','b1-open','b1-close','b2-who','b2-reason','b2-open','b2-close','b3-who','b3-reason','b3-open','b3-close'];
+  var KEY = 'uf-three-buyers';
+  function load() {
+    try {
+      var saved = JSON.parse(localStorage.getItem(KEY) || '{}');
+      ids.forEach(function(id) {
+        if (saved[id] !== undefined) document.getElementById(id).value = saved[id];
+      });
+    } catch (e) {}
+  }
+  function saveIt() {
+    var data = {};
+    ids.forEach(function(id) { data[id] = document.getElementById(id).value; });
+    try { localStorage.setItem(KEY, JSON.stringify(data)); } catch (e) {}
+    var msg = document.getElementById('saved-msg');
+    msg.textContent = 'Saved on this phone.';
+    setTimeout(function() { msg.textContent = ''; }, 2500);
+  }
+  load();
+</script>
+</body>
+</html>

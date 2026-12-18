@@ -1,0 +1,27 @@
+{
+ "brand": "Upper Floor",
+ "updated": "2026-12-18",
+ "videos": [
+  {
+   "project": "upper-floor-w1-three-buyers",
+   "state": "done",
+   "notes": 0,
+   "rounds": 0,
+   "done_at": "2026-12-18"
+  },
+  {
+   "project": "upper-floor-t1-39-ads",
+   "state": "done",
+   "notes": 1,
+   "rounds": 1,
+   "done_at": "2026-12-18"
+  },
+  {
+   "project": "upper-floor-f1-349-days",
+   "state": "done",
+   "notes": 2,
+   "rounds": 1,
+   "done_at": "2026-12-18"
+  }
+ ]
+}

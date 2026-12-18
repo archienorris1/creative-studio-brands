@@ -39,6 +39,7 @@ Keep the pace and layout. Keep AB Systems' own look.
 - **Logo:** AB monogram (`logo-ab-joinery.png`) only on the title and end card, never as a watermark.
 - **CTA:** spoken CTA from the script method, with an end card. Comment-a-keyword only if Archie wants it.
 - **Sound:** Epidemic soft whooshes and clicks, studio limits (3 a minute, 4 s apart). Music bed quiet under the voice.
+- **Music:** modern and trendy, never corporate (Archie, 18 Dec 2026): lo-fi or chill hip hop, funk or electronic beats, instrumental only, entering on the beat. Current AB set in `music/`: Arrows (Mar Vei), Mango Fizz (Jobii), Iced Chai (baegel), Don't Funk with Me (Daniel Fridell). `music/RETIRED.txt` lists the corporate tracks never to use again.
 
 ## Who's on camera
 

@@ -1,6 +1,7 @@
 # AB Systems caption terms: written exactly as they should appear in captions.
 # Sent to whisper as its prompt, and close misspellings are corrected after transcription (tools/caption_text.py).
 # From the brief (2026-12-01) plus the tools named in AB scripts, ideas and projects.
+# "Term <- heard, heard2 near w1 w2": a term whisper keeps hearing as a real word (18 Dec 2026)
 AB Systems
 Supabase
 Vercel
@@ -18,3 +19,13 @@ Framer
 Figma
 ChatGPT
 Claude
+Wrapped <- rapt, wrapt, rap near your business year posting
+head setter
+setter
+setters
+closers <- clothes, closes near setters setter sales
+HANDOFF <- hand-off, handoff near comment
+handover
+lead gen
+show rate
+enquiries

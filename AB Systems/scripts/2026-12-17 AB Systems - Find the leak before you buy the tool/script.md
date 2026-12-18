@@ -1,6 +1,6 @@
 # AB Systems - Find the leak before you buy the tool: script
 
-Status: draft for Archie's approval · Short · 2026-12-17
+Status: approved (Archie, 17 Dec 2026: "yep they are good") · Short · 2026-12-17
 Where it posts: AB Systems only (@absystems.io). Blueprint check: shows the outcome, names blurred.
 Picked hook: 1 (all 5 in brief.md). On camera: Archie.
 
@@ -8,14 +8,14 @@ Picked hook: 1 (all 5 in brief.md). On camera: Archie.
 
 ## Script
 
-**Hook:** Before you buy another AI tool, answer one question.
+**Hook:** Before you spend another penny on an AI tool, there's one question you need to answer first.
 
-**Context:** Where does an enquiry go quiet in your business? Not in theory. Take your last ten. How many got a reply the same day? How many got a quote? How many got chased after the quote?
+**Context:** Take your last ten enquiries. How many got a reply the same day, how many got a quote, and how many did you chase once that quote went out?
 
-**Why it matters:** Almost half of UK small businesses use AI now. Only about one in five feel confident with it. So most are buying tools before they know what's broken. A chatbot won't help if the leak is the quote nobody chased.
+**Why it matters:** Almost half of UK small businesses use AI now, but only about one in five feel confident with it, so most are buying tools before they know what's broken. And a chatbot won't fix a quote nobody chased.
 
-**Mini hook:** The fix is usually one boring step, not a new app.
+**Mini hook:** Nine times out of ten, the fix is one boring step rather than another app.
 
-**CTA:** Comment LEAK and I'll send you the leak finder. Two minutes, and it tells you what to fix first.
+**CTA:** Comment LEAK and I'll send you the leak finder, and in two minutes it'll show you what to fix first.
 
 CTA keyword: LEAK

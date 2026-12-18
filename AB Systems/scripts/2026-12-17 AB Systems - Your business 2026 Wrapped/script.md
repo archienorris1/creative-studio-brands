@@ -1,6 +1,6 @@
 # AB Systems - Your business's 2026 Wrapped: script
 
-Status: draft for Archie's approval · Short · 2026-12-17
+Status: approved (Archie, 17 Dec 2026: "yep they are good") · Short · 2026-12-17
 Where it posts: AB Systems only (@absystems.io). Blueprint check: shows the outcome, names blurred.
 Picked hook: 1 (all 5 in brief.md). On camera: Archie.
 
@@ -8,14 +8,14 @@ Picked hook: 1 (all 5 in brief.md). On camera: Archie.
 
 ## Script
 
-**Hook:** Everyone's posting their Wrapped. Here's the one that actually matters.
+**Hook:** Everyone's posting their Wrapped right now, but honestly, the one that matters is your business's.
 
-**Context:** Your business had a year too. Five numbers. Enquiries in. Replied to the same day. Quoted. Won. And where the winners came from. Could you pull those up in under a minute?
+**Context:** Your business had a year too, and it comes down to five numbers: enquiries in, replied to the same day, quoted, won, and where those wins came from. Could you pull those up in under a minute?
 
-**Why it matters:** If you can't see them, you can't fix them. The gap between replied and won is where next year's growth sits. And knowing where your winners came from tells you where to spend in January.
+**Why it matters:** Because the gap between replying and winning is where next year's growth is sitting, and knowing where your best customers came from tells you where to spend in January.
 
-**Mini hook:** You don't need software for this. A spreadsheet will do.
+**Mini hook:** And you don't need fancy software for this, a spreadsheet is fine.
 
-**CTA:** Comment WRAPPED and I'll send you the builder. Put in your five numbers and it makes your year card.
+**CTA:** Comment WRAPPED and I'll send you the builder. Pop your five numbers in and it'll make your year card.
 
 CTA keyword: WRAPPED

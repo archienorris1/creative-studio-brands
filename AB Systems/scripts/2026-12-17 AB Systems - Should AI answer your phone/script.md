@@ -1,6 +1,6 @@
 # AB Systems - BT will answer your phone with AI. Should you let it?: script
 
-Status: draft for Archie's approval · Short · 2026-12-17
+Status: approved (Archie, 17 Dec 2026: "yep they are good") · Short · 2026-12-17
 Where it posts: AB Systems only (@absystems.io). Blueprint check: shows the outcome, names blurred.
 Picked hook: 1 (all 5 in brief.md). On camera: Archie.
 
@@ -8,14 +8,14 @@ Picked hook: 1 (all 5 in brief.md). On camera: Archie.
 
 ## Script
 
-**Hook:** BT now sells an AI receptionist. Here's when it's a bad idea.
+**Hook:** BT are now selling an AI receptionist to small businesses, and for a lot of you it's going to be a bad idea.
 
-**Context:** BT launched an AI receptionist for small businesses in October. It answers around the clock and books appointments into your calendar. For a lot of firms, that's a real step up from voicemail.
+**Context:** It answers your calls around the clock and books people into your calendar, and for loads of businesses that's a big step up from voicemail.
 
-**Why it matters:** But answering is the easy bit. Jobs die after the call. If the booking lands in a calendar nobody checks, or the quote still takes three days, you've just found a faster way to lose the job. So ask one thing first: what happens in the ten minutes after the call?
+**Why it matters:** But jobs don't die on the phone, they die after it. If that booking lands in a calendar nobody checks, or your quote still takes three days, you've just found a faster way to lose the job. So ask yourself what happens in the ten minutes after the call.
 
-**Mini hook:** If you can't answer that, fix it before you buy anything.
+**Mini hook:** If you can't answer that, that's the thing to fix first.
 
-**CTA:** Comment CALLS and I'll send you the scorecard. It tells you if you need one, and what it has to do after the call.
+**CTA:** Comment CALLS and I'll send you the scorecard, which tells you whether you need one and what it has to do after the call.
 
 CTA keyword: CALLS

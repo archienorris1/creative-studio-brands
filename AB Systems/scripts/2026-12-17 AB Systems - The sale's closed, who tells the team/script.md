@@ -1,6 +1,6 @@
 # AB Systems - The sale's closed. Now who tells the team?: script
 
-Status: draft for Archie's approval · Short · 2026-12-17
+Status: approved (Archie, 17 Dec 2026: "yep they are good") · Short · 2026-12-17
 Where it posts: AB Systems only (@absystems.io). Blueprint check: shows the outcome, names blurred.
 Picked hook: 1 (all 5 in brief.md). On camera: Archie.
 
@@ -8,14 +8,14 @@ Picked hook: 1 (all 5 in brief.md). On camera: Archie.
 
 ## Script
 
-**Hook:** Most jobs don't go wrong in the sale. They go wrong the hour after.
+**Hook:** Most jobs don't go wrong in the sale, they go wrong in the hour after it closes.
 
-**Context:** The deal's closed and sales is happy. Then whoever does the work gets a forwarded email, half the details, and has to ring the client to ask what they already said.
+**Context:** The deal's done, sales are buzzing, and then whoever's doing the work gets a forwarded email with half the details, so they end up ringing the client to ask things they've already said.
 
-**Why it matters:** That first week is when a client decides if they chose right. Every repeated question costs a bit of trust. I've sat on both sides, selling and delivering, and it's the same gap every time: nobody owns the handover.
+**Why it matters:** That first week is when a client decides if they picked the right people, and every question they answer twice chips away at that. I've been on both sides, selling and delivering, and it's always the same gap: nobody owns the handover.
 
-**Mini hook:** The fix is one sheet, filled in before day one.
+**Mini hook:** The fix is honestly just one sheet, filled in before day one.
 
-**CTA:** Comment HANDOFF and I'll send you the handover sheet. Everything your team needs before day one.
+**CTA:** Comment HANDOFF and I'll send you the handover sheet, with everything your team needs before they start.
 
 CTA keyword: HANDOFF

@@ -4,7 +4,7 @@
 **Take from it:** captions + zooms+swaps
 **Format:** series
 **Day:** Editing style (base)
-**In one sentence:** Kinetic type series format, about 19 soft picture changes per 10 s. Copy the punch-in and swap rhythm (rule UF2).
+**In one sentence:** Kinetic type series format with a picture change roughly every half second. Copy the punch-in and swap rhythm (rule UF2).
 
 **Measured (archive ref-06):** 3.17 full-frame cuts per 10 s, longest hold 12.1 s.
 

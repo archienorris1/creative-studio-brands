@@ -1,6 +1,6 @@
 # AB Systems - Your business's 2026 Wrapped
 
-Status: draft for Archie's approval · Short · 30 s · 2026-12-17
+Status: approved (Archie, 17 Dec 2026: "yep they are good") · Short · 40 to 45 s · 2026-12-17
 Built from: Archie's ask 17 Dec 2026 (5 new AB videos from competitor trends). Board: AB filming boards 17 Dec artifact.
 
 ## Where it posts
@@ -25,11 +25,11 @@ Gate: follow-gated DM (no email). Page built with content-lead-magnet once the s
 
 ## 5 hooks
 
-1. Everyone's posting their Wrapped. Here's the one that actually matters.  ← film first
-2. Your business's 2026 Wrapped. Five numbers.
-3. Before you plan 2027, pull these five numbers.
-4. Your top song doesn't matter. Your top lead source does.
-5. Five numbers that tell you what to fix in January.
+1. Everyone's posting their Wrapped right now, but honestly, the one that matters is your business's.  ← film first
+2. If your business had a Wrapped this year, it would only need five numbers.
+3. Before you start planning 2027, there are five numbers you need to pull up.
+4. Your top song of the year doesn't really matter, but your top lead source definitely does.
+5. There are five numbers that'll tell you exactly what to fix in January.
 
 ## Beat board (talk to it, don't read it)
 

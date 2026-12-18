@@ -1,6 +1,6 @@
 # AB Systems - The sale's closed. Now who tells the team?
 
-Status: draft for Archie's approval · Short · 30 to 35 s · 2026-12-17
+Status: approved (Archie, 17 Dec 2026: "yep they are good") · Short · 45 to 50 s · 2026-12-17
 Built from: Archie's ask 17 Dec 2026 (5 new AB videos from competitor trends). Board: AB filming boards 17 Dec artifact.
 
 ## Where it posts
@@ -25,11 +25,11 @@ Gate: follow-gated DM (no email). Page built with content-lead-magnet once the s
 
 ## 5 hooks
 
-1. Most jobs don't go wrong in the sale. They go wrong the hour after.  ← film first
-2. Your client told sales everything. Why is your team asking again?
-3. The most expensive email in your business: 'see below, new client'.
-4. The deal's closed. Now who tells the team?
-5. If your team rings new clients to ask what they already said, watch this.
+1. Most jobs don't go wrong in the sale, they go wrong in the hour after it closes.  ← film first
+2. Your client already told sales everything, so why is your team ringing them up to ask again?
+3. The most expensive email in your business is probably the one that just says 'see below, new client'.
+4. So the deal's closed and everyone's happy, but who's actually telling the team?
+5. If your team ever has to ring a new client to ask something they've already told you, watch this.
 
 ## Beat board (talk to it, don't read it)
 

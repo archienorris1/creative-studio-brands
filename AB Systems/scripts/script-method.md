@@ -24,7 +24,7 @@ Repeat context, why it matters and mini hook for each step of the build. Long-fo
 
 ## Voice
 
-Plain English a 14-year-old could follow. Mostly short sentences, the odd longer one for rhythm. Active voice. Specific numbers over adjectives. Contrarian about methods, never about people or competitors. Calm and confident, never confessional, ranty or hype.
+Plain English a 14-year-old could follow, said the way Archie actually talks: full, joined-up sentences (mostly 8 to 20 words) with contractions, linked by so, because, and, but. At most one short punchy line per script, never a run of 2 to 3 word sentences, which sound fake on camera and cut badly (Archie, 18 Dec 2026). Active voice. Specific numbers over adjectives. Contrarian about methods, never about people or competitors. Calm and confident, never confessional, ranty or hype.
 
 ## Hooks
 

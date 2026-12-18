@@ -1,6 +1,6 @@
 # AB Systems - Find the leak before you buy the tool
 
-Status: draft for Archie's approval · Short · 30 to 35 s · 2026-12-17
+Status: approved (Archie, 17 Dec 2026: "yep they are good") · Short · 40 to 45 s · 2026-12-17
 Built from: Archie's ask 17 Dec 2026 (5 new AB videos from competitor trends). Board: AB filming boards 17 Dec artifact.
 
 ## Where it posts
@@ -25,11 +25,11 @@ Gate: follow-gated DM (no email). Page built with content-lead-magnet once the s
 
 ## 5 hooks
 
-1. Before you buy another AI tool, answer one question.  ← film first
-2. You don't have an AI problem. You have a leak.
-3. Pull up your last ten enquiries. How many did you win?
-4. A chatbot won't save the quote you never chased.
-5. The cheapest system in your business is a list of where jobs die.
+1. Before you spend another penny on an AI tool, there's one question you need to answer first.  ← film first
+2. Most businesses I talk to don't actually have an AI problem, they've just got a leak somewhere.
+3. Pull up the last ten enquiries you had and tell me honestly how many of them you actually won.
+4. A chatbot isn't going to save the quote you sent three weeks ago and never chased.
+5. The most useful system in your business is just knowing where your jobs are dying.
 
 ## Beat board (talk to it, don't read it)
 

@@ -1,6 +1,6 @@
 # AB Systems - BT will answer your phone with AI. Should you let it?
 
-Status: draft for Archie's approval · Short · 30 to 35 s · 2026-12-17
+Status: approved (Archie, 17 Dec 2026: "yep they are good") · Short · 45 to 50 s · 2026-12-17
 Built from: Archie's ask 17 Dec 2026 (5 new AB videos from competitor trends). Board: AB filming boards 17 Dec artifact.
 
 ## Where it posts
@@ -25,11 +25,11 @@ Gate: follow-gated DM (no email). Page built with content-lead-magnet once the s
 
 ## 5 hooks
 
-1. BT now sells an AI receptionist. Here's when it's a bad idea.  ← film first
-2. Should you let AI answer your phone? One question decides it.
-3. An AI receptionist won't fix a slow quote.
-4. Answering the phone was never the hard part.
-5. What happens to the job after your phone gets answered?
+1. BT are now selling an AI receptionist to small businesses, and for a lot of you it's going to be a bad idea.  ← film first
+2. Should you let AI answer your phone? Honestly, it all comes down to one question.
+3. An AI receptionist is great, but it's not going to fix a quote that takes you three days to send.
+4. Answering the phone was never really the hard part, it's what happens after the call that matters.
+5. Your phone gets answered, brilliant, but then what actually happens to the job?
 
 ## Beat board (talk to it, don't read it)
 

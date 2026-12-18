@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Upper Floor: filming board</title>
+<meta name="claude:search" content="A filming board for three short Instagram videos for a creative agency's own channel: a system video, a three-buyer ad breakdown and an ad teardown. Each has stills, five hooks, a timed script, what to record and trial-reel dates. Orange, black and off-white bands with heavy lowercase type.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--or:#EA340E;--ink:#0E0E0E;--off:#EDEEEE;--bg:light-dark(#EDEEEE,#0E0E0E);--fg:light-dark(#0E0E0E,#EDEEEE);--card:light-dark(#fff,#1a1a1a);--mute:light-dark(#5e5c57,#a8a59d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.5 'Inter Tight',system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{margin:0;font-weight:900;letter-spacing:-.05em;line-height:.9}
+.sl{display:inline-block;transform:skewX(-12deg)}
+header{background:var(--or);color:var(--ink);padding:28px 0 56px}
+.mark{font-weight:800;font-size:18px;letter-spacing:-.03em;margin-bottom:48px}
+h1{font-size:clamp(48px,8vw,112px)}
+.lead{font-size:clamp(18px,1.6vw,22px);font-weight:500;max-width:640px;margin:24px 0 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:40px}
+.stat{background:var(--ink);color:var(--off);border-radius:22px;padding:20px 22px}
+.stat b{display:block;font-size:46px;font-weight:900;letter-spacing:-.05em;line-height:1;color:#fff}
+.stat b i{font-style:normal;color:var(--or)}
+.stat span{font-size:15px;color:#d6d3c9}
+.stat small{display:block;font-size:13px;color:#8e8b82;margin-top:4px}
+section{padding:64px 0}
+.day{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.day h2{font-size:clamp(40px,6vw,80px)}
+.day p{margin:0;color:var(--mute);max-width:460px;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:16px}
+.c{background:var(--card);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;border:3px solid transparent}
+.c.pick{border-color:var(--or)}
+.pic{background:var(--ink);aspect-ratio:16/9;position:relative;display:grid;place-items:center}
+.pic svg{width:80%;height:80%}
+.code{position:absolute;top:14px;left:14px;background:var(--or);color:var(--ink);border-radius:999px;padding:4px 12px;font-weight:900;font-size:17px;letter-spacing:-.03em}
+.star{position:absolute;top:14px;right:14px;background:#fff;color:var(--ink);border-radius:999px;padding:5px 12px;font-weight:800;font-size:13px}
+.b{padding:20px 22px 22px;display:flex;flex-direction:column;gap:12px;flex:1}
+.cover{font-size:clamp(28px,3vw,36px);font-weight:900;letter-spacing:-.05em;line-height:.95}
+.why{margin:0;font-size:16px}
+.row{display:flex;gap:10px;align-items:flex-start;font-size:15px;color:var(--mute)}
+.row b{flex:none;width:72px;color:var(--fg);font-weight:700}
+.row a{color:var(--or);font-weight:700}
+.need{margin-top:auto;background:light-dark(#f6f5f1,#232323);border-radius:14px;padding:10px 14px;font-size:15px}
+.need b{color:var(--or)}
+.dark{background:var(--ink);color:var(--off)}
+.dark .day p{color:#a8a59d}
+.dark .c{background:#1a1a1a;color:var(--off)}
+.dark .pic{background:var(--or)}
+.dark .row{color:#a8a59d}.dark .row b{color:#fff}.dark .need{background:#232323}
+.cta{background:var(--or);color:var(--ink);padding:56px 0}
+.cta h2{font-size:clamp(36px,5vw,64px)}
+.cta p{font-weight:500;max-width:640px;margin:16px 0 0}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:28px}
+.how div{background:var(--ink);color:var(--off);border-radius:18px;padding:16px 18px;font-size:15px}
+.how b{display:block;color:var(--or);font-size:20px;font-weight:900;letter-spacing:-.03em}
+footer{padding:32px 0 48px;color:var(--mute);font-size:14px}
+footer a{color:var(--or)}
+
+.vid{padding:64px 0}
+.top{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.top h2{font-size:clamp(44px,7vw,96px)}
+.kick{font-weight:800;font-size:15px;letter-spacing:.02em;text-transform:lowercase;margin-bottom:12px;color:var(--or)}
+.dark .kick,.orb .kick{color:inherit;opacity:.75}
+.dates{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border-radius:999px;padding:8px 14px;font-weight:800;font-size:15px;background:var(--ink);color:var(--off)}
+.chip.o{background:var(--or);color:var(--ink)}
+.dark .chip{background:var(--off);color:var(--ink)}
+.orb{background:var(--or);color:var(--ink)}
+.orb .chip{background:var(--ink);color:var(--off)}.orb .chip.o{background:#fff;color:var(--ink)}
+.point{font-size:clamp(19px,1.8vw,24px);font-weight:600;max-width:820px;margin:22px 0 28px;letter-spacing:-.01em}
+.stills{display:flex;gap:12px;overflow-x:auto;padding-bottom:6px;margin-bottom:28px}
+.still{flex:none;width:150px}
+.still img{width:150px;height:267px;object-fit:cover;border-radius:16px;display:block;background:#222}
+.still span{display:block;font-size:13px;font-weight:700;margin-top:6px;line-height:1.25}
+.still small{display:block;font-weight:500;opacity:.7}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:16px}
+.box{background:var(--card);border-radius:22px;padding:20px 22px}
+.dark .box{background:#1a1a1a}.orb .box{background:#fff;color:var(--ink)}
+.box h3{font-size:28px;margin-bottom:14px}
+ol.hooks{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+ol.hooks li{font-weight:800;font-size:19px;letter-spacing:-.02em;line-height:1.2;padding:10px 12px;border-radius:12px;background:light-dark(#f2f1ec,#232323);display:flex;gap:10px}
+.orb ol.hooks li{background:#f2f1ec}
+ol.hooks li i{font-style:normal;color:var(--or);flex:none;width:18px}
+ol.hooks li.lead{background:var(--or);color:var(--ink)}ol.hooks li.lead i{color:var(--ink)}
+.orb ol.hooks li.lead{background:var(--ink);color:var(--off)}.orb ol.hooks li.lead i{color:var(--or)}
+.beats{display:grid;gap:6px}
+.beat{display:grid;grid-template-columns:44px 1fr;gap:10px;font-size:15px;line-height:1.35}
+.beat b{font-weight:900;color:var(--or)}
+.orb .beat b{color:var(--or)}
+.beat em{font-style:normal;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;opacity:.6;display:block}
+.ask{margin-top:16px;display:grid;gap:8px}
+.ask div{border-radius:14px;padding:12px 14px;font-size:15px;background:light-dark(#f6f5f1,#232323)}
+.orb .ask div{background:#f6f5f1}
+.ask div b{display:block;font-weight:900;font-size:16px}
+.ask .you{border:2px solid var(--or)}
+.flag{margin-top:12px;font-size:14px;font-weight:600;border-left:4px solid var(--or);padding:4px 0 4px 12px}
+details{margin-top:16px}summary{cursor:pointer;font-weight:800}
+.wk{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:36px}
+.wk div{background:var(--ink);color:var(--off);border-radius:16px;padding:12px;min-height:92px;font-size:13px;line-height:1.3}
+.wk div b{display:block;font-size:18px;font-weight:900;letter-spacing:-.03em;margin-bottom:6px}
+.wk .t{background:#fff;color:var(--ink)}.wk .g{background:var(--ink);color:#fff;outline:3px solid #fff}
+.wk span{display:block;font-weight:700}
+.dark ol.hooks li,.dark .ask div{background:#262626;color:var(--off)}.dark ol.hooks li.lead{background:var(--or);color:var(--ink)}
+@media(max-width:700px){.wk{grid-template-columns:repeat(4,1fr)}}
+</style>
+
+</head><body>
+<header><div class="w">
+<div class="mark"><span class="sl">upper</span> floor</div>
+<h1>ready to <span class="sl">film.</span></h1>
+<p class="lead">Three videos, you on camera. Film each body once, then its five hooks as separate openings. Every one ends on "Comment BRAND and we'll make free ads for yours."</p>
+<div class="stats">
+<div class="stat"><b>3</b><span>videos: T1, W1, F1</span><small>about 40 s each</small></div>
+<div class="stat"><b>15</b><span>hooks to film</span><small>5 per video, one trial round each</small></div>
+<div class="stat"><b>3</b><span>things only you can give</span><small>2 screen recordings, 1 client OK</small></div>
+</div>
+<div class="wk">
+<div class="t"><b>sun 20</b><span>T1 trials</span>5 hooks, 18:00 to 22:00</div>
+<div class="t"><b>mon 21</b><span>W1 trials</span>5 hooks, 18:00 to 22:00</div>
+<div class="g"><b>tue 22</b><span>T1 on grid</span>share the winner</div>
+<div class="t"><b>wed 23</b><span>W1 on grid</span>+ F1 trials 18:00</div>
+<div><b>thu 24</b>&nbsp;</div>
+<div class="g"><b>fri 25</b><span>F1 on grid</span>christmas day</div>
+<div><b>sat 26</b>option: F1 grid here, trials thu 24</div>
+</div>
+</div></header>
+<section class="vid "><div class="w">
+<div class="top"><div><div class="kick">tuesday · system</div><h2>39 <span class="sl">ads.</span> one product.</h2></div><div class="dates"><span class="chip ">trials sun 20</span><span class="chip o">grid tue 22</span></div></div>
+<p class="point">Making a lot of ads only helps if none of them look cheap. Every Aurora ad started with one buyer and passed a check before the client saw it.</p>
+<div class="stills"><div class="still"><img src="img/t1-dog.jpg" alt="Atlas ad: dog"><span>the dog owner<small>V74</small></span></div><div class="still"><img src="img/t1-grand.jpg" alt="Atlas ad: grandkids"><span>the grandparents<small>V79</small></span></div><div class="still"><img src="img/t1-date.jpg" alt="Atlas ad: date night"><span>date night<small>V77</small></span></div><div class="still"><img src="img/t1-planet.jpg" alt="Atlas ad: planetarium"><span>the kid<small>V75</small></span></div></div>
+<div class="cols">
+<div class="box"><h3>5 hooks</h3><ol class="hooks"><li class="lead"><i>1</i>39 ads. one product. one drop.</li><li class=""><i>2</i>this is what 70 ad files for one product looks like.</li><li class=""><i>3</i>how many new ads did you get this month?</li><li class=""><i>4</i>we made 39 ads for one projector. none look the same.</li><li class=""><i>5</i>making a lot of ads is easy. making them not look cheap isn&#x27;t.</li></ol><p class="flag">Film the body once, then each hook as its own opening. Lead with 1.</p></div>
+<div class="box"><h3>the script</h3><div class="beats"><div class="beat"><b>0s</b><div><em>folder grid, counter 0 to 70</em>39 ads. One product. One drop.</div></div><div class="beat"><b>3s</b><div><em>V74 dog, full screen</em>This is Aurora&#x27;s Atlas projector. On Wednesday we sent them 15 videos and 24 statics.</div></div><div class="beat"><b>7s</b><div><em>counter</em>UK and US versions. 70 files.</div></div><div class="beat"><b>10s</b><div><em>you, white set</em>Making a lot of ads is the easy bit. The hard bit is none of them looking cheap.</div></div><div class="beat"><b>14s</b><div><em>the Atlas brief</em>So every ad starts with one buyer.</div></div><div class="beat"><b>17s</b><div><em>4 ads, one a second</em>A dog owner. The grandparents. Date night. The kid who wants a planetarium.</div></div><div class="beat"><b>22s</b><div><em>a cut stopped by the check</em>Then every cut goes through a check before the client sees it. Wrong offer, wrong size, caption in the wrong place: it doesn&#x27;t leave.</div></div><div class="beat"><b>30s</b><div><em>you</em>More angles, faster, and every one looks made for that person. That&#x27;s how you find the next winner.</div></div><div class="beat"><b>35s</b><div><em>end card</em>Comment BRAND and we&#x27;ll make free ads for yours.</div></div></div><div class="ask"><div><b>I'll grab</b>The four Atlas ads, the folder grid and the counter, Aurora logo.</div><div class="you"><b>Need from you</b>10 s screen recording of the Atlas brief showing the buyer names (beat 14s). Blur prices and other clients. Optional: I can build it from the file names.</div><div class="you"><b>Need from you</b>10 s screen recording of one real cut being stopped by the review check, any client, name blurred (beat 22s). Not optional: it proves the check exists.</div></div><p class="flag">Checked in Frame.io: 15 videos + 24 statics, UK and US versions = 70 files, delivered 16 Dec. So the hook says 39, not 70.</p><details><summary>edit plan</summary><p style="font-size:15px">Screen-led, you in a corner box, speed ramps through the folder, orange counter, each Atlas ad full screen when named, punch-ins every 2 to 3 s, music low, no whoosh, BRAND end card. Rules UF1 to UF11.</p></details></div>
+</div></div></section><section class="vid dark"><div class="w">
+<div class="top"><div><div class="kick">wednesday · breakdown</div><h2>one belt. three <span class="sl">buyers.</span></h2></div><div class="dates"><span class="chip ">trials mon 21</span><span class="chip o">grid wed 23</span></div></div>
+<p class="point">Write one ad for each person who buys the product. One ad for everyone doesn&#x27;t feel like it&#x27;s for anyone.</p>
+<div class="stills"><div class="still"><img src="img/w1-boyfriend.jpg" alt="Mello ad: boyfriend"><span>buyer 1: the boyfriend<small>V45 Guys Ready · 20 s</small></span></div><div class="still"><img src="img/w1-student.jpg" alt="Mello ad: student"><span>buyer 2: the student<small>V39 Uni · 20 s</small></span></div><div class="still"><img src="img/w1-home.jpg" alt="Mello ad: going home"><span>buyer 3: going home<small>V35 Going Home · 25 s</small></span></div></div>
+<div class="cols">
+<div class="box"><h3>5 hooks</h3><ol class="hooks"><li class="lead"><i>1</i>one product. three ads. three buyers.</li><li class=""><i>2</i>one of this belt&#x27;s buyers will never wear it.</li><li class=""><i>3</i>stop writing one ad for everyone.</li><li class=""><i>4</i>the boyfriend, the student and the one going home for christmas.</li><li class=""><i>5</i>same product, same week, three ads that look nothing alike.</li></ol><p class="flag">Film the body once, then each hook as its own opening. Lead with 1.</p></div>
+<div class="box"><h3>the script</h3><div class="beats"><div class="beat"><b>0s</b><div><em>all three side by side, labelled</em>One product. Three ads. Three buyers.</div></div><div class="beat"><b>3s</b><div><em>you, white set</em>This is Mello&#x27;s heat and massage belt. We made all three this month.</div></div><div class="beat"><b>6s</b><div><em>V45 full screen</em>Buyer one is the boyfriend. He&#x27;s not the one with period pain. His problem is what to get her.</div></div><div class="beat"><b>11s</b><div><em>V45 end</em>So it opens on the box, &#x27;before her next one&#x27;, and ends on &#x27;every month, not once&#x27;. A gift that doesn&#x27;t end up in a drawer.</div></div><div class="beat"><b>17s</b><div><em>V39 full screen</em>Buyer two is the student. She can&#x27;t miss another lecture. Hoodie, kitchen, lecture hall. No cord, nobody can tell.</div></div><div class="beat"><b>25s</b><div><em>V35 full screen</em>Buyer three is going home for Christmas. Last year she spent half of it on the sofa. This year it&#x27;s packed first.</div></div><div class="beat"><b>33s</b><div><em>you</em>Same belt, three reasons to buy it. Write one ad for all three and none of them feel it&#x27;s for them.</div></div><div class="beat"><b>39s</b><div><em>three side by side</em>Next we&#x27;d make one for the woman buying it for herself.</div></div><div class="beat"><b>42s</b><div><em>end card</em>Comment BRAND and we&#x27;ll make free ads for yours.</div></div></div><div class="ask"><div><b>I'll grab</b>The three ads from Frame.io (UK versions), the side-by-side layout, Mello logo. Spare if one gets pulled: V46 Christmas Money.</div><div class="you"><b>Need from you</b>Mello&#x27;s OK (Kirsty or Callum) to show these three on Upper Floor&#x27;s Instagram. Needed before posting, not before filming.</div></div><p class="flag">Mello&#x27;s SOP keeps AI-made content off Mello&#x27;s own Instagram, and these three are AI-made. Our page is different, but get their OK before it goes up. No price and no eye mask on screen.</p><details><summary>edit plan</summary><p style="font-size:15px">Three ads side by side with an orange buyer chip each, each ad full screen when named, freeze on the line that sells it to that buyer with an orange underline, music low, BRAND end card. UK spelling.</p></details></div>
+</div></div></section><section class="vid orb"><div class="w">
+<div class="top"><div><div class="kick">friday · teardown</div><h2>14 seconds. 349 <span class="sl">days.</span></h2></div><div class="dates"><span class="chip ">trials wed 23</span><span class="chip o">grid fri 25 (christmas)</span></div></div>
+<p class="point">The oldest live BASK LA steamer ad we found is one take that shows the product working in the first second. When it works, they keep the footage and write new openings.</p>
+<div class="stills"><div class="still"><img src="img/f1-a.jpg" alt="BASK ad 1 opening"><span>ad 1 · 0.6 s<small>live since 2 Jan · 349 days</small></span></div><div class="still"><img src="img/f1-b.jpg" alt="BASK ad 1 payoff"><span>ad 1 · 9 s<small>&quot;came off like butter&quot;</small></span></div><div class="still"><img src="img/f1-c.jpg" alt="BASK ad 2"><span>ad 2 · foil<small>since 5 Feb · 315 days</small></span></div><div class="still"><img src="img/f1-d.jpg" alt="BASK ad 3"><span>ad 3 · red flag<small>since 8 Feb · 312 days</small></span></div><div class="still"><img src="img/f1-e.jpg" alt="BASK ad 4"><span>ad 4 · this is<small>since 17 Jul · 153 days</small></span></div></div>
+<div class="cols">
+<div class="box"><h3>5 hooks</h3><ol class="hooks"><li class="lead"><i>1</i>this 14-second nail ad has run for 349 days.</li><li class=""><i>2</i>one take. no voiceover. live since january.</li><li class=""><i>3</i>this nail ad has no script. it&#x27;s been live all year.</li><li class=""><i>4</i>why nobody has switched this ad off all year.</li><li class=""><i>5</i>same steamer. four openings. all still running.</li></ol><p class="flag">Film the body once, then each hook as its own opening. Lead with 1.</p></div>
+<div class="box"><h3>the script</h3><div class="beats"><div class="beat"><b>0s</b><div><em>ad 1 full screen + stat card</em>This 14-second nail ad has run for 349 days.</div></div><div class="beat"><b>3s</b><div><em>freeze 0.6 s, circle the nails</em>It&#x27;s BASK LA&#x27;s gel steamer. In the first second her nails are already in it. You know what it does before you know what it is.</div></div><div class="beat"><b>10s</b><div><em>freeze 9 s</em>Then the gel comes off on camera. One take, no cut, so you believe it.</div></div><div class="beat"><b>15s</b><div><em>you</em>Then look what they did next.</div></div><div class="beat"><b>17s</b><div><em>ads 2, 3, 4 side by side, dates stamped</em>Same steamer. New openings. Foil soaking. Scraping for 30 minutes. &#x27;This is what gel removal looks like now.&#x27; All still running.</div></div><div class="beat"><b>26s</b><div><em>you</em>When an ad works, keep the footage and write new first seconds.</div></div><div class="beat"><b>30s</b><div><em>you</em>What we&#x27;d test next: her phone buzzing with a salon reminder while she steams them off at home.</div></div><div class="beat"><b>35s</b><div><em>end card</em>Comment BRAND and we&#x27;ll make free ads for yours.</div></div></div><div class="ask"><div><b>I'll grab</b>All four ads (already downloaded from Foreplay, never backed up), stat cards, BASK LA logo and site screenshot.</div></div><p class="flag">Nothing needed from you. Just film it. Live dates from Foreplay on 18 Dec; I re-check them on edit day.</p><details><summary>edit plan</summary><p style="font-size:15px">Ad full screen, freeze frames with orange circles and timestamps, a stat card per ad (days live, source Foreplay), side-by-side of ads 2 to 4, punch-ins every 2 to 3 s, music low, no whoosh, BRAND end card.</p></details></div>
+</div></div></section>
+<footer><div class="w">Scripts in full: workspaces/Upper Floor/scripts/2026-12-18 UF filming batch/. Sources: Frame.io (Aurora, Mello deliveries), Foreplay (BASK LA, checked 18 Dec). Copy-checked with uf-copy-check.</div></footer>
+</body></html>

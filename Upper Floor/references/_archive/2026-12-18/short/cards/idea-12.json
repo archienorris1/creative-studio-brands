@@ -1,0 +1,136 @@
+{
+ "name": "idea-12",
+ "brand": "Upper Floor",
+ "form": "short",
+ "source": "idea-12.mp4",
+ "studied_from": 0.0,
+ "studied_seconds": 25.57,
+ "original": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration": 25.57,
+  "shape": "vertical"
+ },
+ "cuts": {
+  "threshold": 0.45,
+  "method": "share of lit pixels changed, 10 fps",
+  "whole": {
+   "count": 0,
+   "per_10s": 0.0,
+   "average_shot": 25.6,
+   "longest_hold": 25.6,
+   "at": []
+  },
+  "top_half": {
+   "count": 0,
+   "per_10s": 0.0,
+   "average_shot": 25.6,
+   "longest_hold": 25.6,
+   "at": []
+  },
+  "bottom_half": {
+   "count": 0,
+   "per_10s": 0.0,
+   "average_shot": 25.6,
+   "longest_hold": 25.6,
+   "at": []
+  },
+  "soft_whole": {
+   "threshold": 0.12,
+   "note": "any visible picture change, incl. inset graphics and big gestures",
+   "count": 17,
+   "per_10s": 6.64,
+   "average_shot": 1.42,
+   "longest_hold": 3.8,
+   "at": [
+    2.4,
+    5.1,
+    7.1,
+    8.1,
+    9.1,
+    10.0,
+    13.8,
+    15.6,
+    16.9,
+    17.9,
+    18.9,
+    19.6,
+    21.1,
+    21.7,
+    22.7,
+    23.2,
+    24.4
+   ]
+  }
+ },
+ "colors": {
+  "from": 0.0,
+  "to": 25.57,
+  "palette": [
+   {
+    "hex": "#988878",
+    "share": 31.0
+   },
+   {
+    "hex": "#181828",
+    "share": 28.4
+   },
+   {
+    "hex": "#E8C898",
+    "share": 11.0
+   },
+   {
+    "hex": "#F8F8F8",
+    "share": 8.3
+   },
+   {
+    "hex": "#C8C8C8",
+    "share": 7.2
+   },
+   {
+    "hex": "#785848",
+    "share": 6.6
+   },
+   {
+    "hex": "#384858",
+    "share": 2.3
+   },
+   {
+    "hex": "#980828",
+    "share": 1.5
+   },
+   {
+    "hex": "#C89888",
+    "share": 1.4
+   },
+   {
+    "hex": "#483828",
+    "share": 0.7
+   }
+  ],
+  "accents": [
+   {
+    "hex": "#941022",
+    "share": 0.54
+   },
+   {
+    "hex": "#8F0C1C",
+    "share": 0.48
+   },
+   {
+    "hex": "#B31425",
+    "share": 0.11
+   },
+   {
+    "hex": "#32A4F7",
+    "share": 0.07
+   }
+  ],
+  "brightness_median": 140,
+  "dark_share": 30.7,
+  "light_share": 12.8
+ },
+ "account": "kolton.hustles",
+ "url": "https://www.instagram.com/reel/DftZvNZoFlN/"
+}

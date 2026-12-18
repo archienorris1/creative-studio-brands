@@ -1,12 +1,11 @@
-# Idea card: idea-04 (mobileeditingclub)
+# idea-04: Upper Floor short reference (_tomlewis)
 
-**Source:** https://www.instagram.com/reel/Dfx_JUUhyPy/ (vertical, 31.6 s). Feeds the idea bank, not the style pack.
-**Format:** New capability, shown as the result
+**Source:** https://www.instagram.com/reel/Dg0wy-ozIG7/
+**Take from it:** structure
+**Format:** one product, three ads, three buyers
+**Day:** Wednesday strategy breakdown
+**In one sentence:** Same water bottle, three Meta ads, three buyers. The Wednesday template: label buyer 1, 2, 3 on screen.
 
-**What it is:** Music-only demo of an AI-built property walkthrough site; the title states the new capability, the caption gives the steps and the keyword.
+Not frame-studied yet: read from the post page only. Run content-reference-study on Archie's yes for cut counts and colours.
 
-**Why it worked:** 4,255 comments: a big outcome plus a free workflow behind one word.
-
-**Upper Floor angle:** 'Claude can now build a [brand campaign / product page / ad set] from one product photo', only for workflows Upper Floor really runs.
-
-**Measured:** 13.92 soft picture changes per 10 s (full-frame cuts 3.8), longest hold 3.2 s, brightness 0.
+Borrow pace, structure and moves only. Never their footage, words, logos or people, and never their CTA.

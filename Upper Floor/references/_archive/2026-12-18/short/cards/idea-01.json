@@ -1,0 +1,115 @@
+{
+ "name": "idea-01",
+ "brand": "Upper Floor",
+ "form": "short",
+ "source": "idea-01.mp4",
+ "studied_from": 0.0,
+ "studied_seconds": 13.49,
+ "original": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration": 13.49,
+  "shape": "vertical"
+ },
+ "cuts": {
+  "threshold": 0.45,
+  "method": "share of lit pixels changed, 10 fps",
+  "whole": {
+   "count": 0,
+   "per_10s": 0.0,
+   "average_shot": 13.5,
+   "longest_hold": 13.5,
+   "at": []
+  },
+  "top_half": {
+   "count": 1,
+   "per_10s": 0.74,
+   "average_shot": 6.75,
+   "longest_hold": 10.5,
+   "at": [
+    3.0
+   ]
+  },
+  "bottom_half": {
+   "count": 0,
+   "per_10s": 0.0,
+   "average_shot": 13.5,
+   "longest_hold": 13.5,
+   "at": []
+  },
+  "soft_whole": {
+   "threshold": 0.12,
+   "note": "any visible picture change, incl. inset graphics and big gestures",
+   "count": 11,
+   "per_10s": 8.15,
+   "average_shot": 1.12,
+   "longest_hold": 2.0,
+   "at": [
+    2.0,
+    3.0,
+    4.2,
+    4.8,
+    5.9,
+    7.9,
+    9.4,
+    10.2,
+    10.8,
+    11.4,
+    11.8
+   ]
+  }
+ },
+ "colors": {
+  "from": 0.0,
+  "to": 13.49,
+  "palette": [
+   {
+    "hex": "#F8F8F8",
+    "share": 72.3
+   },
+   {
+    "hex": "#C8C8C8",
+    "share": 9.1
+   },
+   {
+    "hex": "#989898",
+    "share": 5.7
+   },
+   {
+    "hex": "#686868",
+    "share": 5.1
+   },
+   {
+    "hex": "#080808",
+    "share": 3.5
+   },
+   {
+    "hex": "#383838",
+    "share": 3.3
+   },
+   {
+    "hex": "#286858",
+    "share": 0.4
+   },
+   {
+    "hex": "#6888A8",
+    "share": 0.3
+   },
+   {
+    "hex": "#987868",
+    "share": 0.1
+   },
+   {
+    "hex": "#684838",
+    "share": 0.1
+   }
+  ],
+  "accents": [],
+  "brightness_median": 253,
+  "dark_share": 5.6,
+  "light_share": 74.2
+ },
+ "account": "numeri.studio",
+ "url": "https://www.instagram.com/reel/DePMyq4MepJ/"
+}

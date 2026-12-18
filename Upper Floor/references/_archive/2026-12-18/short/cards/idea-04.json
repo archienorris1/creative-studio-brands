@@ -1,0 +1,207 @@
+{
+ "name": "idea-04",
+ "brand": "Upper Floor",
+ "form": "short",
+ "source": "idea-04.mp4",
+ "studied_from": 0.0,
+ "studied_seconds": 31.6,
+ "original": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration": 31.6,
+  "shape": "vertical"
+ },
+ "cuts": {
+  "threshold": 0.45,
+  "method": "share of lit pixels changed, 10 fps",
+  "whole": {
+   "count": 12,
+   "per_10s": 3.8,
+   "average_shot": 2.43,
+   "longest_hold": 7.9,
+   "at": [
+    6.7,
+    14.6,
+    14.9,
+    16.3,
+    18.7,
+    19.2,
+    19.5,
+    21.2,
+    21.6,
+    25.1,
+    29.4,
+    30.6
+   ]
+  },
+  "top_half": {
+   "count": 13,
+   "per_10s": 4.11,
+   "average_shot": 2.26,
+   "longest_hold": 7.5,
+   "at": [
+    6.7,
+    7.1,
+    14.6,
+    14.9,
+    16.3,
+    16.6,
+    18.7,
+    19.2,
+    21.2,
+    25.1,
+    25.5,
+    30.6,
+    31.0
+   ]
+  },
+  "bottom_half": {
+   "count": 16,
+   "per_10s": 5.06,
+   "average_shot": 1.86,
+   "longest_hold": 7.7,
+   "at": [
+    6.6,
+    6.9,
+    14.6,
+    14.9,
+    15.3,
+    16.3,
+    18.4,
+    18.7,
+    19.2,
+    19.5,
+    21.2,
+    21.6,
+    24.0,
+    25.1,
+    29.4,
+    30.6
+   ]
+  },
+  "soft_whole": {
+   "threshold": 0.12,
+   "note": "any visible picture change, incl. inset graphics and big gestures",
+   "count": 44,
+   "per_10s": 13.92,
+   "average_shot": 0.7,
+   "longest_hold": 3.2,
+   "at": [
+    2.6,
+    3.0,
+    3.4,
+    3.7,
+    4.1,
+    4.4,
+    5.5,
+    6.6,
+    6.9,
+    7.3,
+    8.2,
+    8.5,
+    8.8,
+    9.2,
+    9.5,
+    11.3,
+    14.5,
+    14.8,
+    15.2,
+    16.2,
+    16.5,
+    17.6,
+    18.0,
+    18.3,
+    18.6,
+    19.1,
+    19.5,
+    19.8,
+    20.1,
+    21.1,
+    21.5,
+    21.8,
+    22.1,
+    22.6,
+    23.8,
+    24.1,
+    25.1,
+    25.5,
+    27.1,
+    28.9,
+    29.2,
+    29.5,
+    30.6,
+    31.0
+   ]
+  }
+ },
+ "colors": {
+  "from": 0.0,
+  "to": 31.6,
+  "palette": [
+   {
+    "hex": "#080808",
+    "share": 67.3
+   },
+   {
+    "hex": "#686868",
+    "share": 13.4
+   },
+   {
+    "hex": "#584838",
+    "share": 7.8
+   },
+   {
+    "hex": "#988878",
+    "share": 3.7
+   },
+   {
+    "hex": "#C8C8C8",
+    "share": 3.6
+   },
+   {
+    "hex": "#F8F8F8",
+    "share": 1.9
+   },
+   {
+    "hex": "#9898A8",
+    "share": 0.8
+   },
+   {
+    "hex": "#283838",
+    "share": 0.4
+   },
+   {
+    "hex": "#C8A898",
+    "share": 0.4
+   },
+   {
+    "hex": "#98B8D8",
+    "share": 0.1
+   }
+  ],
+  "accents": [
+   {
+    "hex": "#FDBB6D",
+    "share": 0.01
+   },
+   {
+    "hex": "#751A00",
+    "share": 0.01
+   },
+   {
+    "hex": "#7B5704",
+    "share": 0.01
+   },
+   {
+    "hex": "#B95504",
+    "share": 0.01
+   }
+  ],
+  "brightness_median": 0,
+  "dark_share": 70.7,
+  "light_share": 2.9
+ },
+ "account": "mobileeditingclub",
+ "url": "https://www.instagram.com/reel/Dfx_JUUhyPy/"
+}

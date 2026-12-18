@@ -1,12 +1,11 @@
-# Idea card: idea-01 (numeri.studio)
+# idea-01: Upper Floor short reference (itsvicchang)
 
-**Source:** https://www.instagram.com/reel/DePMyq4MepJ/ (vertical, 13.49 s). Feeds the idea bank, not the style pack.
-**Format:** Product + prompt + final result, no voice
+**Source:** https://www.instagram.com/reel/Dg_AbEMM3QY/
+**Take from it:** structure
+**Format:** good vs bad
+**Day:** Wednesday strategy breakdown
+**In one sentence:** Good vs bad product photography (31K views). Copy the side-by-side good/bad split for a Wednesday breakdown.
 
-**What it is:** A three-panel layout: the plain product photo, the prompt text, and the cinematic result playing on top. 13 s, music only.
+Not frame-studied yet: read from the post page only. Run content-reference-study on Archie's yes for cut counts and colours.
 
-**Why it worked:** Shows the before and the after and hands over the method in one frame. Comments come from 'comment WORD for the prompt' (909 comments).
-
-**Upper Floor angle:** Our own product-to-ad demos for brands we're allowed to show, or our own concept products.
-
-**Measured:** 8.15 soft picture changes per 10 s (full-frame cuts 0.0), longest hold 2.0 s, brightness 253.
+Borrow pace, structure and moves only. Never their footage, words, logos or people, and never their CTA.

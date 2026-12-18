@@ -1,0 +1,128 @@
+{
+ "name": "ref-03",
+ "brand": "Upper Floor",
+ "form": "short",
+ "source": "ref-03.mp4",
+ "studied_from": 0.0,
+ "studied_seconds": 49.07,
+ "original": {
+  "width": 720,
+  "height": 1280,
+  "fps": 25.0,
+  "duration": 49.08,
+  "shape": "vertical"
+ },
+ "cuts": {
+  "threshold": 0.45,
+  "method": "share of lit pixels changed, 10 fps",
+  "whole": {
+   "count": 0,
+   "per_10s": 0.0,
+   "average_shot": 49.1,
+   "longest_hold": 49.1,
+   "at": []
+  },
+  "top_half": {
+   "count": 0,
+   "per_10s": 0.0,
+   "average_shot": 49.1,
+   "longest_hold": 49.1,
+   "at": []
+  },
+  "bottom_half": {
+   "count": 0,
+   "per_10s": 0.0,
+   "average_shot": 49.1,
+   "longest_hold": 49.1,
+   "at": []
+  },
+  "soft_whole": {
+   "threshold": 0.12,
+   "note": "any visible picture change, incl. inset graphics and big gestures",
+   "count": 9,
+   "per_10s": 1.83,
+   "average_shot": 4.91,
+   "longest_hold": 10.5,
+   "at": [
+    3.3,
+    7.2,
+    9.0,
+    10.2,
+    12.2,
+    21.5,
+    32.0,
+    40.8,
+    43.8
+   ]
+  }
+ },
+ "colors": {
+  "from": 0.0,
+  "to": 49.07,
+  "palette": [
+   {
+    "hex": "#685848",
+    "share": 49.4
+   },
+   {
+    "hex": "#282828",
+    "share": 16.3
+   },
+   {
+    "hex": "#586878",
+    "share": 9.9
+   },
+   {
+    "hex": "#887888",
+    "share": 9.3
+   },
+   {
+    "hex": "#98D8F8",
+    "share": 7.0
+   },
+   {
+    "hex": "#986858",
+    "share": 2.5
+   },
+   {
+    "hex": "#E8E8E8",
+    "share": 1.5
+   },
+   {
+    "hex": "#7898C8",
+    "share": 1.5
+   },
+   {
+    "hex": "#784818",
+    "share": 1.1
+   },
+   {
+    "hex": "#B8A898",
+    "share": 1.1
+   }
+  ],
+  "accents": [
+   {
+    "hex": "#78B3EF",
+    "share": 0.42
+   },
+   {
+    "hex": "#88CFFC",
+    "share": 0.26
+   },
+   {
+    "hex": "#8A4E19",
+    "share": 0.03
+   },
+   {
+    "hex": "#7BC9F7",
+    "share": 0.03
+   }
+  ],
+  "brightness_median": 86,
+  "dark_share": 17.0,
+  "light_share": 6.5
+ },
+ "account": "byjoeym",
+ "url": "https://www.instagram.com/reel/DgHXGDFvy_n/"
+}

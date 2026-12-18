@@ -1,12 +1,11 @@
-# Idea card: idea-16 (uixmax)
+# idea-16: Upper Floor short reference (alysha.md)
 
-**Source:** https://www.instagram.com/reel/DfR4KTtodm6/ (vertical, 15.09 s). Feeds the idea bank, not the style pack.
-**Format:** Impossible camera move
+**Source:** https://www.instagram.com/reel/Dfily6vN6Rz/
+**Take from it:** structure
+**Format:** AI team
+**Day:** Tuesday system video
+**In one sentence:** "Squad goals, but make it AI": agents as a team. Copy framing the system as a team that ships.
 
-**What it is:** 15 s AI fashion clip with a camera move no rig could do; 27.8 picture changes per 10 s.
+Not frame-studied yet: read from the post page only. Run content-reference-study on Archie's yes for cut counts and colours.
 
-**Why it worked:** Craft flex for a fashion audience.
-
-**Upper Floor angle:** Show-reel style posts of Upper Floor's AI fashion and product work.
-
-**Measured:** 27.81 soft picture changes per 10 s (full-frame cuts 9.93), longest hold 0.5 s, brightness 35.
+Borrow pace, structure and moves only. Never their footage, words, logos or people, and never their CTA.

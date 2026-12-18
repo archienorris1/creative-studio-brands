@@ -1,12 +1,11 @@
-# Idea card: idea-12 (kolton.hustles)
+# idea-12: Upper Floor short reference (darkroomagency)
 
-**Source:** https://www.instagram.com/reel/DftZvNZoFlN/ (vertical, 25.57 s). Feeds the idea bank, not the style pack.
-**Format:** Format bank list
+**Source:** https://www.instagram.com/reel/Dg0DWkDNAw6/
+**Take from it:** structure + pacing
+**Format:** brand commentary
+**Day:** Friday teardown
+**In one sentence:** Billboards designed for social (141K views). Copy the "this is undervalued, here's proof" shape.
 
-**What it is:** 21 ad formats named one after another while the example card flips in his hand; comment UGC for the tool.
+Not frame-studied yet: read from the post page only. Run content-reference-study on Archie's yes for cut counts and colours.
 
-**Why it worked:** Fast list, one example per item, 32x his median.
-
-**Upper Floor angle:** '21 ad formats that sell in Q1', each shown with an Upper Floor-made example.
-
-**Measured:** 6.64 soft picture changes per 10 s (full-frame cuts 0.0), longest hold 3.8 s, brightness 140.
+Borrow pace, structure and moves only. Never their footage, words, logos or people, and never their CTA.

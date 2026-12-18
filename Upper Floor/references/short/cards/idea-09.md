@@ -1,12 +1,11 @@
-# Idea card: idea-09 (sega.cut)
+# idea-09: Upper Floor short reference (bogdan_zabolotnov)
 
-**Source:** https://www.instagram.com/reel/Dfxc-d8SFPG/ (landscape, 30.04 s). Feeds the idea bank, not the style pack.
-**Format:** Cultural moment remix
+**Source:** https://www.instagram.com/reel/DhA7LyjxFqD/
+**Take from it:** structure
+**Format:** hook teardown
+**Day:** Friday teardown
+**In one sentence:** Same brand, same product, different hooks from top-1% ads. Copy freezing on each hook with a label.
 
-**What it is:** AI 'GTA 6' cinematic short riding the game's release. 8.3M views.
+Not frame-studied yet: read from the post page only. Run content-reference-study on Archie's yes for cut counts and colours.
 
-**Why it worked:** Rides a moment everyone is talking about.
-
-**Upper Floor angle:** Spec ads riding a moment (Black Friday, Christmas, a big release) for a real product type.
-
-**Measured:** 11.0 soft picture changes per 10 s (full-frame cuts 3.33), longest hold 2.7 s, brightness 53.
+Borrow pace, structure and moves only. Never their footage, words, logos or people, and never their CTA.

@@ -1,0 +1,154 @@
+{
+ "name": "idea-05",
+ "brand": "Upper Floor",
+ "form": "short",
+ "source": "idea-05.mp4",
+ "studied_from": 0.0,
+ "studied_seconds": 26.5,
+ "original": {
+  "width": 720,
+  "height": 1280,
+  "fps": 30.0,
+  "duration": 26.47,
+  "shape": "vertical"
+ },
+ "cuts": {
+  "threshold": 0.45,
+  "method": "share of lit pixels changed, 10 fps",
+  "whole": {
+   "count": 3,
+   "per_10s": 1.13,
+   "average_shot": 6.62,
+   "longest_hold": 13.6,
+   "at": [
+    5.8,
+    12.2,
+    12.9
+   ]
+  },
+  "top_half": {
+   "count": 2,
+   "per_10s": 0.75,
+   "average_shot": 8.83,
+   "longest_hold": 13.6,
+   "at": [
+    5.8,
+    12.9
+   ]
+  },
+  "bottom_half": {
+   "count": 7,
+   "per_10s": 2.64,
+   "average_shot": 3.31,
+   "longest_hold": 13.6,
+   "at": [
+    3.0,
+    4.2,
+    5.8,
+    7.1,
+    7.6,
+    12.2,
+    12.9
+   ]
+  },
+  "soft_whole": {
+   "threshold": 0.12,
+   "note": "any visible picture change, incl. inset graphics and big gestures",
+   "count": 20,
+   "per_10s": 7.55,
+   "average_shot": 1.26,
+   "longest_hold": 10.1,
+   "at": [
+    0.5,
+    0.8,
+    1.1,
+    1.5,
+    1.8,
+    2.1,
+    2.5,
+    2.9,
+    3.2,
+    4.1,
+    5.7,
+    6.4,
+    7.0,
+    7.6,
+    8.8,
+    10.4,
+    12.2,
+    12.9,
+    23.0,
+    23.9
+   ]
+  }
+ },
+ "colors": {
+  "from": 0.0,
+  "to": 26.5,
+  "palette": [
+   {
+    "hex": "#080808",
+    "share": 81.9
+   },
+   {
+    "hex": "#382838",
+    "share": 9.1
+   },
+   {
+    "hex": "#686868",
+    "share": 3.5
+   },
+   {
+    "hex": "#E8D8E8",
+    "share": 0.8
+   },
+   {
+    "hex": "#A89898",
+    "share": 0.7
+   },
+   {
+    "hex": "#087888",
+    "share": 0.4
+   },
+   {
+    "hex": "#B81818",
+    "share": 0.4
+   },
+   {
+    "hex": "#384868",
+    "share": 0.3
+   },
+   {
+    "hex": "#081838",
+    "share": 0.3
+   },
+   {
+    "hex": "#B8B8C8",
+    "share": 0.2
+   }
+  ],
+  "accents": [
+   {
+    "hex": "#047689",
+    "share": 0.12
+   },
+   {
+    "hex": "#CF110C",
+    "share": 0.09
+   },
+   {
+    "hex": "#EC0F0B",
+    "share": 0.07
+   },
+   {
+    "hex": "#048595",
+    "share": 0.07
+   }
+  ],
+  "brightness_median": 0,
+  "dark_share": 88.9,
+  "light_share": 0.8
+ },
+ "account": "mobileeditingclub",
+ "url": "https://www.instagram.com/reel/Dfmx0_NRlcq/"
+}

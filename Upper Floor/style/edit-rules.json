@@ -1,0 +1,63 @@
+{
+  "brand": "Upper Floor",
+  "applies": "Upper Floor only (organic, own Instagram). Never AB Systems, never paid clients. Where these clash with styles/rules.json, these win for Upper Floor.",
+  "from": "Archie 2026-12-17 (UF content plan https://claude.ai/artifact/B29qhd86CibnsEQYP7oNws), saved 2026-12-18 from the UF organic handover.",
+  "base_reference": "dash.directed (pace, cuts, spec ads that look like the real campaign)",
+  "rules": [
+    {
+      "n": "UF1", "topic": "open-on-the-ad", "day": "all",
+      "rule": "The ad or the result is on screen by 1.0 s, before Archie speaks.",
+      "check": "First non-presenter frame (ad, result, screen) starts at <= 1.0 s on the timeline, and the first word in words.json starts after it. FAIL if either is false."
+    },
+    {
+      "n": "UF2", "topic": "cut-every-3s", "day": "all",
+      "rule": "A cut or punch-in at least every 3 s.",
+      "check": "python3 tools/refstudy.py on the export (cuts at 0.45 plus planned punch-ins from the edit plan): longest gap between picture changes <= 3.0 s. FAIL above 3.0 s, list the spans."
+    },
+    {
+      "n": "UF3", "topic": "named-ad-full-screen", "day": "all",
+      "rule": "Any ad Archie names goes full screen within 0.5 s of the name.",
+      "check": "For every ad/brand name in words.json, the full-frame ad insert starts <= 0.5 s after that word's start. FAIL per late insert, with the timestamp."
+    },
+    {
+      "n": "UF4", "topic": "captions", "day": "all",
+      "rule": "Captions lowercase, in the brand font, one slanted keyword per line at most (like the logo).",
+      "check": "Caption plan: every line text == text.lower() (brand names excepted only if Archie says so); font = the Upper Floor caption font in style/; count of slanted words per line <= 1. FAIL per line."
+    },
+    {
+      "n": "UF5", "topic": "orange-highlights-only", "day": "all",
+      "rule": "Orange #EA340E only for highlights; never a full-frame background.",
+      "check": "Sample 1 frame per second: share of pixels within deltaE 10 of #EA340E <= 25% of the frame on every sample. FAIL above, with the timestamp."
+    },
+    {
+      "n": "UF6", "topic": "music-under-voice", "day": "all",
+      "rule": "Music sits at least 12 dB under voice. No whooshes or swoosh SFX.",
+      "check": "Under speech spans, music stem loudness <= voice stem loudness - 12 dB (ffmpeg ebur128 short-term, or tools/duck.py with --reduce 12 or more). SFX list in the edit plan has no whoosh/swoosh/swish/whip names. Overrides rule 141's whip-pan transition for UF: never used."
+    },
+    {
+      "n": "UF7", "topic": "end-card", "day": "all",
+      "rule": "Every video ends on the same \"comment BRAND\" end card, and the spoken/caption CTA is word for word: \"Comment BRAND and we'll make free ads for yours.\"",
+      "check": "Last 2 to 4 s = the saved UF end card (one file, same for every video); caption.txt ends on the exact CTA line. FAIL on any other keyword or CTA (no \"comment for prompts\")."
+    },
+    {
+      "n": "UF8", "topic": "client-names", "day": "all",
+      "rule": "Client names and work blurred unless the client is cleared: Mello, Aurora, True Fuels, ToastyBody, Somerwell, IM8, Lumin. Never Convert Creatives or any white-label/partner work (Stephen, Grow Channels), blurred or not.",
+      "check": "python3 tools/privacy.py scan on every screen recording; any client name not on the cleared list is set to blur and privacy.py verify passes. Any white-label footage or name in the timeline = FAIL. Client numbers on camera need that client's OK: flag each."
+    },
+    {
+      "n": "UF9", "topic": "tuesday-system-video", "day": "tue",
+      "rule": "Screen-led. Creative Studio and the review gate zoomed in, Archie in a corner or split. Speed ramps through dull parts, counters on screen (\"47 ads shipped this week\"). Cut with our own system and say so on screen.",
+      "check": "Screen on screen >= 60% of runtime; Archie never full frame for more than 3 s; tools/pacegate.py passes (no 4 s dull stretch: ramp it); at least 1 counter graphic; an on-screen line says it was cut in our own system; every counter number is real (from Signal/Creative Studio)."
+    },
+    {
+      "n": "UF10", "topic": "wednesday-strategy-breakdown", "day": "wed",
+      "rule": "Archie talking, cutting to ads. Three ads side by side with labels (buyer 1, 2, 3), or good vs bad.",
+      "check": "At least one 3-up layout labelled buyer 1/2/3, or a 2-up labelled good/bad, on screen >= 3 s; UF3 holds for every ad named."
+    },
+    {
+      "n": "UF11", "topic": "friday-teardown", "day": "fri",
+      "rule": "Ad full screen, freeze frames marked up with circles, arrows and timestamps, plus a stat card (\"ran 197 days\").",
+      "check": "Ad full frame >= 50% of runtime; >= 2 freeze frames each with at least one circle or arrow and a timestamp label; 1 stat card whose number has a source link (Ad Library / Foreplay)."
+    }
+  ]
+}

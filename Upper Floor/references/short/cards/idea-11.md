@@ -1,12 +1,11 @@
-# Idea card: idea-11 (opheliacanvas)
+# idea-11: Upper Floor short reference (darkroomagency)
 
-**Source:** https://www.instagram.com/reel/DdPkihhyprc/ (vertical, 13.35 s). Feeds the idea bank, not the style pack.
-**Format:** Model vs model comparison
+**Source:** https://www.instagram.com/reel/Dg0DXSgtPtw/
+**Take from it:** structure + pacing
+**Format:** brand commentary
+**Day:** Friday teardown
+**In one sentence:** Creator-led commentary (with orenmeetsworld, 157K views): CEOs eating their own product. Copy host on a brand move, fast cuts to the examples.
 
-**What it is:** Product image, two model outputs stacked (Seedance 2.5 vs 2.0), prompt text alongside.
+Not frame-studied yet: read from the post page only. Run content-reference-study on Archie's yes for cut counts and colours.
 
-**Why it worked:** Practical comparison creators and brands save.
-
-**Upper Floor angle:** 'Same product, 3 models' comparisons from Upper Floor's own tests, with real prompts.
-
-**Measured:** 11.28 soft picture changes per 10 s (full-frame cuts 0.0), longest hold 2.4 s, brightness 253.
+Borrow pace, structure and moves only. Never their footage, words, logos or people, and never their CTA.

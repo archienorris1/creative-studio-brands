@@ -1,0 +1,134 @@
+{
+ "name": "idea-11",
+ "brand": "Upper Floor",
+ "form": "short",
+ "source": "idea-11.mp4",
+ "studied_from": 0.0,
+ "studied_seconds": 13.35,
+ "original": {
+  "width": 540,
+  "height": 960,
+  "fps": 30.0,
+  "duration": 13.35,
+  "shape": "vertical"
+ },
+ "cuts": {
+  "threshold": 0.45,
+  "method": "share of lit pixels changed, 10 fps",
+  "whole": {
+   "count": 0,
+   "per_10s": 0.0,
+   "average_shot": 13.3,
+   "longest_hold": 13.3,
+   "at": []
+  },
+  "top_half": {
+   "count": 0,
+   "per_10s": 0.0,
+   "average_shot": 13.3,
+   "longest_hold": 13.3,
+   "at": []
+  },
+  "bottom_half": {
+   "count": 0,
+   "per_10s": 0.0,
+   "average_shot": 13.3,
+   "longest_hold": 13.3,
+   "at": []
+  },
+  "soft_whole": {
+   "threshold": 0.12,
+   "note": "any visible picture change, incl. inset graphics and big gestures",
+   "count": 15,
+   "per_10s": 11.28,
+   "average_shot": 0.83,
+   "longest_hold": 2.4,
+   "at": [
+    0.4,
+    0.8,
+    1.3,
+    1.7,
+    4.1,
+    5.0,
+    5.4,
+    6.0,
+    6.5,
+    7.5,
+    8.0,
+    8.8,
+    10.1,
+    11.9,
+    12.5
+   ]
+  }
+ },
+ "colors": {
+  "from": 0.0,
+  "to": 13.35,
+  "palette": [
+   {
+    "hex": "#F8F8F8",
+    "share": 62.8
+   },
+   {
+    "hex": "#080808",
+    "share": 19.7
+   },
+   {
+    "hex": "#282838",
+    "share": 5.1
+   },
+   {
+    "hex": "#C8C8C8",
+    "share": 4.6
+   },
+   {
+    "hex": "#989898",
+    "share": 3.3
+   },
+   {
+    "hex": "#585858",
+    "share": 2.7
+   },
+   {
+    "hex": "#881818",
+    "share": 0.6
+   },
+   {
+    "hex": "#886858",
+    "share": 0.5
+   },
+   {
+    "hex": "#381808",
+    "share": 0.5
+   },
+   {
+    "hex": "#C89878",
+    "share": 0.1
+   }
+  ],
+  "accents": [
+   {
+    "hex": "#8A1715",
+    "share": 0.09
+   },
+   {
+    "hex": "#A82F30",
+    "share": 0.04
+   },
+   {
+    "hex": "#982627",
+    "share": 0.04
+   },
+   {
+    "hex": "#790C08",
+    "share": 0.02
+   }
+  ],
+  "brightness_median": 253,
+  "dark_share": 24.1,
+  "light_share": 64.1
+ },
+ "account": "opheliacanvas",
+ "url": "https://www.instagram.com/reel/DdPkihhyprc/"
+}

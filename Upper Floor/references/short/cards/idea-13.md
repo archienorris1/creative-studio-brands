@@ -1,12 +1,11 @@
-# Idea card: idea-13 (kolton.hustles)
+# idea-13: Upper Floor short reference (darkroomagency)
 
-**Source:** https://www.instagram.com/reel/DfgP4qzs-r5/ (vertical, 43.87 s). Feeds the idea bank, not the style pack.
-**Format:** 'Ads that convert (steal these)'
+**Source:** https://www.instagram.com/reel/Dg0DW1ztvKP/
+**Take from it:** structure + pacing
+**Format:** brand commentary
+**Day:** Friday teardown
+**In one sentence:** Popcorn-bucket "artifact marketing" (140K views). Copy naming a trend and stacking 3 to 4 brand examples.
 
-**What it is:** Four Meta ad copy frameworks with a written template for each on screen.
+Not frame-studied yet: read from the post page only. Run content-reference-study on Archie's yes for cut counts and colours.
 
-**Why it worked:** Copyable templates; 24x median.
-
-**Upper Floor angle:** Upper Floor's real winning ad structures (no client names), template on screen.
-
-**Measured:** 10.02 soft picture changes per 10 s (full-frame cuts 0.0), longest hold 4.7 s, brightness 139.
+Borrow pace, structure and moves only. Never their footage, words, logos or people, and never their CTA.

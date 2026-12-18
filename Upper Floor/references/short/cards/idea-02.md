@@ -1,12 +1,11 @@
-# Idea card: idea-02 (bazouzii)
+# idea-02: Upper Floor short reference (itsvicchang)
 
-**Source:** https://www.instagram.com/reel/DgGAqI7PrC1/ (vertical, 70.23 s). Feeds the idea bank, not the style pack.
-**Format:** 1/10 to 10/10 ranking ladder
+**Source:** https://www.instagram.com/reel/DhAy99MRC19/
+**Take from it:** structure
+**Format:** brand moves list
+**Day:** Wednesday strategy breakdown
+**In one sentence:** Trend breakdown across brands (16K views, 231 comments). Copy the "what these brands did" run; skip the TREND email gate.
 
-**What it is:** Presenter in the bottom half, real collection pages in the top half, ranked 1/10 up to 10/10 with one fix named at each step. Numbered list down the left on frame 1.
+Not frame-studied yet: read from the post page only. Run content-reference-study on Archie's yes for cut counts and colours.
 
-**Why it worked:** The ladder is a reason to keep watching to the top score; every step teaches one fix.
-
-**Upper Floor angle:** '1/10 vs 10/10 Meta ads', 'product pages', 'UGC hooks', using real public ads only as examples of a principle, never mocking a named small brand.
-
-**Measured:** 10.67 soft picture changes per 10 s (full-frame cuts 4.83), longest hold 4.3 s, brightness 117.
+Borrow pace, structure and moves only. Never their footage, words, logos or people, and never their CTA.

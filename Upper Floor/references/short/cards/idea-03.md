@@ -1,12 +1,11 @@
-# Idea card: idea-03 (bazouzii)
+# idea-03: Upper Floor short reference (itsvicchang)
 
-**Source:** https://www.instagram.com/reel/DgLOghovJ7Z/ (vertical, 61.7 s). Feeds the idea bank, not the style pack.
-**Format:** Opinion against a common belief
+**Source:** https://www.instagram.com/reel/DhAyEmNRwEs/
+**Take from it:** structure
+**Format:** culture read
+**Day:** Wednesday strategy breakdown
+**In one sentence:** Reads a culture shift (status signalling) into what brands should do. Copy the culture-to-brand angle.
 
-**What it is:** 'How much does branding matter in Meta ads?' over two real ads, presenter cut out at the bottom, chart graphic on 'less and less'.
+Not frame-studied yet: read from the post page only. Run content-reference-study on Archie's yes for cut counts and colours.
 
-**Why it worked:** A contrarian answer to a question every ecom founder argues about internally.
-
-**Upper Floor angle:** Archie's real opinions from running accounts: brand guidelines vs performance, polished vs ugly ads.
-
-**Measured:** 7.0 soft picture changes per 10 s (full-frame cuts 3.0), longest hold 4.4 s, brightness 174.
+Borrow pace, structure and moves only. Never their footage, words, logos or people, and never their CTA.

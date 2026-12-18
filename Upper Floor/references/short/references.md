@@ -1,60 +1,79 @@
-# Upper Floor: short form references (from Archie, 2026-11-30)
+# Upper Floor: short form references (from Archie, 2026-12-17; saved 2026-12-18)
 
-Borrow pace, structure and moves. Keep Upper Floor's own fonts, colours and logo. Never show these videos, their thumbnails or channel names in an edit. Nothing from AB Systems' style pack carries over.
+Replaces the 30 Nov set (now in `../_archive/2026-12-18/`). Source: the UF content plan, https://claude.ai/artifact/B29qhd86CibnsEQYP7oNws, and the handover of 18 Dec.
+Borrow pace, structure and moves. Keep Upper Floor's own look. Never show these videos, their thumbnails or channel names in an edit.
 
-Archie sorted the accounts into three groups, and the split matters:
+**Nearly every account here ends with "comment X for my prompts". Copy the formats, never the CTA.** Ours is always: "Comment BRAND and we'll make free ads for yours."
 
-- **Content ideas** (topics, hooks, script structures): byjoeym, numeri.studio, bazouzii, mobileeditingclub, bymaximade, kaye.creatives, sega.cut, opheliacanvas, uixmax, dash.directed, kolton.hustles, tim.techhustles
-- **Editing style** (frame-level breakdown): aiwithremy, kallawaymarketing, byjoeym, dash.directed
-- **Carousels and statics**: mobileeditingclub, iamnotsrc (see `../../style/carousels.md`)
+## Content ideas
 
-Grids, views, multiples and captions for every account: `../../ideas/2026-11-30/outliers.json`. Hook and topic read-out: `../../ideas/2026-11-30/outliers.md`.
+- https://www.instagram.com/itsvicchang/ (good vs bad, two brands two strategies; Wednesday)
+- https://www.instagram.com/_tomlewis/ (one product, three ads, three buyers; Wednesday)
+- https://www.instagram.com/bogdan_zabolotnov/ (ad teardowns; Friday)
+- https://www.instagram.com/alysha.md/ (AI workflow, behind the desk; Tuesday)
+- https://www.instagram.com/lgnelmes/ (format roundups; idea bank only, not a voice)
+- https://www.instagram.com/darkroomagency/ (creator-led brand commentary; Friday, and a competitor to watch)
+- https://www.instagram.com/dash.directed/ (spec ads that look like the real campaign)
 
-## Editing style (studied with refstudy, 2026-11-30, first 60 s)
+## Editing style
 
-Each picked from the creator's top outliers. "Soft changes" counts any visible picture change, including inset graphics; the 0.45 cut count only catches full-frame changes. Both are in the card.
+The base is Dash (https://www.instagram.com/dash.directed/reels/): pace, cuts, spec ads that look like the real campaign. Edit rules with checks: `../../style/edit-rules.json`.
 
-| Ref | Account | Reel | Views (x median) | Take from it | Best 10 s |
-|---|---|---|---|---|---|
-| ref-01 | byjoeym | https://www.instagram.com/reel/DfxyLtdzPMr/ | 58.9K (17.7x) | graphics + pacing (list builds while examples flip every 1 s) | 0 to 10 s |
-| ref-02 | byjoeym | https://www.instagram.com/reel/DfgtFI_Pz-V/ | 54.2K (16.3x) | graphics + captions (typed command, then the output) | 0 to 10 s |
-| ref-03 | byjoeym | https://www.instagram.com/reel/DgHXGDFvy_n/ | 33K (9.9x) | graphics (floating moodboard cards, UI cards) | 0 to 8 s |
-| ref-04 | byjoeym | https://www.instagram.com/reel/DfWd4f8vzcZ/ | 28.4K (8.5x) | graphics + pacing (picture change every 1.8 s) | 0 to 10 s |
-| ref-05 | dash.directed | https://www.instagram.com/reel/Df5gBT4oRku/ | 66.7K (366x) | pacing (a full spec ad as the post) | 0 to 10 s |
-| ref-06 | dash.directed | https://www.instagram.com/reel/DgGgCqMB8rD/ | 7K (38.7x) | captions + zooms+swaps (kinetic type, series format) | 0 to 10 s |
-| ref-07 | dash.directed | https://www.instagram.com/reel/DgIgPJksaM3/ | 4K (22.1x) | pacing + captions (brand story, lower-third subtitles) | 0 to 10 s |
-| ref-08 | dash.directed | https://www.instagram.com/reel/DgOiMWbulJE/ | 3K (16.5x) | captions + graphics + layout (concept brand build) | 0 to 10 s |
-| ref-09 | aiwithremy | https://www.instagram.com/reel/Df95W5ERIfI/ | 32.3K (16.7x) | graphics (comment cards, memes, pan across one big graphic) | 18 to 28 s |
-| ref-10 | aiwithremy | https://www.instagram.com/reel/DgDl8TIlHD3/ | 16.8K (8.7x) | layout (podcast two-shot, quote title card) | 0 to 10 s |
-| ref-11 | aiwithremy | https://www.instagram.com/reel/Df5nRqziJK4/ | 6.9K (3.6x) | layout (podcast, opinion) | 0 to 10 s |
-| ref-12 | kallawaymarketing | https://www.instagram.com/reel/De_5mQ0R8PE/ | 1.3M (20.3x) | graphics + layout + captions (the strongest system here) | 0 to 10 s |
-| ref-13 | kallawaymarketing | https://www.instagram.com/reel/Dfc59rPsETD/ | 391K (6.1x) | graphics + zooms+swaps | 0 to 10 s |
-| ref-14 | kallawaymarketing | https://www.instagram.com/reel/DfPXiP0RhNl/ | 249K (3.9x) | graphics (grid of real examples) | 0 to 8 s |
-| ref-15 | (from Archie, 16 Dec 2026) | https://www.instagram.com/reel/Dg3QnUqN3W1/ | n/a | graphics + pacing ("how it's made" breakdown: line cards, photo-card bench, arrow, result) | 11 to 21 s |
-
-Cards: `cards/ref-NN.md` (one page each) and `cards/ref-NN.json` (numbers). What they agree on: `cards/summary.md`.
-
-## Ideas outliers also measured (hook and format, not style)
-
-idea-01 to idea-16 in `cards/` hold numbers only (pace, palette, length) and a short hook note. They feed the idea bank, not the look.
-
-| Card | Account | Reel | Views (x median) |
+| Card | Account | Post | Copy |
 |---|---|---|---|
-| idea-01 | numeri.studio | https://www.instagram.com/reel/DePMyq4MepJ/ | 172K (15x) |
-| idea-02 | bazouzii | https://www.instagram.com/reel/DgGAqI7PrC1/ | 3.5K (21.7x) |
-| idea-03 | bazouzii | https://www.instagram.com/reel/DgLOghovJ7Z/ | 4.5K (28x) |
-| idea-04 | mobileeditingclub | https://www.instagram.com/reel/Dfx_JUUhyPy/ | 105K (101x) |
-| idea-05 | mobileeditingclub | https://www.instagram.com/reel/Dfmx0_NRlcq/ | 277K (267x) |
-| idea-06 | bymaximade | https://www.instagram.com/reel/DdjdiG8Kppw/ | 807K (30x) |
-| idea-07 | bymaximade | https://www.instagram.com/reel/DdCOMd6q5AW/ | 275K (10x) |
-| idea-08 | kaye.creatives | https://www.instagram.com/reel/DgQwchuS5vB/ | 4.9M (45x) |
-| idea-09 | sega.cut | https://www.instagram.com/reel/Dfxc-d8SFPG/ | 8.3M (745x) |
-| idea-10 | sega.cut | https://www.instagram.com/reel/DgHewovPlhE/ | 324K (29x) |
-| idea-11 | opheliacanvas | https://www.instagram.com/reel/DdPkihhyprc/ | 130K (59x) |
-| idea-12 | kolton.hustles | https://www.instagram.com/reel/DftZvNZoFlN/ | 80K (32x) |
-| idea-13 | kolton.hustles | https://www.instagram.com/reel/DfgP4qzs-r5/ | 61.9K (24x) |
-| idea-14 | tim.techhustles | https://www.instagram.com/reel/DeaOP75qMMF/ | 50.8K (14x) |
-| idea-15 | tim.techhustles | https://www.instagram.com/reel/Dez6Bwwq6JL/ | 24.9K (7x) |
-| idea-16 | uixmax | https://www.instagram.com/reel/DfR4KTtodm6/ | grid hides views (8.4K likes) |
+| ref-01 | dash.directed | https://www.instagram.com/reel/DfovQ2IIPgy/ | Their biggest reel (559K views, 83K likes): a spec ad that is the whole post. Copy the pace and the finish; skip the "comment GTA for prompts" ask. |
+| ref-02 | dash.directed | https://www.instagram.com/reel/Df5gBT4oRku/ | No presenter: a 29 s cinematic spec ad for a real eyewear brand, letterboxed, a full-frame cut every 1.2 s. The pace bar for our cuts. |
+| ref-03 | dash.directed | https://www.instagram.com/reel/DgIgPJksaM3/ | A brand story told over cinematic scenes with small sentence-case subtitles. Copy the subtitle size and the 2 s rhythm. |
+| ref-04 | dash.directed | https://www.instagram.com/reel/DgOiMWbulJE/ | A concept brand built on screen. Copy how the type and graphics carry the build while the work stays the hero. |
+| ref-05 | dash.directed | https://www.instagram.com/reel/DgGgCqMB8rD/ | Kinetic type series format, about 19 soft picture changes per 10 s. Copy the punch-in and swap rhythm (rule UF2). |
 
-Study clips were pulled with Archie's yes (2026-11-30), measured, transcribed locally and deleted. Frames and sheets stay in `.runtime/ref-study/` on the Mac and are never backed up.
+## Examples: Tuesday system video
+
+| Card | Account | Post | Copy |
+|---|---|---|---|
+| idea-14 | alysha.md | https://www.instagram.com/reel/DfkZKWiJLbK/ | "We hired AI to do marketing": a task list with the AI doing each. Copy the list-of-outputs shape; show the output, never the prompts. |
+| idea-15 | alysha.md | https://www.instagram.com/reel/DfilAGvNC_f/ | Her AI workflow at the desk, to a song. Copy the relatable behind-the-desk setting for system videos. |
+| idea-16 | alysha.md | https://www.instagram.com/reel/Dfily6vN6Rz/ | "Squad goals, but make it AI": agents as a team. Copy framing the system as a team that ships. |
+| idea-17 | alysha.md | https://www.instagram.com/reel/DfkKA-fBh46/ | "Permission to doomscroll" (her top reel). Copy the light, relatable open before the machine. |
+
+## Examples: Wednesday strategy breakdown
+
+| Card | Account | Post | Copy |
+|---|---|---|---|
+| idea-01 | itsvicchang | https://www.instagram.com/reel/Dg_AbEMM3QY/ | Good vs bad product photography (31K views). Copy the side-by-side good/bad split for a Wednesday breakdown. |
+| idea-02 | itsvicchang | https://www.instagram.com/reel/DhAy99MRC19/ | Trend breakdown across brands (16K views, 231 comments). Copy the "what these brands did" run; skip the TREND email gate. |
+| idea-03 | itsvicchang | https://www.instagram.com/reel/DhAyEmNRwEs/ | Reads a culture shift (status signalling) into what brands should do. Copy the culture-to-brand angle. |
+| idea-04 | _tomlewis | https://www.instagram.com/reel/Dg0wy-ozIG7/ | Same water bottle, three Meta ads, three buyers. The Wednesday template: label buyer 1, 2, 3 on screen. |
+| idea-05 | _tomlewis | https://www.instagram.com/p/DgslunSkyir/ | Myprotein runs different ads per buyer, each in that buyer's own words. Copy the brand-as-case-study shape. |
+| idea-06 | _tomlewis | https://www.instagram.com/reel/DgnbkgChj4_/ | "The product you sell decides what your ad needs to do." Copy the one-rule framing with an ad per point. |
+| idea-07 | _tomlewis | https://www.instagram.com/reel/DhEIGslTS6N/ | Five brands to study before spending on Meta (opens on IM8, a client we can show). Copy the ranked brand run. |
+
+## Examples: Friday teardown
+
+| Card | Account | Post | Copy |
+|---|---|---|---|
+| idea-08 | bogdan_zabolotnov | https://www.instagram.com/reel/Dfm4cZBx5kR/ | PetLab Co ad scripts broken down (7.6K views). Copy the one-brand teardown; never the "comment for scripts" gate. |
+| idea-09 | bogdan_zabolotnov | https://www.instagram.com/reel/DhA7LyjxFqD/ | Same brand, same product, different hooks from top-1% ads. Copy freezing on each hook with a label. |
+| idea-10 | bogdan_zabolotnov | https://www.instagram.com/reel/Dg7xZYMtLaX/ | What wins when you sell to women over 50, shown on real ads. Copy the audience lens on a teardown. |
+| idea-11 | darkroomagency | https://www.instagram.com/reel/Dg0DXSgtPtw/ | Creator-led commentary (with orenmeetsworld, 157K views): CEOs eating their own product. Copy host on a brand move, fast cuts to the examples. |
+| idea-12 | darkroomagency | https://www.instagram.com/reel/Dg0DWkDNAw6/ | Billboards designed for social (141K views). Copy the "this is undervalued, here's proof" shape. |
+| idea-13 | darkroomagency | https://www.instagram.com/reel/Dg0DW1ztvKP/ | Popcorn-bucket "artifact marketing" (140K views). Copy naming a trend and stacking 3 to 4 brand examples. |
+
+## Examples: Idea bank only
+
+| Card | Account | Post | Copy |
+|---|---|---|---|
+| idea-18 | lgnelmes | https://www.instagram.com/reel/DbSNmTbIrQb/ | 40 ad formats (843K views). Idea bank only: format roundups pull reach; not our voice, and never the "comment 40" gate. |
+| idea-19 | lgnelmes | https://www.instagram.com/reel/DaM6z63I8Hn/ | "10/10 ads" (128K views). Idea bank: a rated list of real ads, usable as a Friday run. |
+| idea-20 | lgnelmes | https://www.instagram.com/reel/DaUliqMuxkI/ | "S-tier ads" (45.8K views). Idea bank: tier-list format for a strategy breakdown. |
+| idea-21 | lgnelmes | https://www.instagram.com/reel/DhCx3zggXOe/ | "How I make 450 ads". Idea bank for a Tuesday system video: show our volume, not the how. |
+
+## Cover look only (not ideas)
+
+Mobile Editing Club (https://www.instagram.com/mobileeditingclub/): one cover template where only the image changes. They sell to editors, the wrong audience, so take the cover look and nothing else.
+
+- https://www.instagram.com/p/Dfv3WDeGQuw/
+- https://www.instagram.com/p/DfycFqRmiSF/
+- https://www.instagram.com/p/Df4CJUmm6sp/
+
+Example posts picked 18 Dec 2026 from each account's public grid (logged out, free): highest views among the latest posts, read from the post page. Only the Dash cards carried over from the archive have frame measurements.

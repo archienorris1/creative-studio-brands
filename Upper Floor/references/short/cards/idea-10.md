@@ -1,12 +1,11 @@
-# Idea card: idea-10 (sega.cut)
+# idea-10: Upper Floor short reference (bogdan_zabolotnov)
 
-**Source:** https://www.instagram.com/reel/DgHewovPlhE/ (landscape, 34.71 s). Feeds the idea bank, not the style pack.
-**Format:** Seasonal skit as an ad
+**Source:** https://www.instagram.com/reel/Dg7xZYMtLaX/
+**Take from it:** structure
+**Format:** audience teardown
+**Day:** Friday teardown
+**In one sentence:** What wins when you sell to women over 50, shown on real ads. Copy the audience lens on a teardown.
 
-**What it is:** A 35 s AI-made Black Friday robbery skit where the robbers find the price is cheaper to just buy.
+Not frame-studied yet: read from the post page only. Run content-reference-study on Archie's yes for cut counts and colours.
 
-**Why it worked:** Story first, product as the punchline, perfectly timed for Black Friday.
-
-**Upper Floor angle:** Seasonal skit ads as spec work for ecom categories.
-
-**Measured:** 11.82 soft picture changes per 10 s (full-frame cuts 4.03), longest hold 3.2 s, brightness 41.
+Borrow pace, structure and moves only. Never their footage, words, logos or people, and never their CTA.

@@ -1,12 +1,11 @@
-# Idea card: idea-06 (bymaximade)
+# idea-06: Upper Floor short reference (_tomlewis)
 
-**Source:** https://www.instagram.com/reel/DdjdiG8Kppw/ (landscape, 49.27 s). Feeds the idea bank, not the style pack.
-**Format:** 'I'm not real' AI character reveal
+**Source:** https://www.instagram.com/reel/DgnbkgChj4_/
+**Take from it:** structure
+**Format:** rule of thumb
+**Day:** Wednesday strategy breakdown
+**In one sentence:** "The product you sell decides what your ad needs to do." Copy the one-rule framing with an ad per point.
 
-**What it is:** An AI character talks to camera, reveals she was made in 20 minutes, then the creator shows the workflow (chat model plus Higgsfield).
+Not frame-studied yet: read from the post page only. Run content-reference-study on Archie's yes for cut counts and colours.
 
-**Why it worked:** Surprise in the first 3 s plus a money angle for brands (UGC without creators). 15K comments.
-
-**Upper Floor angle:** AI UGC for ecom: show a real Upper Floor AI UGC test and the steps. Label AI clearly.
-
-**Measured:** 12.98 soft picture changes per 10 s (full-frame cuts 3.04), longest hold 5.0 s, brightness 118.
+Borrow pace, structure and moves only. Never their footage, words, logos or people, and never their CTA.

@@ -24,6 +24,10 @@ The old green pack (Cream, Green #1B8A3F, Open Sauce Sans, Instrument Serif Ital
 | Logo | `logos/uf-logo-off.png` (on Ink), `logos/uf-logo-ink.png` (on Off-white or Orange), `logos/uf-logo-orange.png` (on Ink, when it is the only orange in frame); lowercase "upper" slanted with "floor" above |
 | Captions on video | Off-white Inter Tight 800 with a soft shadow for legibility, the one slanted word in Orange (`captions.json`) |
 
+## Sound set (18 Dec 2026)
+
+Music: `music/` (Epidemic Sound, Archie's subscription), log and rules in `music/sound-set.json`. Modern instrumental beats/electronic, cool and confident, never cheesy corporate, no lead vocals, no whooshes. 18 LU under the voice (UF6 asks 12 or more).
+
 ## Three layouts (rotate them, about every 3 s per the studio rules)
 
 1. **Stage** (teaching posts, from ref-12 to 14): Ink ground. Graphic in the top 70% (y 5 to 70%). Archie in a rounded inset strip at the bottom (y 72 to 96%, 24 px radius, 40 px side margins). Cut to full-face Archie for 2 to 3 s on emphasis lines, then back.

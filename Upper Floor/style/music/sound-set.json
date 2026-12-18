@@ -1,0 +1,12 @@
+{
+  "brand": "Upper Floor",
+  "set": "Upper Floor sound set v1 (18 Dec 2026). Archie: 'use anything from epidemic. it should feel modern & creative.'",
+  "source": "Epidemic Sound, Archie's own subscription (no new cost). Files are ES_*.mp3 in this folder; never committed or backed up.",
+  "rules": "Instrumental only (no lead vocals under a talking voice), modern beats / electronic, cool and confident, no cheesy corporate, no whooshes (UF6). Bed sits 18 LU under the voice in tools/uf_short.py (plan 'music': {file, under: 18, start}), fades in 0.6 s and out over the last 1.2 s.",
+  "tracks": [
+    {"file": "ES_Won't Hold Back Tonight (Instrumental Version) - Snake City.mp3", "epidemic_id": "d54662ac-f9af-3547-a985-6ea1bf0753d0", "bpm": 123, "tags": "beats, electronic; cool, energetic, upbeat", "start": 7.8, "used_on": "T1 39 ads one product (v4)", "why": "driving and confident for the scale story; full groove from 7.8 s"},
+    {"file": "ES_I Want You Always (Instrumental Version) - Snake City.mp3", "epidemic_id": "e39b0e1f-a044-3cf1-b87d-bf6fa25706b5", "bpm": 120, "tags": "beats, electronic; confident, thoughtful, dreamy", "start": 0, "used_on": "W1 one product three buyers (v6)", "why": "steady level all through, sits under a strategy talk"},
+    {"file": "ES_Sway (Instrumental Version) - Paisley Pink.mp3", "epidemic_id": "9a83e9c2-b149-36e4-a1ec-8f3a0584fe5e", "bpm": 120, "tags": "beats, electronic; cool, relaxed", "start": 15.6, "used_on": "F1 349 days live (v4)", "why": "cool, unhurried teardown feel; skips the thin 15 s intro"}
+  ],
+  "shortlist_not_downloaded": ["Variety (Instrumental) - Paisley Pink", "Table For Two (Instrumental) - Snake City", "Koi Na Parda (Instrumental) - NIMBU"]
+}

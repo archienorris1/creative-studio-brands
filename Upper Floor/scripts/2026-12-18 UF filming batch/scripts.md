@@ -2,7 +2,7 @@
 
 Three videos, Archie on camera. From this week's pitch pack (ideas/2026-12-18/pitch.md): T1, W1, F1, picked by Archie 18 Dec.
 Film each body once, then each of its 5 hooks as its own opening. Every video ends on the same line, word for word:
-"Comment BRAND and we'll make free ads for yours."
+"Comment BRAND to apply for free ads."
 
 | Video | Trial round (5 hooks, 1 h apart from 18:00) | Grid day (winner shared to followers) |
 |---|---|---|
@@ -36,11 +36,11 @@ Script (about 40 s):
 - 17.0 [AD: V74 dog / V79 grandkids / V77 date night / V75 planetarium, one per second] "A dog owner. The grandparents. Date night. The kid who wants a planetarium."
 - 22.0 [SCREEN: a cut stopped by the review check, the flag in orange] "Then every cut goes through a check before the client sees it. Wrong offer, wrong size, caption in the wrong place: it doesn't leave."
 - 30.0 [Archie] "More angles, faster, and every one looks like it was made for that person. That's how you find the next winner."
-- 35.0 [End card] "Comment BRAND and we'll make free ads for yours."
+- 35.0 [End card] "Comment BRAND to apply for free ads."
 
 Edit plan: screen-led, Archie in a corner box, speed ramps through the folder scroll, counter ticks in orange, each Atlas ad full screen when named, punch-ins every 2 to 3 s, music low, no whoosh, BRAND end card. Rules UF1 to UF11.
 
-Caption: 39 ads, one product, one drop. Every ad starts with one buyer and gets checked before the client sees it. Comment BRAND and we'll make free ads for yours.
+Caption: 39 ads, one product, one drop. Every ad starts with one buyer and gets checked before the client sees it. Comment BRAND to apply for free ads.
 
 Claims to check: 15 videos + 24 statics + 70 files (checked in Frame.io 18 Dec). "On Wednesday" = 16 Dec. Aurora is on the cleared list; naming the Atlas product is fine if Aurora's OK covers products.
 
@@ -80,11 +80,11 @@ Script (about 45 s):
 - 25.0 [AD: V35 full screen, label "buyer 3: going home"] "Buyer three is going home for Christmas. Last year she spent half of it on the sofa. This year it's packed first."
 - 33.0 [Archie] "Same belt, three reasons to buy it. Write one ad for all three and none of them feel it's for them."
 - 39.0 [AD: three side by side again] "Next we'd make one for the woman buying it for herself."
-- 42.0 [End card] "Comment BRAND and we'll make free ads for yours."
+- 42.0 [End card] "Comment BRAND to apply for free ads."
 
 Edit plan: three ads side by side, orange label chip per buyer, each ad full screen when named, freeze on the line that sells it to that buyer with an orange underline, music low, BRAND end card. Captions UK spelling. No price on screen, no eye mask (Mello SOP).
 
-Caption: One product, three ads, three buyers. The boyfriend, the student and the one going home for Christmas. Comment BRAND and we'll make free ads for yours.
+Caption: One product, three ads, three buyers. The boyfriend, the student and the one going home for Christmas. Comment BRAND to apply for free ads.
 
 Claims to check: "we made all three this month" (delivered 11 Dec, true). Mello is on the cleared list. [needs client OK]: Mello's SOP keeps AI-made content off Mello's own Instagram; these three are AI-made. Showing them on Upper Floor's page is different, but Kirsty or Callum should OK it first.
 
@@ -123,11 +123,11 @@ Script (about 40 s):
 - 17.0 [AD: ads 2, 3, 4 side by side, start dates stamped Feb, Feb, Jul] "Same steamer. New openings. Foil soaking. Scraping for 30 minutes. 'This is what gel removal looks like now.' All still running."
 - 26.0 [Archie] "When an ad works, keep the footage and write new first seconds."
 - 30.0 [Archie] "What we'd test next: her phone buzzing with a salon reminder while she steams them off at home."
-- 35.0 [End card] "Comment BRAND and we'll make free ads for yours."
+- 35.0 [End card] "Comment BRAND to apply for free ads."
 
 Edit plan: ad full screen, freeze frames with orange circles and timestamps, stat card per ad (days live, source Foreplay), side-by-side of ads 2 to 4, punch-ins every 2 to 3 s, music low, no whoosh, BRAND end card. Brand credited on screen; no affiliation implied.
 
-Caption: This 14-second nail ad has run for 349 days. One take, the product working in the first second, and new openings when it needs a refresh. Comment BRAND and we'll make free ads for yours.
+Caption: This 14-second nail ad has run for 349 days. One take, the product working in the first second, and new openings when it needs a refresh. Comment BRAND to apply for free ads.
 
 Claims to check: start dates and live status from Foreplay 18 Dec (re-check on the edit day). "One take" (checked by eye, no cuts in ad 1). BASK LA is not a client; their ads are public.
 

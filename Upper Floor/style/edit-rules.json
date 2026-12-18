@@ -36,7 +36,7 @@
     },
     {
       "n": "UF7", "topic": "end-card", "day": "all",
-      "rule": "Every video ends on the same \"comment BRAND\" end card, and the spoken/caption CTA is word for word: \"Comment BRAND and we'll make free ads for yours.\"",
+      "rule": "Every video ends on the same \"comment BRAND to apply\" end card, and the spoken/caption CTA is word for word: \"Comment BRAND to apply for free ads.\"",
       "check": "Last 2 to 4 s = the saved UF end card (one file, same for every video); caption.txt ends on the exact CTA line. FAIL on any other keyword or CTA (no \"comment for prompts\")."
     },
     {

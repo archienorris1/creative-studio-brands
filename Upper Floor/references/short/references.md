@@ -3,7 +3,7 @@
 Replaces the 30 Nov set (now in `../_archive/2026-12-18/`). Source: the UF content plan, https://claude.ai/artifact/B29qhd86CibnsEQYP7oNws, and the handover of 18 Dec.
 Borrow pace, structure and moves. Keep Upper Floor's own look. Never show these videos, their thumbnails or channel names in an edit.
 
-**Nearly every account here ends with "comment X for my prompts". Copy the formats, never the CTA.** Ours is always: "Comment BRAND and we'll make free ads for yours."
+**Nearly every account here ends with "comment X for my prompts". Copy the formats, never the CTA.** Ours is always: "Comment BRAND to apply for free ads."
 
 ## Content ideas
 

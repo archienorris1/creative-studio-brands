@@ -34,7 +34,7 @@ On camera: Archie presents every video. Jack makes the carousels, for now.
 
 ## The one CTA
 
-"Comment BRAND and we'll make free ads for yours." Every post, word for word.
+"Comment BRAND to apply for free ads." Every post, word for word.
 
 ## Reference creators
 

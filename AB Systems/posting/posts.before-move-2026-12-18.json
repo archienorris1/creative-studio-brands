@@ -1,0 +1,1179 @@
+[
+ {
+  "id": "pmxhixj9nbcx",
+  "project": "ab-systems-test-v3-reply-speed-over-leads",
+  "version": "original",
+  "file": "media/final-v2.mp4",
+  "cover": "media/thumb.jpg",
+  "trial": false,
+  "title": "Test Short 3 v3 - Reply speed over leads",
+  "at": "2026-12-11T08:00",
+  "platforms": [
+   "instagram",
+   "facebook"
+  ],
+  "caption": "Faster replies win more customers.\n\nWe built a system that logs every enquiry the moment it lands, times how fast it gets a reply, and scores each lead by the channel it came from, so ad spend follows the leads that are actually worth it.\n\nSpeed first, quality second. That's the whole game.\n\nComment SPEED and we'll send you the checklist to set this up for your business.\n\n#CustomerService #LeadGeneration #SmallBusiness #Automation",
+  "keyword": "SPEED",
+  "dm": "Here's the reply speed and lead score checklist, with the sheet ready to copy: {link}\n\nWhich channel sends you the most enquiries right now?",
+  "resource": {
+   "title": "The reply speed and lead score checklist",
+   "page": "https://claude.ai/artifact/GBozFLyQBMY7ydAx4nUqxp",
+   "url": null
+  },
+  "post_from": null,
+  "collaborators": [],
+  "auto": false,
+  "state": "draft",
+  "prepared": "done",
+  "created_at": "2026-12-10T12:19:09.899Z",
+  "updated_at": "2026-12-10T12:47:47.166141Z",
+  "drafting": null,
+  "draft_error": null,
+  "drafted_at": "2026-12-10T12:29:40.333Z",
+  "dm_sync": {
+   "state": "needs",
+   "note": "Add the public link to the giveaway",
+   "at": "2026-12-18T14:51:56.723Z"
+  }
+ },
+ {
+  "id": "pmxhixj9tkxs",
+  "project": "ab-systems-creative-studio-walkthrough-short",
+  "version": "original",
+  "file": "media/final-v10.mp4",
+  "cover": "media/thumb.jpg",
+  "trial": true,
+  "title": "Creative Studio walkthrough Short",
+  "at": "2026-12-13T18:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "This video was edited by software we built ourselves.\n\nEvery week we post. Every video used to mean the same job by hand: captions, colour, sound, then rounds of notes. So we built Creative Studio. Drop in the camera and screen recordings and it builds the first cut, in our own style.\n\nWant a change? Pause, type a note, hit Make these changes. A new version comes back.\n\nOff the shelf tools make you work their way. A custom one works yours.\n\nComment STUDIO and I'll send you the map of how it's built.\n\n#ABSystems #CustomSoftware #BuiltInHouse #SoftwareForTrades",
+  "keyword": "STUDIO",
+  "dm": "Hey! Here's the map of how our in house video software is built, step by step: {link}\n\nThanks for watching, and for commenting STUDIO.",
+  "resource": {
+   "title": "The map of how Creative Studio is built",
+   "file": "studio-map.html",
+   "url": "https://hellachat.archie-419.workers.dev/g/studio",
+   "page": null,
+   "published": "2026-12-13T11:31:11.345Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "auto": true,
+  "state": "posted",
+  "prepared": "done",
+  "created_at": "2026-12-10T12:19:09.905Z",
+  "updated_at": "2026-12-13T11:31:11.345Z",
+  "drafting": null,
+  "draft_error": null,
+  "drafted_at": "2026-12-10T12:20:05.185Z",
+  "batch": "trials-ab-systems-creative-studio-walkthrough-short",
+  "dm_sync": {
+   "state": "live",
+   "id": 1,
+   "media": "18032696651871994",
+   "at": "2026-12-18T14:51:56.723Z"
+  },
+  "posting": null,
+  "posted_to": {
+   "instagram": {
+    "ig_media_id": "18032696651871994",
+    "ig_url": "https://www.instagram.com/reel/Dg5eXiCgIcm/",
+    "at": "2026-12-13T18:02:32.662Z"
+   }
+  },
+  "post_tries": {},
+  "post_errors": {},
+  "post_error": null,
+  "posted_at": "2026-12-15T10:50:16.761Z",
+  "posted_by": "HellaChat",
+  "cloud": {
+   "state": "ready",
+   "sig": "f8a808d2aab7d843",
+   "at": "2026-12-13T11:28:22.366Z"
+  },
+  "ig_media_id": "18032696651871994",
+  "ig_url": "https://www.instagram.com/reel/Dg5eXiCgIcm/"
+ },
+ {
+  "id": "pmxknhbf4r4d1",
+  "project": "ab-systems-creative-studio-walkthrough-short",
+  "version": "payoff-first",
+  "file": "media/trials/20261201-191919-payoff-first.mp4",
+  "cover": "media/trials/20261201-191919-payoff-first.jpg",
+  "trial": true,
+  "title": "Creative Studio walkthrough Short",
+  "at": "2026-12-13T19:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "This video was edited by software we built ourselves.\n\nEvery week we post. Every video used to mean the same job by hand: captions, colour, sound, then rounds of notes. So we built Creative Studio. Drop in the camera and screen recordings and it builds the first cut, in our own style.\n\nWant a change? Pause, type a note, hit Make these changes. A new version comes back.\n\nOff the shelf tools make you work their way. A custom one works yours.\n\nComment STUDIO and I'll send you the map of how it's built.\n\n#ABSystems #CustomSoftware #BuiltInHouse #SoftwareForTrades",
+  "keyword": "STUDIO",
+  "dm": "Hey! Here's the map of how our in house video software is built, step by step: {link}\n\nThanks for watching, and for commenting STUDIO.",
+  "resource": {
+   "title": "The map of how Creative Studio is built",
+   "file": "studio-map.html",
+   "url": "https://hellachat.archie-419.workers.dev/g/studio",
+   "page": null,
+   "published": "2026-12-13T11:31:11.716Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-creative-studio-walkthrough-short",
+  "state": "posted",
+  "updated_at": "2026-12-13T11:31:11.716Z",
+  "created_at": "2026-12-12T16:49:49.840Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "live",
+   "id": 2,
+   "media": "18039770561665556",
+   "at": "2026-12-18T14:51:56.806Z"
+  },
+  "post_tries": {},
+  "post_errors": {},
+  "post_error": null,
+  "posting": null,
+  "cloud": {
+   "state": "ready",
+   "sig": "1359b1d0b6800e0c",
+   "at": "2026-12-13T11:28:23.673Z"
+  },
+  "posted_to": {
+   "instagram": {
+    "ig_media_id": "18039770561665556",
+    "ig_url": "https://www.instagram.com/reel/Dg5lJtUhM7n/",
+    "at": "2026-12-13T19:01:32.615Z"
+   }
+  },
+  "ig_media_id": "18039770561665556",
+  "ig_url": "https://www.instagram.com/reel/Dg5lJtUhM7n/",
+  "posted_at": "2026-12-15T10:50:16.762Z",
+  "posted_by": "HellaChat"
+ },
+ {
+  "id": "pmxknhbf4zvg2",
+  "project": "ab-systems-creative-studio-walkthrough-short",
+  "version": "proof-first",
+  "file": "media/trials/20261201-191919-proof-first.mp4",
+  "cover": "media/trials/20261201-191919-proof-first.jpg",
+  "trial": true,
+  "title": "Creative Studio walkthrough Short",
+  "at": "2026-12-13T20:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "This video was edited by software we built ourselves.\n\nEvery week we post. Every video used to mean the same job by hand: captions, colour, sound, then rounds of notes. So we built Creative Studio. Drop in the camera and screen recordings and it builds the first cut, in our own style.\n\nWant a change? Pause, type a note, hit Make these changes. A new version comes back.\n\nOff the shelf tools make you work their way. A custom one works yours.\n\nComment STUDIO and I'll send you the map of how it's built.\n\n#ABSystems #CustomSoftware #BuiltInHouse #SoftwareForTrades",
+  "keyword": "STUDIO",
+  "dm": "Hey! Here's the map of how our in house video software is built, step by step: {link}\n\nThanks for watching, and for commenting STUDIO.",
+  "resource": {
+   "title": "The map of how Creative Studio is built",
+   "file": "studio-map.html",
+   "url": "https://hellachat.archie-419.workers.dev/g/studio",
+   "page": null,
+   "published": "2026-12-13T11:31:11.906Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-creative-studio-walkthrough-short",
+  "state": "posted",
+  "updated_at": "2026-12-13T11:31:11.906Z",
+  "created_at": "2026-12-12T16:49:49.840Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "live",
+   "id": 3,
+   "media": "18152444524605015",
+   "at": "2026-12-18T14:51:56.957Z"
+  },
+  "post_tries": {},
+  "post_errors": {},
+  "post_error": null,
+  "posting": null,
+  "cloud": {
+   "state": "ready",
+   "sig": "8bf2fd2e7e799ca8",
+   "at": "2026-12-13T11:28:24.737Z"
+  },
+  "posted_to": {
+   "instagram": {
+    "ig_media_id": "18152444524605015",
+    "ig_url": "https://www.instagram.com/reel/Dg5sA9_u5lt/",
+    "at": "2026-12-13T20:01:32.647Z"
+   }
+  },
+  "ig_media_id": "18152444524605015",
+  "ig_url": "https://www.instagram.com/reel/Dg5sA9_u5lt/",
+  "posted_at": "2026-12-15T10:50:16.763Z",
+  "posted_by": "HellaChat"
+ },
+ {
+  "id": "pmxknhbf53n73",
+  "project": "ab-systems-creative-studio-walkthrough-short",
+  "version": "tight",
+  "file": "media/trials/20261201-191919-tight.mp4",
+  "cover": "media/trials/20261201-191919-tight.jpg",
+  "trial": true,
+  "title": "Creative Studio walkthrough Short",
+  "at": "2026-12-13T21:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "This video was edited by software we built ourselves.\n\nEvery week we post. Every video used to mean the same job by hand: captions, colour, sound, then rounds of notes. So we built Creative Studio. Drop in the camera and screen recordings and it builds the first cut, in our own style.\n\nWant a change? Pause, type a note, hit Make these changes. A new version comes back.\n\nOff the shelf tools make you work their way. A custom one works yours.\n\nComment STUDIO and I'll send you the map of how it's built.\n\n#ABSystems #CustomSoftware #BuiltInHouse #SoftwareForTrades",
+  "keyword": "STUDIO",
+  "dm": "Hey! Here's the map of how our in house video software is built, step by step: {link}\n\nThanks for watching, and for commenting STUDIO.",
+  "resource": {
+   "title": "The map of how Creative Studio is built",
+   "file": "studio-map.html",
+   "url": "https://hellachat.archie-419.workers.dev/g/studio",
+   "page": null,
+   "published": "2026-12-13T11:31:12.110Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-creative-studio-walkthrough-short",
+  "state": "posted",
+  "updated_at": "2026-12-13T11:31:12.110Z",
+  "created_at": "2026-12-12T16:49:49.840Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "live",
+   "id": 4,
+   "media": "18167844007499645",
+   "at": "2026-12-18T14:51:57.032Z"
+  },
+  "post_tries": {},
+  "post_errors": {},
+  "post_error": null,
+  "posting": null,
+  "cloud": {
+   "state": "ready",
+   "sig": "eb4b854e8c53bfdb",
+   "at": "2026-12-13T11:28:25.726Z"
+  },
+  "posted_to": {
+   "instagram": {
+    "ig_media_id": "18167844007499645",
+    "ig_url": "https://www.instagram.com/reel/Dg5y438t7Ez/",
+    "at": "2026-12-13T21:01:32.910Z"
+   }
+  },
+  "ig_media_id": "18167844007499645",
+  "ig_url": "https://www.instagram.com/reel/Dg5y438t7Ez/",
+  "posted_at": "2026-12-15T10:50:16.763Z",
+  "posted_by": "HellaChat"
+ },
+ {
+  "id": "pmxknhbf5nvs4",
+  "project": "ab-systems-creative-studio-walkthrough-short",
+  "version": "punch-in",
+  "file": "media/trials/20261201-191919-punch-in.mp4",
+  "cover": "media/trials/20261201-191919-punch-in.jpg",
+  "trial": true,
+  "title": "Creative Studio walkthrough Short",
+  "at": "2026-12-13T22:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "This video was edited by software we built ourselves.\n\nEvery week we post. Every video used to mean the same job by hand: captions, colour, sound, then rounds of notes. So we built Creative Studio. Drop in the camera and screen recordings and it builds the first cut, in our own style.\n\nWant a change? Pause, type a note, hit Make these changes. A new version comes back.\n\nOff the shelf tools make you work their way. A custom one works yours.\n\nComment STUDIO and I'll send you the map of how it's built.\n\n#ABSystems #CustomSoftware #BuiltInHouse #SoftwareForTrades",
+  "keyword": "STUDIO",
+  "dm": "Hey! Here's the map of how our in house video software is built, step by step: {link}\n\nThanks for watching, and for commenting STUDIO.",
+  "resource": {
+   "title": "The map of how Creative Studio is built",
+   "file": "studio-map.html",
+   "url": "https://hellachat.archie-419.workers.dev/g/studio",
+   "page": null,
+   "published": "2026-12-13T11:31:12.249Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-creative-studio-walkthrough-short",
+  "state": "posted",
+  "updated_at": "2026-12-13T11:31:12.249Z",
+  "created_at": "2026-12-12T16:49:49.840Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "live",
+   "id": 5,
+   "media": "18462950587132350",
+   "at": "2026-12-18T14:51:57.148Z"
+  },
+  "post_tries": {},
+  "post_errors": {},
+  "post_error": null,
+  "posting": null,
+  "cloud": {
+   "state": "ready",
+   "sig": "e8e4ee8778a80588",
+   "at": "2026-12-13T11:28:26.718Z"
+  },
+  "posted_to": {
+   "instagram": {
+    "ig_media_id": "18462950587132350",
+    "ig_url": "https://www.instagram.com/reel/Dg55v-nqSSg/",
+    "at": "2026-12-13T22:01:32.422Z"
+   }
+  },
+  "ig_media_id": "18462950587132350",
+  "ig_url": "https://www.instagram.com/reel/Dg55v-nqSSg/",
+  "posted_at": "2026-12-15T10:50:16.763Z",
+  "posted_by": "HellaChat"
+ },
+ {
+  "id": "pmxt21m6vb7a",
+  "project": "ab-systems-find-the-leak-short",
+  "version": "original",
+  "file": "media/final-v2.mp4",
+  "cover": "media/thumb.jpg",
+  "trial": true,
+  "title": "Find the leak before you buy the tool Short",
+  "at": "2026-12-19T18:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "Before you spend another penny on an AI tool, answer this first.\n\nPull up your last 10 enquiries. How many got a reply the same day? How many actually got a quote? And how many did you chase once that quote went out?\n\nAlmost half of UK small businesses use AI now, but only about one in five feel confident with it. Most are buying tools before they know what's actually broken. A chatbot won't fix a quote nobody has chased.\n\nNine times out of ten the fix is one boring step, not another app.\n\nComment LEAK and I'll send you the full leak finder.\n\n#ABSystems #SmallBusiness #BusinessOwner #AI",
+  "keyword": "LEAK",
+  "dm": "Here's the leak finder. Put in your last ten enquiries and it shows where they drop off and what to fix first. What kind of business is it for?",
+  "resource": {
+   "title": "The leak finder",
+   "file": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/leak",
+   "page": "https://claude.ai/artifact/UCrTYUTprWBK2ELjgTqvb3",
+   "published": "2026-12-18T14:51:04.870Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "auto": true,
+  "state": "scheduled",
+  "prepared": "done",
+  "created_at": "2026-12-18T13:59:40.951Z",
+  "updated_at": "2026-12-18T14:51:04.870Z",
+  "drafting": null,
+  "dm_sync": {
+   "state": "live",
+   "id": 6,
+   "media": "next",
+   "at": "2026-12-18T14:51:57.233Z"
+  },
+  "draft_error": null,
+  "drafted_at": "2026-12-18T14:00:11.405Z",
+  "dm_ask": false,
+  "batch": "trials-ab-systems-find-the-leak-short",
+  "cloud": {
+   "state": "ready",
+   "sig": "2cfdfa5c4fba05e5",
+   "at": "2026-12-18T14:49:29.137Z"
+  }
+ },
+ {
+  "id": "pmxt3tj5v2ct1",
+  "project": "ab-systems-find-the-leak-short",
+  "version": "hook-01",
+  "file": "media/trials/20261218-135015-hook-01.mp4",
+  "cover": "media/trials/20261218-135015-hook-01.jpg",
+  "trial": true,
+  "title": "Find the leak before you buy the tool Short",
+  "at": "2026-12-19T19:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "Before you spend another penny on an AI tool, answer this first.\n\nPull up your last 10 enquiries. How many got a reply the same day? How many actually got a quote? And how many did you chase once that quote went out?\n\nAlmost half of UK small businesses use AI now, but only about one in five feel confident with it. Most are buying tools before they know what's actually broken. A chatbot won't fix a quote nobody has chased.\n\nNine times out of ten the fix is one boring step, not another app.\n\nComment LEAK and I'll send you the full leak finder.\n\n#ABSystems #SmallBusiness #BusinessOwner #AI",
+  "keyword": "LEAK",
+  "dm": "Here's the leak finder. Put in your last ten enquiries and it shows where they drop off and what to fix first. What kind of business is it for?",
+  "dm_ask": false,
+  "resource": {
+   "title": "The leak finder",
+   "file": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/leak",
+   "page": "https://claude.ai/artifact/UCrTYUTprWBK2ELjgTqvb3",
+   "published": "2026-12-18T14:51:08.530Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-find-the-leak-short",
+  "state": "scheduled",
+  "updated_at": "2026-12-18T14:51:08.530Z",
+  "created_at": "2026-12-18T14:49:23.010Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "draft",
+   "id": 7,
+   "media": null,
+   "at": "2026-12-18T14:51:57.358Z"
+  },
+  "cloud": {
+   "state": "ready",
+   "sig": "19d3509731b6bfe0",
+   "at": "2026-12-18T14:49:35.196Z"
+  }
+ },
+ {
+  "id": "pmxt3tj5v0mt2",
+  "project": "ab-systems-find-the-leak-short",
+  "version": "hook-02",
+  "file": "media/trials/20261218-135015-hook-02.mp4",
+  "cover": "media/trials/20261218-135015-hook-02.jpg",
+  "trial": true,
+  "title": "Find the leak before you buy the tool Short",
+  "at": "2026-12-19T20:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "Before you spend another penny on an AI tool, answer this first.\n\nPull up your last 10 enquiries. How many got a reply the same day? How many actually got a quote? And how many did you chase once that quote went out?\n\nAlmost half of UK small businesses use AI now, but only about one in five feel confident with it. Most are buying tools before they know what's actually broken. A chatbot won't fix a quote nobody has chased.\n\nNine times out of ten the fix is one boring step, not another app.\n\nComment LEAK and I'll send you the full leak finder.\n\n#ABSystems #SmallBusiness #BusinessOwner #AI",
+  "keyword": "LEAK",
+  "dm": "Here's the leak finder. Put in your last ten enquiries and it shows where they drop off and what to fix first. What kind of business is it for?",
+  "dm_ask": false,
+  "resource": {
+   "title": "The leak finder",
+   "file": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/leak",
+   "page": "https://claude.ai/artifact/UCrTYUTprWBK2ELjgTqvb3",
+   "published": "2026-12-18T14:51:10.488Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-find-the-leak-short",
+  "state": "scheduled",
+  "updated_at": "2026-12-18T14:51:10.488Z",
+  "created_at": "2026-12-18T14:49:23.010Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "draft",
+   "id": 8,
+   "media": null,
+   "at": "2026-12-18T14:51:57.478Z"
+  },
+  "cloud": {
+   "state": "ready",
+   "sig": "aceb23ce84045ae7",
+   "at": "2026-12-18T14:49:39.802Z"
+  }
+ },
+ {
+  "id": "pmxt3tj5v6433",
+  "project": "ab-systems-find-the-leak-short",
+  "version": "hook-03",
+  "file": "media/trials/20261218-135015-hook-03.mp4",
+  "cover": "media/trials/20261218-135015-hook-03.jpg",
+  "trial": true,
+  "title": "Find the leak before you buy the tool Short",
+  "at": "2026-12-19T21:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "Before you spend another penny on an AI tool, answer this first.\n\nPull up your last 10 enquiries. How many got a reply the same day? How many actually got a quote? And how many did you chase once that quote went out?\n\nAlmost half of UK small businesses use AI now, but only about one in five feel confident with it. Most are buying tools before they know what's actually broken. A chatbot won't fix a quote nobody has chased.\n\nNine times out of ten the fix is one boring step, not another app.\n\nComment LEAK and I'll send you the full leak finder.\n\n#ABSystems #SmallBusiness #BusinessOwner #AI",
+  "keyword": "LEAK",
+  "dm": "Here's the leak finder. Put in your last ten enquiries and it shows where they drop off and what to fix first. What kind of business is it for?",
+  "dm_ask": false,
+  "resource": {
+   "title": "The leak finder",
+   "file": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/leak",
+   "page": "https://claude.ai/artifact/UCrTYUTprWBK2ELjgTqvb3",
+   "published": "2026-12-18T14:51:12.406Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-find-the-leak-short",
+  "state": "scheduled",
+  "updated_at": "2026-12-18T14:51:12.406Z",
+  "created_at": "2026-12-18T14:49:23.010Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "draft",
+   "id": 9,
+   "media": null,
+   "at": "2026-12-18T14:51:57.580Z"
+  },
+  "cloud": {
+   "state": "ready",
+   "sig": "6ec2931ee74dcdb4",
+   "at": "2026-12-18T14:49:44.576Z"
+  }
+ },
+ {
+  "id": "pmxt3tj5vmh94",
+  "project": "ab-systems-find-the-leak-short",
+  "version": "hook-04",
+  "file": "media/trials/20261218-135015-hook-04.mp4",
+  "cover": "media/trials/20261218-135015-hook-04.jpg",
+  "trial": true,
+  "title": "Find the leak before you buy the tool Short",
+  "at": "2026-12-19T22:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "Before you spend another penny on an AI tool, answer this first.\n\nPull up your last 10 enquiries. How many got a reply the same day? How many actually got a quote? And how many did you chase once that quote went out?\n\nAlmost half of UK small businesses use AI now, but only about one in five feel confident with it. Most are buying tools before they know what's actually broken. A chatbot won't fix a quote nobody has chased.\n\nNine times out of ten the fix is one boring step, not another app.\n\nComment LEAK and I'll send you the full leak finder.\n\n#ABSystems #SmallBusiness #BusinessOwner #AI",
+  "keyword": "LEAK",
+  "dm": "Here's the leak finder. Put in your last ten enquiries and it shows where they drop off and what to fix first. What kind of business is it for?",
+  "dm_ask": false,
+  "resource": {
+   "title": "The leak finder",
+   "file": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/leak",
+   "page": "https://claude.ai/artifact/UCrTYUTprWBK2ELjgTqvb3",
+   "published": "2026-12-18T14:51:14.361Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-find-the-leak-short",
+  "state": "scheduled",
+  "updated_at": "2026-12-18T14:51:14.361Z",
+  "created_at": "2026-12-18T14:49:23.010Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "draft",
+   "id": 10,
+   "media": null,
+   "at": "2026-12-18T14:51:57.674Z"
+  },
+  "cloud": {
+   "state": "ready",
+   "sig": "bf61d3d8e6147f70",
+   "at": "2026-12-18T14:49:50.273Z"
+  }
+ },
+ {
+  "id": "pmxt26unvpq7",
+  "project": "ab-systems-who-tells-the-team-short",
+  "version": "original",
+  "file": "media/final-v3.mp4",
+  "cover": "media/thumb.jpg",
+  "trial": true,
+  "title": "The sale's closed, who tells the team Short",
+  "at": "2026-12-20T18:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "Most jobs don't go wrong in the sale. They go wrong in the hour after it closes.\n\nDeal's done, sales are buzzing. Then whoever does the work gets a forwarded email with half the details, and ends up ringing the client to ask what's already been said.\n\nThe first week is when a client decides if they picked the right people.\n\nThe fix is one sheet, filled in before day one, so the team isn't starting from a forwarded email.\n\nComment HANDOFF and I'll send you the handover sheet.\n\n#ABSystems #SmallBusiness #BusinessOwner #Sales",
+  "keyword": "HANDOFF",
+  "dm": "Here's the handover sheet. Pick your business type and it gives you the fields your team needs before day one. Who does the handover in your business right now?",
+  "resource": {
+   "title": "Won-job handover sheet",
+   "file": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/handoff",
+   "page": "https://claude.ai/artifact/2e74mEgSi9ffpK7wMPejuR",
+   "published": "2026-12-18T14:51:16.333Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "auto": true,
+  "state": "scheduled",
+  "prepared": "done",
+  "created_at": "2026-12-18T14:03:45.211Z",
+  "updated_at": "2026-12-18T14:51:16.333Z",
+  "drafting": null,
+  "dm_sync": {
+   "state": "draft",
+   "id": 11,
+   "media": null,
+   "at": "2026-12-18T14:51:57.772Z"
+  },
+  "draft_error": null,
+  "drafted_at": "2026-12-18T14:04:36.966Z",
+  "dm_ask": false,
+  "batch": "trials-ab-systems-who-tells-the-team-short",
+  "cloud": {
+   "state": "ready",
+   "sig": "8db0b38440b2fa0d",
+   "at": "2026-12-18T14:49:55.525Z"
+  }
+ },
+ {
+  "id": "pmxt3tj61frl1",
+  "project": "ab-systems-who-tells-the-team-short",
+  "version": "hook-01",
+  "file": "media/trials/20261218-135315-hook-01.mp4",
+  "cover": "media/trials/20261218-135315-hook-01.jpg",
+  "trial": true,
+  "title": "The sale's closed, who tells the team Short",
+  "at": "2026-12-20T19:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "Most jobs don't go wrong in the sale. They go wrong in the hour after it closes.\n\nDeal's done, sales are buzzing. Then whoever does the work gets a forwarded email with half the details, and ends up ringing the client to ask what's already been said.\n\nThe first week is when a client decides if they picked the right people.\n\nThe fix is one sheet, filled in before day one, so the team isn't starting from a forwarded email.\n\nComment HANDOFF and I'll send you the handover sheet.\n\n#ABSystems #SmallBusiness #BusinessOwner #Sales",
+  "keyword": "HANDOFF",
+  "dm": "Here's the handover sheet. Pick your business type and it gives you the fields your team needs before day one. Who does the handover in your business right now?",
+  "dm_ask": false,
+  "resource": {
+   "title": "Won-job handover sheet",
+   "file": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/handoff",
+   "page": "https://claude.ai/artifact/2e74mEgSi9ffpK7wMPejuR",
+   "published": "2026-12-18T14:51:17.640Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-who-tells-the-team-short",
+  "state": "scheduled",
+  "updated_at": "2026-12-18T14:51:17.640Z",
+  "created_at": "2026-12-18T14:49:23.017Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "draft",
+   "id": 12,
+   "media": null,
+   "at": "2026-12-18T14:51:57.852Z"
+  },
+  "cloud": {
+   "state": "ready",
+   "sig": "426b99ac5d771333",
+   "at": "2026-12-18T14:49:59.896Z"
+  }
+ },
+ {
+  "id": "pmxt3tj617sv2",
+  "project": "ab-systems-who-tells-the-team-short",
+  "version": "hook-02",
+  "file": "media/trials/20261218-135315-hook-02.mp4",
+  "cover": "media/trials/20261218-135315-hook-02.jpg",
+  "trial": true,
+  "title": "The sale's closed, who tells the team Short",
+  "at": "2026-12-20T20:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "Most jobs don't go wrong in the sale. They go wrong in the hour after it closes.\n\nDeal's done, sales are buzzing. Then whoever does the work gets a forwarded email with half the details, and ends up ringing the client to ask what's already been said.\n\nThe first week is when a client decides if they picked the right people.\n\nThe fix is one sheet, filled in before day one, so the team isn't starting from a forwarded email.\n\nComment HANDOFF and I'll send you the handover sheet.\n\n#ABSystems #SmallBusiness #BusinessOwner #Sales",
+  "keyword": "HANDOFF",
+  "dm": "Here's the handover sheet. Pick your business type and it gives you the fields your team needs before day one. Who does the handover in your business right now?",
+  "dm_ask": false,
+  "resource": {
+   "title": "Won-job handover sheet",
+   "file": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/handoff",
+   "page": "https://claude.ai/artifact/2e74mEgSi9ffpK7wMPejuR",
+   "published": "2026-12-18T14:51:19.208Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-who-tells-the-team-short",
+  "state": "scheduled",
+  "updated_at": "2026-12-18T14:51:19.208Z",
+  "created_at": "2026-12-18T14:49:23.017Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "draft",
+   "id": 13,
+   "media": null,
+   "at": "2026-12-18T14:51:58.362Z"
+  },
+  "cloud": {
+   "state": "ready",
+   "sig": "07e366e7e1cd426a",
+   "at": "2026-12-18T14:50:04.952Z"
+  }
+ },
+ {
+  "id": "pmxt3tj61thf3",
+  "project": "ab-systems-who-tells-the-team-short",
+  "version": "hook-03",
+  "file": "media/trials/20261218-135315-hook-03.mp4",
+  "cover": "media/trials/20261218-135315-hook-03.jpg",
+  "trial": true,
+  "title": "The sale's closed, who tells the team Short",
+  "at": "2026-12-20T21:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "Most jobs don't go wrong in the sale. They go wrong in the hour after it closes.\n\nDeal's done, sales are buzzing. Then whoever does the work gets a forwarded email with half the details, and ends up ringing the client to ask what's already been said.\n\nThe first week is when a client decides if they picked the right people.\n\nThe fix is one sheet, filled in before day one, so the team isn't starting from a forwarded email.\n\nComment HANDOFF and I'll send you the handover sheet.\n\n#ABSystems #SmallBusiness #BusinessOwner #Sales",
+  "keyword": "HANDOFF",
+  "dm": "Here's the handover sheet. Pick your business type and it gives you the fields your team needs before day one. Who does the handover in your business right now?",
+  "dm_ask": false,
+  "resource": {
+   "title": "Won-job handover sheet",
+   "file": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/handoff",
+   "page": "https://claude.ai/artifact/2e74mEgSi9ffpK7wMPejuR",
+   "published": "2026-12-18T14:51:20.783Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-who-tells-the-team-short",
+  "state": "scheduled",
+  "updated_at": "2026-12-18T14:51:20.783Z",
+  "created_at": "2026-12-18T14:49:23.017Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "draft",
+   "id": 14,
+   "media": null,
+   "at": "2026-12-18T14:51:58.528Z"
+  },
+  "cloud": {
+   "state": "ready",
+   "sig": "97f27a79655057eb",
+   "at": "2026-12-18T14:50:09.798Z"
+  }
+ },
+ {
+  "id": "pmxt3tj617tl4",
+  "project": "ab-systems-who-tells-the-team-short",
+  "version": "hook-04",
+  "file": "media/trials/20261218-135315-hook-04.mp4",
+  "cover": "media/trials/20261218-135315-hook-04.jpg",
+  "trial": true,
+  "title": "The sale's closed, who tells the team Short",
+  "at": "2026-12-20T22:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "Most jobs don't go wrong in the sale. They go wrong in the hour after it closes.\n\nDeal's done, sales are buzzing. Then whoever does the work gets a forwarded email with half the details, and ends up ringing the client to ask what's already been said.\n\nThe first week is when a client decides if they picked the right people.\n\nThe fix is one sheet, filled in before day one, so the team isn't starting from a forwarded email.\n\nComment HANDOFF and I'll send you the handover sheet.\n\n#ABSystems #SmallBusiness #BusinessOwner #Sales",
+  "keyword": "HANDOFF",
+  "dm": "Here's the handover sheet. Pick your business type and it gives you the fields your team needs before day one. Who does the handover in your business right now?",
+  "dm_ask": false,
+  "resource": {
+   "title": "Won-job handover sheet",
+   "file": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/handoff",
+   "page": "https://claude.ai/artifact/2e74mEgSi9ffpK7wMPejuR",
+   "published": "2026-12-18T14:51:22.102Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-who-tells-the-team-short",
+  "state": "scheduled",
+  "updated_at": "2026-12-18T14:51:22.102Z",
+  "created_at": "2026-12-18T14:49:23.017Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "draft",
+   "id": 15,
+   "media": null,
+   "at": "2026-12-18T14:51:58.613Z"
+  },
+  "cloud": {
+   "state": "ready",
+   "sig": "c3f428359f541198",
+   "at": "2026-12-18T14:50:14.605Z"
+  }
+ },
+ {
+  "id": "pmxt3pfn6mew",
+  "project": "ab-systems-sales-team-again-short",
+  "version": "original",
+  "file": "media/final-v5.mp4",
+  "cover": "media/thumb.jpg",
+  "trial": true,
+  "title": "If I ran a sales team again Short",
+  "at": "2026-12-21T18:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "I spent six years as a head setter. If I was building a sales team again, this is what I'd fix before I hired a single person.\n\nA lead comes in at 9.02am. Your setter gets round to calling them by 4.30. By then they've already gone cold or booked with someone else.\n\nSo the first decision is one owner and one timer on every lead. Then texts and emails from the second they say yes, each one adding something useful, so by the time they're on the call they already trust you.\n\nSame leads, same team. That's how we took our show rate from 40% to 85%.\n\nComment SETTER and I'll send you the board.\n\n#ABSystems #SmallBusiness #SalesTeam #LeadGen",
+  "keyword": "SETTER",
+  "dm": "Here's the setter board from the video. It runs on sample data so you can see how it works, then swap in yours. How many leads a week does your team handle?",
+  "resource": {
+   "title": "The setter board",
+   "file": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/setter",
+   "page": "https://claude.ai/artifact/8VhEE6Jmd2shc7aGzE1QE4",
+   "published": "2026-12-18T14:51:23.689Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "auto": true,
+  "state": "scheduled",
+  "prepared": "done",
+  "created_at": "2026-12-18T14:46:11.826Z",
+  "updated_at": "2026-12-18T14:51:23.690Z",
+  "drafting": null,
+  "dm_sync": {
+   "state": "draft",
+   "id": 16,
+   "media": null,
+   "at": "2026-12-18T14:51:58.721Z"
+  },
+  "draft_error": null,
+  "drafted_at": "2026-12-18T14:46:39.338Z",
+  "dm_ask": false,
+  "batch": "trials-ab-systems-sales-team-again-short",
+  "cloud": {
+   "state": "ready",
+   "sig": "ddedc4f41d8d4dc1",
+   "at": "2026-12-18T14:50:21.949Z"
+  }
+ },
+ {
+  "id": "pmxt3tj66lax1",
+  "project": "ab-systems-sales-team-again-short",
+  "version": "hook-01",
+  "file": "media/trials/20261218-144816-hook-01.mp4",
+  "cover": "media/trials/20261218-144816-hook-01.jpg",
+  "trial": true,
+  "title": "If I ran a sales team again Short",
+  "at": "2026-12-21T19:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "I spent six years as a head setter. If I was building a sales team again, this is what I'd fix before I hired a single person.\n\nA lead comes in at 9.02am. Your setter gets round to calling them by 4.30. By then they've already gone cold or booked with someone else.\n\nSo the first decision is one owner and one timer on every lead. Then texts and emails from the second they say yes, each one adding something useful, so by the time they're on the call they already trust you.\n\nSame leads, same team. That's how we took our show rate from 40% to 85%.\n\nComment SETTER and I'll send you the board.\n\n#ABSystems #SmallBusiness #SalesTeam #LeadGen",
+  "keyword": "SETTER",
+  "dm": "Here's the setter board from the video. It runs on sample data so you can see how it works, then swap in yours. How many leads a week does your team handle?",
+  "dm_ask": false,
+  "resource": {
+   "title": "The setter board",
+   "file": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/setter",
+   "page": "https://claude.ai/artifact/8VhEE6Jmd2shc7aGzE1QE4",
+   "published": "2026-12-18T14:51:25.296Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-sales-team-again-short",
+  "state": "scheduled",
+  "updated_at": "2026-12-18T14:51:25.296Z",
+  "created_at": "2026-12-18T14:49:23.022Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "draft",
+   "id": 17,
+   "media": null,
+   "at": "2026-12-18T14:51:58.827Z"
+  },
+  "cloud": {
+   "state": "ready",
+   "sig": "ce7eed726de3bdd4",
+   "at": "2026-12-18T14:50:28.032Z"
+  }
+ },
+ {
+  "id": "pmxt3tj66edo2",
+  "project": "ab-systems-sales-team-again-short",
+  "version": "hook-02",
+  "file": "media/trials/20261218-144816-hook-02.mp4",
+  "cover": "media/trials/20261218-144816-hook-02.jpg",
+  "trial": true,
+  "title": "If I ran a sales team again Short",
+  "at": "2026-12-21T20:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "I spent six years as a head setter. If I was building a sales team again, this is what I'd fix before I hired a single person.\n\nA lead comes in at 9.02am. Your setter gets round to calling them by 4.30. By then they've already gone cold or booked with someone else.\n\nSo the first decision is one owner and one timer on every lead. Then texts and emails from the second they say yes, each one adding something useful, so by the time they're on the call they already trust you.\n\nSame leads, same team. That's how we took our show rate from 40% to 85%.\n\nComment SETTER and I'll send you the board.\n\n#ABSystems #SmallBusiness #SalesTeam #LeadGen",
+  "keyword": "SETTER",
+  "dm": "Here's the setter board from the video. It runs on sample data so you can see how it works, then swap in yours. How many leads a week does your team handle?",
+  "dm_ask": false,
+  "resource": {
+   "title": "The setter board",
+   "file": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/setter",
+   "page": "https://claude.ai/artifact/8VhEE6Jmd2shc7aGzE1QE4",
+   "published": "2026-12-18T14:51:26.620Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-sales-team-again-short",
+  "state": "scheduled",
+  "updated_at": "2026-12-18T14:51:26.620Z",
+  "created_at": "2026-12-18T14:49:23.022Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "draft",
+   "id": 18,
+   "media": null,
+   "at": "2026-12-18T14:51:58.904Z"
+  },
+  "cloud": {
+   "state": "ready",
+   "sig": "c67cd0c760dc74f0",
+   "at": "2026-12-18T14:50:33.958Z"
+  }
+ },
+ {
+  "id": "pmxt3tj66tuw3",
+  "project": "ab-systems-sales-team-again-short",
+  "version": "hook-03",
+  "file": "media/trials/20261218-144816-hook-03.mp4",
+  "cover": "media/trials/20261218-144816-hook-03.jpg",
+  "trial": true,
+  "title": "If I ran a sales team again Short",
+  "at": "2026-12-21T21:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "I spent six years as a head setter. If I was building a sales team again, this is what I'd fix before I hired a single person.\n\nA lead comes in at 9.02am. Your setter gets round to calling them by 4.30. By then they've already gone cold or booked with someone else.\n\nSo the first decision is one owner and one timer on every lead. Then texts and emails from the second they say yes, each one adding something useful, so by the time they're on the call they already trust you.\n\nSame leads, same team. That's how we took our show rate from 40% to 85%.\n\nComment SETTER and I'll send you the board.\n\n#ABSystems #SmallBusiness #SalesTeam #LeadGen",
+  "keyword": "SETTER",
+  "dm": "Here's the setter board from the video. It runs on sample data so you can see how it works, then swap in yours. How many leads a week does your team handle?",
+  "dm_ask": false,
+  "resource": {
+   "title": "The setter board",
+   "file": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/setter",
+   "page": "https://claude.ai/artifact/8VhEE6Jmd2shc7aGzE1QE4",
+   "published": "2026-12-18T14:51:28.323Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-sales-team-again-short",
+  "state": "scheduled",
+  "updated_at": "2026-12-18T14:51:28.323Z",
+  "created_at": "2026-12-18T14:49:23.022Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "draft",
+   "id": 19,
+   "media": null,
+   "at": "2026-12-18T14:51:59.052Z"
+  },
+  "cloud": {
+   "state": "ready",
+   "sig": "f90e0ccabb3c5ea4",
+   "at": "2026-12-18T14:50:39.902Z"
+  }
+ },
+ {
+  "id": "pmxt3tj66zmr4",
+  "project": "ab-systems-sales-team-again-short",
+  "version": "hook-04",
+  "file": "media/trials/20261218-144816-hook-04.mp4",
+  "cover": "media/trials/20261218-144816-hook-04.jpg",
+  "trial": true,
+  "title": "If I ran a sales team again Short",
+  "at": "2026-12-21T22:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "I spent six years as a head setter. If I was building a sales team again, this is what I'd fix before I hired a single person.\n\nA lead comes in at 9.02am. Your setter gets round to calling them by 4.30. By then they've already gone cold or booked with someone else.\n\nSo the first decision is one owner and one timer on every lead. Then texts and emails from the second they say yes, each one adding something useful, so by the time they're on the call they already trust you.\n\nSame leads, same team. That's how we took our show rate from 40% to 85%.\n\nComment SETTER and I'll send you the board.\n\n#ABSystems #SmallBusiness #SalesTeam #LeadGen",
+  "keyword": "SETTER",
+  "dm": "Here's the setter board from the video. It runs on sample data so you can see how it works, then swap in yours. How many leads a week does your team handle?",
+  "dm_ask": false,
+  "resource": {
+   "title": "The setter board",
+   "file": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/setter",
+   "page": "https://claude.ai/artifact/8VhEE6Jmd2shc7aGzE1QE4",
+   "published": "2026-12-18T14:51:29.741Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-sales-team-again-short",
+  "state": "scheduled",
+  "updated_at": "2026-12-18T14:51:29.741Z",
+  "created_at": "2026-12-18T14:49:23.022Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "draft",
+   "id": 20,
+   "media": null,
+   "at": "2026-12-18T14:51:59.130Z"
+  },
+  "cloud": {
+   "state": "ready",
+   "sig": "6e55bcc8cf2eeff1",
+   "at": "2026-12-18T14:50:45.653Z"
+  }
+ },
+ {
+  "id": "pmxt20ld1cq5",
+  "project": "ab-systems-2026-wrapped-short",
+  "version": "original",
+  "file": "media/final-v2.mp4",
+  "cover": "media/thumb.jpg",
+  "trial": true,
+  "title": "Your business's 2026 Wrapped Short",
+  "at": "2026-12-28T18:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "Everyone's posting their Wrapped right now. Yours is nice. Your business had a year too.\n\nIt comes down to five numbers: enquiries in, replied to the same day, quoted, won, and where those wins came from. Could you pull those up in under a minute?\n\nThe gap between replying and winning is where next year's growth is sitting, and knowing your top source tells you where to spend in January.\n\nYou don't need fancy software for this. A spreadsheet is more than fine.\n\nComment WRAPPED and I'll send you the builder. Pop your five numbers in and it makes your year card.\n\n#ABSystems #SmallBusiness #2026Wrapped #BusinessOwner",
+  "keyword": "WRAPPED",
+  "dm": "Here's your Wrapped builder. Five numbers, and it makes your year card and shows where most enquiries dropped off. What was your best month this year?",
+  "resource": {
+   "title": "Your 2026 Wrapped builder",
+   "file": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/wrapped",
+   "page": "https://claude.ai/artifact/PNVxhxKm46ZMQiRS3AmUJK",
+   "published": "2026-12-18T14:51:31.108Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "auto": true,
+  "state": "scheduled",
+  "prepared": "done",
+  "created_at": "2026-12-18T13:58:53.221Z",
+  "updated_at": "2026-12-18T14:51:31.108Z",
+  "drafting": null,
+  "dm_sync": {
+   "state": "draft",
+   "id": 21,
+   "media": null,
+   "at": "2026-12-18T14:51:59.244Z"
+  },
+  "draft_error": null,
+  "drafted_at": "2026-12-18T13:59:23.449Z",
+  "dm_ask": false,
+  "batch": "trials-ab-systems-2026-wrapped-short",
+  "cloud": {
+   "state": "ready",
+   "sig": "3c479f535994e1b7",
+   "at": "2026-12-18T14:50:53.001Z"
+  }
+ },
+ {
+  "id": "pmxt3tj6iti01",
+  "project": "ab-systems-2026-wrapped-short",
+  "version": "hook-01",
+  "file": "media/trials/20261218-135156-hook-01.mp4",
+  "cover": "media/trials/20261218-135156-hook-01.jpg",
+  "trial": true,
+  "title": "Your business's 2026 Wrapped Short",
+  "at": "2026-12-28T19:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "Everyone's posting their Wrapped right now. Yours is nice. Your business had a year too.\n\nIt comes down to five numbers: enquiries in, replied to the same day, quoted, won, and where those wins came from. Could you pull those up in under a minute?\n\nThe gap between replying and winning is where next year's growth is sitting, and knowing your top source tells you where to spend in January.\n\nYou don't need fancy software for this. A spreadsheet is more than fine.\n\nComment WRAPPED and I'll send you the builder. Pop your five numbers in and it makes your year card.\n\n#ABSystems #SmallBusiness #2026Wrapped #BusinessOwner",
+  "keyword": "WRAPPED",
+  "dm": "Here's your Wrapped builder. Five numbers, and it makes your year card and shows where most enquiries dropped off. What was your best month this year?",
+  "dm_ask": false,
+  "resource": {
+   "title": "Your 2026 Wrapped builder",
+   "file": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/wrapped",
+   "page": "https://claude.ai/artifact/PNVxhxKm46ZMQiRS3AmUJK",
+   "published": "2026-12-18T14:51:32.596Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-2026-wrapped-short",
+  "state": "scheduled",
+  "updated_at": "2026-12-18T14:51:32.596Z",
+  "created_at": "2026-12-18T14:49:23.034Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "draft",
+   "id": 22,
+   "media": null,
+   "at": "2026-12-18T14:51:59.322Z"
+  },
+  "cloud": {
+   "state": "ready",
+   "sig": "d5a737e3ac9b0dd0",
+   "at": "2026-12-18T14:50:57.036Z"
+  }
+ },
+ {
+  "id": "pmxt3tj6izt02",
+  "project": "ab-systems-2026-wrapped-short",
+  "version": "hook-02",
+  "file": "media/trials/20261218-135156-hook-02.mp4",
+  "cover": "media/trials/20261218-135156-hook-02.jpg",
+  "trial": true,
+  "title": "Your business's 2026 Wrapped Short",
+  "at": "2026-12-28T20:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "Everyone's posting their Wrapped right now. Yours is nice. Your business had a year too.\n\nIt comes down to five numbers: enquiries in, replied to the same day, quoted, won, and where those wins came from. Could you pull those up in under a minute?\n\nThe gap between replying and winning is where next year's growth is sitting, and knowing your top source tells you where to spend in January.\n\nYou don't need fancy software for this. A spreadsheet is more than fine.\n\nComment WRAPPED and I'll send you the builder. Pop your five numbers in and it makes your year card.\n\n#ABSystems #SmallBusiness #2026Wrapped #BusinessOwner",
+  "keyword": "WRAPPED",
+  "dm": "Here's your Wrapped builder. Five numbers, and it makes your year card and shows where most enquiries dropped off. What was your best month this year?",
+  "dm_ask": false,
+  "resource": {
+   "title": "Your 2026 Wrapped builder",
+   "file": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/wrapped",
+   "page": "https://claude.ai/artifact/PNVxhxKm46ZMQiRS3AmUJK",
+   "published": "2026-12-18T14:51:34.505Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-2026-wrapped-short",
+  "state": "scheduled",
+  "updated_at": "2026-12-18T14:51:34.505Z",
+  "created_at": "2026-12-18T14:49:23.034Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "draft",
+   "id": 23,
+   "media": null,
+   "at": "2026-12-18T14:51:59.423Z"
+  },
+  "cloud": {
+   "state": "ready",
+   "sig": "5b6c1589765f0929",
+   "at": "2026-12-18T14:51:00.762Z"
+  }
+ },
+ {
+  "id": "pmxt3tj6ig703",
+  "project": "ab-systems-2026-wrapped-short",
+  "version": "hook-03",
+  "file": "media/trials/20261218-135156-hook-03.mp4",
+  "cover": "media/trials/20261218-135156-hook-03.jpg",
+  "trial": true,
+  "title": "Your business's 2026 Wrapped Short",
+  "at": "2026-12-28T21:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "Everyone's posting their Wrapped right now. Yours is nice. Your business had a year too.\n\nIt comes down to five numbers: enquiries in, replied to the same day, quoted, won, and where those wins came from. Could you pull those up in under a minute?\n\nThe gap between replying and winning is where next year's growth is sitting, and knowing your top source tells you where to spend in January.\n\nYou don't need fancy software for this. A spreadsheet is more than fine.\n\nComment WRAPPED and I'll send you the builder. Pop your five numbers in and it makes your year card.\n\n#ABSystems #SmallBusiness #2026Wrapped #BusinessOwner",
+  "keyword": "WRAPPED",
+  "dm": "Here's your Wrapped builder. Five numbers, and it makes your year card and shows where most enquiries dropped off. What was your best month this year?",
+  "dm_ask": false,
+  "resource": {
+   "title": "Your 2026 Wrapped builder",
+   "file": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/wrapped",
+   "page": "https://claude.ai/artifact/PNVxhxKm46ZMQiRS3AmUJK",
+   "published": "2026-12-18T14:51:35.986Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-2026-wrapped-short",
+  "state": "scheduled",
+  "updated_at": "2026-12-18T14:51:35.986Z",
+  "created_at": "2026-12-18T14:49:23.034Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "draft",
+   "id": 24,
+   "media": null,
+   "at": "2026-12-18T14:51:59.578Z"
+  },
+  "cloud": {
+   "state": "ready",
+   "sig": "7af148473c89cc7f",
+   "at": "2026-12-18T14:51:05.580Z"
+  }
+ },
+ {
+  "id": "pmxt3tj6icbg4",
+  "project": "ab-systems-2026-wrapped-short",
+  "version": "hook-04",
+  "file": "media/trials/20261218-135156-hook-04.mp4",
+  "cover": "media/trials/20261218-135156-hook-04.jpg",
+  "trial": true,
+  "title": "Your business's 2026 Wrapped Short",
+  "at": "2026-12-28T22:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "Everyone's posting their Wrapped right now. Yours is nice. Your business had a year too.\n\nIt comes down to five numbers: enquiries in, replied to the same day, quoted, won, and where those wins came from. Could you pull those up in under a minute?\n\nThe gap between replying and winning is where next year's growth is sitting, and knowing your top source tells you where to spend in January.\n\nYou don't need fancy software for this. A spreadsheet is more than fine.\n\nComment WRAPPED and I'll send you the builder. Pop your five numbers in and it makes your year card.\n\n#ABSystems #SmallBusiness #2026Wrapped #BusinessOwner",
+  "keyword": "WRAPPED",
+  "dm": "Here's your Wrapped builder. Five numbers, and it makes your year card and shows where most enquiries dropped off. What was your best month this year?",
+  "dm_ask": false,
+  "resource": {
+   "title": "Your 2026 Wrapped builder",
+   "file": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/wrapped",
+   "page": "https://claude.ai/artifact/PNVxhxKm46ZMQiRS3AmUJK",
+   "published": "2026-12-18T14:51:37.390Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-2026-wrapped-short",
+  "state": "scheduled",
+  "updated_at": "2026-12-18T14:51:37.390Z",
+  "created_at": "2026-12-18T14:49:23.034Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "draft",
+   "id": 25,
+   "media": null,
+   "at": "2026-12-18T14:51:59.672Z"
+  },
+  "cloud": {
+   "state": "ready",
+   "sig": "984209a7a83f161f",
+   "at": "2026-12-18T14:51:29.177Z"
+  }
+ }
+]

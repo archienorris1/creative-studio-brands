@@ -33,7 +33,7 @@
   "dm_sync": {
    "state": "needs",
    "note": "Add the public link to the giveaway",
-   "at": "2026-12-18T14:51:56.723Z"
+   "at": "2026-12-18T18:11:53.704Z"
   }
  },
  {
@@ -73,7 +73,7 @@
    "state": "live",
    "id": 1,
    "media": "18032696651871994",
-   "at": "2026-12-18T14:51:56.723Z"
+   "at": "2026-12-18T18:11:53.704Z"
   },
   "posting": null,
   "posted_to": {
@@ -129,7 +129,7 @@
    "state": "live",
    "id": 2,
    "media": "18039770561665556",
-   "at": "2026-12-18T14:51:56.806Z"
+   "at": "2026-12-18T18:11:53.877Z"
   },
   "post_tries": {},
   "post_errors": {},
@@ -185,7 +185,7 @@
    "state": "live",
    "id": 3,
    "media": "18152444524605015",
-   "at": "2026-12-18T14:51:56.957Z"
+   "at": "2026-12-18T18:11:54.004Z"
   },
   "post_tries": {},
   "post_errors": {},
@@ -241,7 +241,7 @@
    "state": "live",
    "id": 4,
    "media": "18167844007499645",
-   "at": "2026-12-18T14:51:57.032Z"
+   "at": "2026-12-18T18:11:54.125Z"
   },
   "post_tries": {},
   "post_errors": {},
@@ -297,7 +297,7 @@
    "state": "live",
    "id": 5,
    "media": "18462950587132350",
-   "at": "2026-12-18T14:51:57.148Z"
+   "at": "2026-12-18T18:11:54.247Z"
   },
   "post_tries": {},
   "post_errors": {},
@@ -354,7 +354,7 @@
    "state": "live",
    "id": 6,
    "media": "next",
-   "at": "2026-12-18T14:51:57.233Z"
+   "at": "2026-12-18T18:11:54.389Z"
   },
   "draft_error": null,
   "drafted_at": "2026-12-18T14:00:11.405Z",
@@ -400,7 +400,7 @@
    "state": "draft",
    "id": 7,
    "media": null,
-   "at": "2026-12-18T14:51:57.358Z"
+   "at": "2026-12-18T18:11:54.532Z"
   },
   "cloud": {
    "state": "ready",
@@ -442,7 +442,7 @@
    "state": "draft",
    "id": 8,
    "media": null,
-   "at": "2026-12-18T14:51:57.478Z"
+   "at": "2026-12-18T18:11:54.639Z"
   },
   "cloud": {
    "state": "ready",
@@ -484,7 +484,7 @@
    "state": "draft",
    "id": 9,
    "media": null,
-   "at": "2026-12-18T14:51:57.580Z"
+   "at": "2026-12-18T18:11:54.741Z"
   },
   "cloud": {
    "state": "ready",
@@ -526,7 +526,7 @@
    "state": "draft",
    "id": 10,
    "media": null,
-   "at": "2026-12-18T14:51:57.674Z"
+   "at": "2026-12-18T18:11:54.930Z"
   },
   "cloud": {
    "state": "ready",
@@ -568,7 +568,7 @@
    "state": "draft",
    "id": 11,
    "media": null,
-   "at": "2026-12-18T14:51:57.772Z"
+   "at": "2026-12-18T18:11:55.110Z"
   },
   "draft_error": null,
   "drafted_at": "2026-12-18T14:04:36.966Z",
@@ -614,7 +614,7 @@
    "state": "draft",
    "id": 12,
    "media": null,
-   "at": "2026-12-18T14:51:57.852Z"
+   "at": "2026-12-18T18:11:55.217Z"
   },
   "cloud": {
    "state": "ready",
@@ -656,7 +656,7 @@
    "state": "draft",
    "id": 13,
    "media": null,
-   "at": "2026-12-18T14:51:58.362Z"
+   "at": "2026-12-18T18:11:55.333Z"
   },
   "cloud": {
    "state": "ready",
@@ -698,7 +698,7 @@
    "state": "draft",
    "id": 14,
    "media": null,
-   "at": "2026-12-18T14:51:58.528Z"
+   "at": "2026-12-18T18:11:55.447Z"
   },
   "cloud": {
    "state": "ready",
@@ -740,7 +740,7 @@
    "state": "draft",
    "id": 15,
    "media": null,
-   "at": "2026-12-18T14:51:58.613Z"
+   "at": "2026-12-18T18:11:55.554Z"
   },
   "cloud": {
    "state": "ready",
@@ -782,7 +782,7 @@
    "state": "draft",
    "id": 16,
    "media": null,
-   "at": "2026-12-18T14:51:58.721Z"
+   "at": "2026-12-18T18:11:55.676Z"
   },
   "draft_error": null,
   "drafted_at": "2026-12-18T14:46:39.338Z",
@@ -828,7 +828,7 @@
    "state": "draft",
    "id": 17,
    "media": null,
-   "at": "2026-12-18T14:51:58.827Z"
+   "at": "2026-12-18T18:11:55.777Z"
   },
   "cloud": {
    "state": "ready",
@@ -870,7 +870,7 @@
    "state": "draft",
    "id": 18,
    "media": null,
-   "at": "2026-12-18T14:51:58.904Z"
+   "at": "2026-12-18T18:11:55.969Z"
   },
   "cloud": {
    "state": "ready",
@@ -912,7 +912,7 @@
    "state": "draft",
    "id": 19,
    "media": null,
-   "at": "2026-12-18T14:51:59.052Z"
+   "at": "2026-12-18T18:11:56.076Z"
   },
   "cloud": {
    "state": "ready",
@@ -954,7 +954,7 @@
    "state": "draft",
    "id": 20,
    "media": null,
-   "at": "2026-12-18T14:51:59.130Z"
+   "at": "2026-12-18T18:11:56.181Z"
   },
   "cloud": {
    "state": "ready",
@@ -970,7 +970,7 @@
   "cover": "media/thumb.jpg",
   "trial": true,
   "title": "Your business's 2026 Wrapped Short",
-  "at": "2026-12-28T18:00",
+  "at": "2026-12-22T18:00",
   "platforms": [
    "instagram"
   ],
@@ -990,13 +990,13 @@
   "state": "scheduled",
   "prepared": "done",
   "created_at": "2026-12-18T13:58:53.221Z",
-  "updated_at": "2026-12-18T14:51:31.108Z",
+  "updated_at": "2026-12-18T18:11:40.240Z",
   "drafting": null,
   "dm_sync": {
    "state": "draft",
    "id": 21,
    "media": null,
-   "at": "2026-12-18T14:51:59.244Z"
+   "at": "2026-12-18T18:11:56.292Z"
   },
   "draft_error": null,
   "drafted_at": "2026-12-18T13:59:23.449Z",
@@ -1004,8 +1004,8 @@
   "batch": "trials-ab-systems-2026-wrapped-short",
   "cloud": {
    "state": "ready",
-   "sig": "3c479f535994e1b7",
-   "at": "2026-12-18T14:50:53.001Z"
+   "sig": "bcb33fa03945b9e9",
+   "at": "2026-12-18T18:11:40.739Z"
   }
  },
  {
@@ -1016,7 +1016,7 @@
   "cover": "media/trials/20261218-135156-hook-01.jpg",
   "trial": true,
   "title": "Your business's 2026 Wrapped Short",
-  "at": "2026-12-28T19:00",
+  "at": "2026-12-22T19:00",
   "platforms": [
    "instagram"
   ],
@@ -1035,19 +1035,19 @@
   "collaborators": [],
   "batch": "trials-ab-systems-2026-wrapped-short",
   "state": "scheduled",
-  "updated_at": "2026-12-18T14:51:32.596Z",
+  "updated_at": "2026-12-18T18:11:40.245Z",
   "created_at": "2026-12-18T14:49:23.034Z",
   "auto": true,
   "dm_sync": {
    "state": "draft",
    "id": 22,
    "media": null,
-   "at": "2026-12-18T14:51:59.322Z"
+   "at": "2026-12-18T18:11:56.407Z"
   },
   "cloud": {
    "state": "ready",
-   "sig": "d5a737e3ac9b0dd0",
-   "at": "2026-12-18T14:50:57.036Z"
+   "sig": "9592ac27431efa5a",
+   "at": "2026-12-18T18:11:40.885Z"
   }
  },
  {
@@ -1058,7 +1058,7 @@
   "cover": "media/trials/20261218-135156-hook-02.jpg",
   "trial": true,
   "title": "Your business's 2026 Wrapped Short",
-  "at": "2026-12-28T20:00",
+  "at": "2026-12-22T20:00",
   "platforms": [
    "instagram"
   ],
@@ -1077,19 +1077,19 @@
   "collaborators": [],
   "batch": "trials-ab-systems-2026-wrapped-short",
   "state": "scheduled",
-  "updated_at": "2026-12-18T14:51:34.505Z",
+  "updated_at": "2026-12-18T18:11:40.247Z",
   "created_at": "2026-12-18T14:49:23.034Z",
   "auto": true,
   "dm_sync": {
    "state": "draft",
    "id": 23,
    "media": null,
-   "at": "2026-12-18T14:51:59.423Z"
+   "at": "2026-12-18T18:11:56.514Z"
   },
   "cloud": {
    "state": "ready",
-   "sig": "5b6c1589765f0929",
-   "at": "2026-12-18T14:51:00.762Z"
+   "sig": "0fc9e3ebb28a7185",
+   "at": "2026-12-18T18:11:41.078Z"
   }
  },
  {
@@ -1100,7 +1100,7 @@
   "cover": "media/trials/20261218-135156-hook-03.jpg",
   "trial": true,
   "title": "Your business's 2026 Wrapped Short",
-  "at": "2026-12-28T21:00",
+  "at": "2026-12-22T21:00",
   "platforms": [
    "instagram"
   ],
@@ -1119,19 +1119,19 @@
   "collaborators": [],
   "batch": "trials-ab-systems-2026-wrapped-short",
   "state": "scheduled",
-  "updated_at": "2026-12-18T14:51:35.986Z",
+  "updated_at": "2026-12-18T18:11:40.249Z",
   "created_at": "2026-12-18T14:49:23.034Z",
   "auto": true,
   "dm_sync": {
    "state": "draft",
    "id": 24,
    "media": null,
-   "at": "2026-12-18T14:51:59.578Z"
+   "at": "2026-12-18T18:11:56.624Z"
   },
   "cloud": {
    "state": "ready",
-   "sig": "7af148473c89cc7f",
-   "at": "2026-12-18T14:51:05.580Z"
+   "sig": "91c09c4d4bbf7a52",
+   "at": "2026-12-18T18:11:41.295Z"
   }
  },
  {
@@ -1142,7 +1142,7 @@
   "cover": "media/trials/20261218-135156-hook-04.jpg",
   "trial": true,
   "title": "Your business's 2026 Wrapped Short",
-  "at": "2026-12-28T22:00",
+  "at": "2026-12-22T22:00",
   "platforms": [
    "instagram"
   ],
@@ -1161,19 +1161,19 @@
   "collaborators": [],
   "batch": "trials-ab-systems-2026-wrapped-short",
   "state": "scheduled",
-  "updated_at": "2026-12-18T14:51:37.390Z",
+  "updated_at": "2026-12-18T18:11:40.251Z",
   "created_at": "2026-12-18T14:49:23.034Z",
   "auto": true,
   "dm_sync": {
    "state": "draft",
    "id": 25,
    "media": null,
-   "at": "2026-12-18T14:51:59.672Z"
+   "at": "2026-12-18T18:11:56.756Z"
   },
   "cloud": {
    "state": "ready",
-   "sig": "984209a7a83f161f",
-   "at": "2026-12-18T14:51:29.177Z"
+   "sig": "fdafd02229687fdf",
+   "at": "2026-12-18T18:11:41.436Z"
   }
  }
 ]

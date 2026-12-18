@@ -27,7 +27,7 @@
    "state": "live",
    "id": 1,
    "media": "next",
-   "at": "2026-12-18T14:41:05.883Z"
+   "at": "2026-12-18T15:18:53.144Z"
   },
   "draft_error": null,
   "drafted_at": "2026-12-18T12:59:35.524Z",
@@ -66,7 +66,7 @@
    "state": "draft",
    "id": 2,
    "media": null,
-   "at": "2026-12-18T14:41:06.637Z"
+   "at": "2026-12-18T15:18:53.338Z"
   },
   "cloud": {
    "state": "ready",
@@ -102,7 +102,7 @@
    "state": "draft",
    "id": 3,
    "media": null,
-   "at": "2026-12-18T14:41:06.694Z"
+   "at": "2026-12-18T15:18:53.490Z"
   },
   "cloud": {
    "state": "ready",
@@ -138,7 +138,7 @@
    "state": "draft",
    "id": 4,
    "media": null,
-   "at": "2026-12-18T14:41:06.829Z"
+   "at": "2026-12-18T15:18:53.558Z"
   },
   "cloud": {
    "state": "ready",
@@ -174,7 +174,7 @@
    "state": "draft",
    "id": 5,
    "media": null,
-   "at": "2026-12-18T14:41:06.893Z"
+   "at": "2026-12-18T15:18:53.632Z"
   },
   "cloud": {
    "state": "ready",
@@ -187,7 +187,7 @@
   "id": "pmxsyxrrdjxl",
   "project": "upper-floor-w1-three-buyers",
   "version": "original",
-  "file": "media/final-v6.mp4",
+  "file": "media/final-v7.mp4",
   "cover": "media/thumb.jpg",
   "trial": true,
   "title": "One product three buyers Short",
@@ -205,21 +205,21 @@
   "state": "scheduled",
   "prepared": "done",
   "created_at": "2026-12-18T12:32:42.697Z",
-  "updated_at": "2026-12-18T13:53:18.995Z",
+  "updated_at": "2026-12-18T15:18:30.561Z",
   "drafting": null,
   "dm_sync": {
    "state": "draft",
    "id": 6,
    "media": null,
-   "at": "2026-12-18T14:41:06.955Z"
+   "at": "2026-12-18T15:18:54.137Z"
   },
   "draft_error": null,
   "drafted_at": "2026-12-18T12:34:11.478Z",
   "batch": "trials-upper-floor-w1-three-buyers",
   "cloud": {
    "state": "ready",
-   "sig": "068dfb3a8a6f8919",
-   "at": "2026-12-18T13:54:27.994Z"
+   "sig": "5aeb35561c817137",
+   "at": "2026-12-18T15:18:42.548Z"
   },
   "dm_ask": true
  },
@@ -227,8 +227,8 @@
   "id": "pmxt1tfgzks31",
   "project": "upper-floor-w1-three-buyers",
   "version": "hook-02",
-  "file": "media/trials/20261218-120323-hook-02.mp4",
-  "cover": "media/trials/20261218-120323-hook-02.jpg",
+  "file": "media/trials/20261218-151026-hook-02.mp4",
+  "cover": "media/trials/20261218-151026-hook-02.jpg",
   "trial": true,
   "title": "One product three buyers Short",
   "at": "2026-12-21T19:00",
@@ -243,19 +243,19 @@
   "collaborators": [],
   "batch": "trials-upper-floor-w1-three-buyers",
   "state": "scheduled",
-  "updated_at": "2026-12-18T13:53:18.995Z",
+  "updated_at": "2026-12-18T15:18:30.582Z",
   "created_at": "2026-12-18T13:53:18.995Z",
   "auto": true,
   "dm_sync": {
    "state": "draft",
    "id": 7,
    "media": null,
-   "at": "2026-12-18T14:41:07.008Z"
+   "at": "2026-12-18T15:18:54.279Z"
   },
   "cloud": {
    "state": "ready",
-   "sig": "438927f30354aaca",
-   "at": "2026-12-18T13:54:39.199Z"
+   "sig": "5095abdc961cda40",
+   "at": "2026-12-18T15:18:54.139Z"
   },
   "dm_ask": true
  },
@@ -263,8 +263,8 @@
   "id": "pmxt1tfgz6g52",
   "project": "upper-floor-w1-three-buyers",
   "version": "hook-03",
-  "file": "media/trials/20261218-120323-hook-03.mp4",
-  "cover": "media/trials/20261218-120323-hook-03.jpg",
+  "file": "media/trials/20261218-151026-hook-03.mp4",
+  "cover": "media/trials/20261218-151026-hook-03.jpg",
   "trial": true,
   "title": "One product three buyers Short",
   "at": "2026-12-21T20:00",
@@ -279,19 +279,19 @@
   "collaborators": [],
   "batch": "trials-upper-floor-w1-three-buyers",
   "state": "scheduled",
-  "updated_at": "2026-12-18T13:53:18.995Z",
+  "updated_at": "2026-12-18T15:18:30.584Z",
   "created_at": "2026-12-18T13:53:18.995Z",
   "auto": true,
   "dm_sync": {
    "state": "draft",
    "id": 8,
    "media": null,
-   "at": "2026-12-18T14:41:07.162Z"
+   "at": "2026-12-18T15:18:54.374Z"
   },
   "cloud": {
    "state": "ready",
-   "sig": "3d18f602cfcd2132",
-   "at": "2026-12-18T13:54:51.073Z"
+   "sig": "481d2615e08ec7a4",
+   "at": "2026-12-18T15:19:05.200Z"
   },
   "dm_ask": true
  },
@@ -299,8 +299,8 @@
   "id": "pmxt1tfgz1zg3",
   "project": "upper-floor-w1-three-buyers",
   "version": "hook-04",
-  "file": "media/trials/20261218-120323-hook-04.mp4",
-  "cover": "media/trials/20261218-120323-hook-04.jpg",
+  "file": "media/trials/20261218-151026-hook-04.mp4",
+  "cover": "media/trials/20261218-151026-hook-04.jpg",
   "trial": true,
   "title": "One product three buyers Short",
   "at": "2026-12-21T21:00",
@@ -315,19 +315,19 @@
   "collaborators": [],
   "batch": "trials-upper-floor-w1-three-buyers",
   "state": "scheduled",
-  "updated_at": "2026-12-18T13:53:18.995Z",
+  "updated_at": "2026-12-18T15:18:30.586Z",
   "created_at": "2026-12-18T13:53:18.995Z",
   "auto": true,
   "dm_sync": {
    "state": "draft",
    "id": 9,
    "media": null,
-   "at": "2026-12-18T14:41:07.217Z"
+   "at": "2026-12-18T15:18:54.540Z"
   },
   "cloud": {
    "state": "ready",
-   "sig": "495d911038101a5d",
-   "at": "2026-12-18T13:55:04.628Z"
+   "sig": "4069e0a2a9ba2ead",
+   "at": "2026-12-18T15:19:15.368Z"
   },
   "dm_ask": true
  },
@@ -335,8 +335,8 @@
   "id": "pmxt1tfgzo3e4",
   "project": "upper-floor-w1-three-buyers",
   "version": "hook-05",
-  "file": "media/trials/20261218-120323-hook-05.mp4",
-  "cover": "media/trials/20261218-120323-hook-05.jpg",
+  "file": "media/trials/20261218-151026-hook-05.mp4",
+  "cover": "media/trials/20261218-151026-hook-05.jpg",
   "trial": true,
   "title": "One product three buyers Short",
   "at": "2026-12-21T22:00",
@@ -351,19 +351,19 @@
   "collaborators": [],
   "batch": "trials-upper-floor-w1-three-buyers",
   "state": "scheduled",
-  "updated_at": "2026-12-18T13:53:18.995Z",
+  "updated_at": "2026-12-18T15:18:30.592Z",
   "created_at": "2026-12-18T13:53:18.995Z",
   "auto": true,
   "dm_sync": {
    "state": "draft",
    "id": 10,
    "media": null,
-   "at": "2026-12-18T14:41:07.491Z"
+   "at": "2026-12-18T15:18:54.629Z"
   },
   "cloud": {
    "state": "ready",
-   "sig": "c12b7cb7a661c2b1",
-   "at": "2026-12-18T13:55:14.836Z"
+   "sig": "04026f37d1cd015b",
+   "at": "2026-12-18T15:19:25.370Z"
   },
   "dm_ask": true
  },
@@ -371,7 +371,7 @@
   "id": "pmxszgzjqlgb",
   "project": "upper-floor-f1-349-days",
   "version": "original",
-  "file": "media/final-v5.mp4",
+  "file": "media/final-v6.mp4",
   "cover": "media/thumb.jpg",
   "trial": true,
   "title": "349 days live Short",
@@ -389,21 +389,21 @@
   "state": "scheduled",
   "prepared": "done",
   "created_at": "2026-12-18T12:47:39.254Z",
-  "updated_at": "2026-12-18T14:40:57.920Z",
+  "updated_at": "2026-12-18T15:18:30.594Z",
   "drafting": null,
   "dm_sync": {
    "state": "draft",
    "id": 11,
    "media": null,
-   "at": "2026-12-18T14:41:07.543Z"
+   "at": "2026-12-18T15:18:54.739Z"
   },
   "draft_error": null,
   "drafted_at": "2026-12-18T12:48:36.705Z",
   "batch": "trials-upper-floor-f1-349-days",
   "cloud": {
    "state": "ready",
-   "sig": "cdfac9657d67d53d",
-   "at": "2026-12-18T14:40:58.532Z"
+   "sig": "850c138f0785210d",
+   "at": "2026-12-18T15:19:34.005Z"
   },
   "dm_ask": true
  },
@@ -411,8 +411,8 @@
   "id": "pmxt1tfh49ax1",
   "project": "upper-floor-f1-349-days",
   "version": "hook-02",
-  "file": "media/trials/20261218-134914-hook-02.mp4",
-  "cover": "media/trials/20261218-134914-hook-02.jpg",
+  "file": "media/trials/20261218-151130-hook-02.mp4",
+  "cover": "media/trials/20261218-151130-hook-02.jpg",
   "trial": true,
   "title": "349 days live Short",
   "at": "2026-12-23T19:00",
@@ -427,19 +427,19 @@
   "collaborators": [],
   "batch": "trials-upper-floor-f1-349-days",
   "state": "scheduled",
-  "updated_at": "2026-12-18T14:40:57.924Z",
+  "updated_at": "2026-12-18T15:18:30.598Z",
   "created_at": "2026-12-18T13:53:19.000Z",
   "auto": true,
   "dm_sync": {
    "state": "draft",
    "id": 12,
    "media": null,
-   "at": "2026-12-18T14:41:07.688Z"
+   "at": "2026-12-18T15:18:54.819Z"
   },
   "cloud": {
    "state": "ready",
-   "sig": "dea61034c4f751e2",
-   "at": "2026-12-18T14:40:58.625Z"
+   "sig": "ee87eb78171adfa7",
+   "at": "2026-12-18T15:19:42.011Z"
   },
   "dm_ask": true
  },
@@ -447,8 +447,8 @@
   "id": "pmxt1tfh439c2",
   "project": "upper-floor-f1-349-days",
   "version": "hook-03",
-  "file": "media/trials/20261218-134914-hook-03.mp4",
-  "cover": "media/trials/20261218-134914-hook-03.jpg",
+  "file": "media/trials/20261218-151130-hook-03.mp4",
+  "cover": "media/trials/20261218-151130-hook-03.jpg",
   "trial": true,
   "title": "349 days live Short",
   "at": "2026-12-23T20:00",
@@ -463,19 +463,19 @@
   "collaborators": [],
   "batch": "trials-upper-floor-f1-349-days",
   "state": "scheduled",
-  "updated_at": "2026-12-18T14:40:57.926Z",
+  "updated_at": "2026-12-18T15:18:30.600Z",
   "created_at": "2026-12-18T13:53:19.000Z",
   "auto": true,
   "dm_sync": {
    "state": "draft",
    "id": 13,
    "media": null,
-   "at": "2026-12-18T14:41:07.748Z"
+   "at": "2026-12-18T15:18:54.904Z"
   },
   "cloud": {
    "state": "ready",
-   "sig": "02c32e4fbf028fe2",
-   "at": "2026-12-18T14:40:58.837Z"
+   "sig": "ff7e54ce68e256ff",
+   "at": "2026-12-18T15:19:49.588Z"
   },
   "dm_ask": true
  },
@@ -483,8 +483,8 @@
   "id": "pmxt1tfh47l53",
   "project": "upper-floor-f1-349-days",
   "version": "hook-04",
-  "file": "media/trials/20261218-134914-hook-04.mp4",
-  "cover": "media/trials/20261218-134914-hook-04.jpg",
+  "file": "media/trials/20261218-151130-hook-04.mp4",
+  "cover": "media/trials/20261218-151130-hook-04.jpg",
   "trial": true,
   "title": "349 days live Short",
   "at": "2026-12-23T21:00",
@@ -499,19 +499,19 @@
   "collaborators": [],
   "batch": "trials-upper-floor-f1-349-days",
   "state": "scheduled",
-  "updated_at": "2026-12-18T14:40:57.927Z",
+  "updated_at": "2026-12-18T15:18:30.602Z",
   "created_at": "2026-12-18T13:53:19.000Z",
   "auto": true,
   "dm_sync": {
    "state": "draft",
    "id": 14,
    "media": null,
-   "at": "2026-12-18T14:41:07.887Z"
+   "at": "2026-12-18T15:18:55.461Z"
   },
   "cloud": {
    "state": "ready",
-   "sig": "a980132736d3d1b4",
-   "at": "2026-12-18T14:40:59.046Z"
+   "sig": "6d567b94ae2895ec",
+   "at": "2026-12-18T15:19:55.890Z"
   },
   "dm_ask": true
  },
@@ -519,8 +519,8 @@
   "id": "pmxt1tfh4j7f4",
   "project": "upper-floor-f1-349-days",
   "version": "hook-05",
-  "file": "media/trials/20261218-134914-hook-05.mp4",
-  "cover": "media/trials/20261218-134914-hook-05.jpg",
+  "file": "media/trials/20261218-151130-hook-05.mp4",
+  "cover": "media/trials/20261218-151130-hook-05.jpg",
   "trial": true,
   "title": "349 days live Short",
   "at": "2026-12-23T22:00",
@@ -535,19 +535,19 @@
   "collaborators": [],
   "batch": "trials-upper-floor-f1-349-days",
   "state": "scheduled",
-  "updated_at": "2026-12-18T14:40:57.929Z",
+  "updated_at": "2026-12-18T15:18:30.604Z",
   "created_at": "2026-12-18T13:53:19.000Z",
   "auto": true,
   "dm_sync": {
    "state": "draft",
    "id": 15,
    "media": null,
-   "at": "2026-12-18T14:41:07.952Z"
+   "at": "2026-12-18T15:18:55.594Z"
   },
   "cloud": {
    "state": "ready",
-   "sig": "71120ce7ef60f389",
-   "at": "2026-12-18T14:40:59.140Z"
+   "sig": "1f816e0ee7f779db",
+   "at": "2026-12-18T15:20:03.236Z"
   },
   "dm_ask": true
  }

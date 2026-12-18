@@ -1,6 +1,6 @@
 # Upper Floor - 349 days live Short
 
-Brand: Upper Floor · marked Done 2026-12-18 · 2 notes from you · 1 rounds · final: media/final-v5.mp4
+Brand: Upper Floor · marked Done 2026-12-18 · 2 notes from you · 1 rounds · final: media/final-v6.mp4
 Project: projects/upper-floor-f1-349-days · frames: projects/upper-floor-f1-349-days/review/retro/
 
 ## 1. at 0:04.7 on final-v4.mp4 · off-script, captions
@@ -26,5 +26,5 @@ Before: projects/upper-floor-f1-349-days/review/retro/02-2026-12-18T12_29_38.042
 
 ## Same note on other videos
 
-- off-script on 3 videos: already rule 130 (no new offer; came up again here, so check it harder).
+- off-script on 3 videos: already rule 130, 144 (no new offer; came up again here, so check it harder).
 - captions on 2 videos: already rule 35, 89, 91 (no new offer; came up again here, so check it harder).

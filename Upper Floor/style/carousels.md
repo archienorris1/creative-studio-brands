@@ -1,3 +1,5 @@
+> **New branding 18 Dec 2026:** the cover look is now Off-white or Ink ground, Inter Tight 900 lowercase, one word slanted skewX(-12deg) like the logo, one Orange `#EA340E` pill CTA (see `carousel.json`). Cream, Green, Ovo and Instrument Serif below are the retired pack.
+
 # Upper Floor: carousel and static formats (DRAFT proposal, 2026-11-30)
 
 From Archie's two carousel references, read slide by slide in the browser (8 carousels, 2026-11-30). Text only here; no slides saved.

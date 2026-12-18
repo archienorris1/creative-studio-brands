@@ -1,3 +1,5 @@
+> **New branding 18 Dec 2026:** Ink `#0E0E0E`, Off-white `#EDEEEE`, Orange `#EA340E` (highlights only), Inter Tight heavy lowercase with one skewX(-12deg) word. Read Green below as Orange, Cream as Off-white, Open Sauce / Instrument Serif as Inter Tight. Old pack in `../_old-green-2026-12-18/`.
+
 # Upper Floor: motion direction (DRAFT proposal, 2026-11-30)
 
 Built from the measured moves in `../../references/short/cards/` (timings counted from 12 fps bursts). Upper Floor's own pack only: Ink `#0A0A0A`, Cream `#F3EEE1`, Green `#1B8A3F`, Dark Green `#0F5E29`, Open Sauce Sans, Instrument Serif Italic for accent words. Stills of the first three: `comps/` (open `comps/index.html`). Status: DRAFT until Archie approves. Nothing renders or spends credits before his yes.

@@ -9,19 +9,20 @@ Measured from the 14 editing cards in `../references/short/cards/` (byjoeym, das
 - **Frame 1 shows the point:** a title plus an empty list, a document, a product, or "Day 1". Never an introduction.
 - **CTA:** comment a keyword in 10 of 14. Spoken, in the caption, and as a small label on screen for the last 3 to 4 s.
 
-## Upper Floor's pack (from upperfloor.co, `~/Coding/Upper Floor/Websites`)
+## Upper Floor's pack (new branding, Archie 18 Dec 2026; reference: the content plan artifact)
+
+The old green pack (Cream, Green #1B8A3F, Open Sauce Sans, Instrument Serif Italic, slanted UPPER / spaced FLOOR logo) is retired and kept in `_old-green-2026-12-18/`. Where a line below still names Green, Cream, Open Sauce or Instrument Serif, read it as the new pack: Orange for Green, Off-white for Cream, Inter Tight for both fonts, a skewX(-12deg) word for the serif accent.
 
 | Role | Value |
 |---|---|
-| Ground (stage) | Ink `#0A0A0A` |
-| Ground (light cards, carousels) | Cream `#F3EEE1` |
-| Accent, one per graphic | Upper Floor Green `#1B8A3F` |
-| Accent on dark (deeper fills, rules) | Dark Green `#0F5E29` |
-| Type | Open Sauce Sans 500/600/700 (`fonts/`; the website package's 400 file is broken, so 500 stands in as regular) |
-| Accent type | Instrument Serif Italic (`fonts/`), one word per line |
-| Logo | `logos/logo-white.png`, `logos/logo-black.png` (slanted UPPER, spaced FLOOR) |
-
-**Accent word (approved by Archie 2026-11-30):** Instrument Serif Italic (OFL, `fonts/instrument-serif-400-italic.woff2`), one word per line, Green. Ovo stays the website serif but isn't used in video. Stills: `motion/comps/accent-options.jpg` (option B). On the dark stage, Green #1B8A3F is dim on Ink, so accent words there may need a lighter tint of the same green; to test in the first build.
+| Ground (stage) | Ink `#0E0E0E` |
+| Ground (light cards, carousels) | Off-white `#EDEEEE` |
+| Accent, highlights only, 25% of the frame or less (UF5) | Orange `#EA340E` (never a full background on every post) |
+| Muted | Grey `#8E8B82` |
+| Type | Inter Tight (OFL, `fonts/InterTight-VF.ttf`, variable 100-900), heavy 800/900, lowercase, tight tracking (-0.04 to -0.055em) |
+| Accent type | the same Inter Tight 900 with one word slanted `skewX(-12deg)`, like "upper" in the logo; one word per line, never an italic serif |
+| Logo | `logos/uf-logo-off.png` (on Ink), `logos/uf-logo-ink.png` (on Off-white or Orange), `logos/uf-logo-orange.png` (on Ink, when it is the only orange in frame); lowercase "upper" slanted with "floor" above |
+| Captions on video | Off-white Inter Tight 800 with a soft shadow for legibility, the one slanted word in Orange (`captions.json`) |
 
 ## Three layouts (rotate them, about every 3 s per the studio rules)
 
@@ -52,7 +53,7 @@ Archie for now. Jack joins later.
 - All three layouts in `motion/comps/comps.jpg` approved (Archie, 14:38): dark stage with locked list, warm room with write-on type, Cream format bank. Mix both grounds: Ink stage and Cream cards both belong to Upper Floor. Video teaching posts sit on Ink; Cream is used for cards, quote cards and full-screen title beats inside videos, and for carousels. Rotating the two keeps the 3 s look-swap rule.
 - Archie films in a warm room with practical lamps.
 - Proof (client results): at most 1 in 5, assumed until Archie says otherwise.
-- Accent font: Instrument Serif Italic (option B). Ovo stays on the website only.
+- Accent font: Instrument Serif Italic (option B). Ovo stays on the website only. **Replaced 18 Dec 2026** by the new branding: Inter Tight with one skewX(-12deg) word.
 
 ## Optional review lens: the demo reel shape (Brody's reel shape, added 16 Dec 2026)
 

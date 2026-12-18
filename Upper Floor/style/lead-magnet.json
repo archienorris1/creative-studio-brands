@@ -3,7 +3,9 @@
   "lang": "en-GB",
   "keyword_style": "pill",
   "colours": {
-    "strip": "#0A0A0A"
+    "strip": "#0E0E0E",
+    "accent": "#EA340E",
+    "ground": "#EDEEEE"
   },
   "cta": {
     "title": "Want this done for your brand?",
@@ -11,7 +13,16 @@
     "url": "https://www.upperfloor.co/#book",
     "line": "Creative that sells. Ads that scale."
   },
-  "footer": "Upper Floor · upperfloor.co · @upperfloor.co",
+  "footer": "Upper Floor \u00b7 upperfloor.co \u00b7 @upperfloor.co",
   "status": "CTA confirmed by Archie 9 Dec 2026: link upperfloor.co/#book, line 'Creative that sells. Ads that scale.' (UF is no longer pitched as ecom-only).",
-  "logo_height": 34
+  "logo_height": 34,
+  "fonts": {
+    "family": "Inter Tight",
+    "file": "fonts/InterTight-VF.ttf",
+    "accent": "skewX(-12deg) weight 900"
+  },
+  "logo": {
+    "on_dark": "logos/uf-logo-off.png",
+    "on_light": "logos/uf-logo-ink.png"
+  }
 }

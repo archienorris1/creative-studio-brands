@@ -1,17 +1,15 @@
-/* Upper Floor tokens for the motion library (cream cards, ink stage, Upper Floor green). Upper Floor only.
+/* Upper Floor tokens for the motion library: new branding 18 Dec 2026 (ink stage, off-white cards, orange highlights only).
+   Upper Floor only. Old green tokens in ../_old-green-2026-12-18/motion/brand.css.
    Mono (prompt text) is JetBrains Mono from Google Fonts at render time (OFL); nothing borrowed from another brand. */
 @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&display=block');
-@font-face { font-family: 'Open Sauce Sans'; src: url('fonts/open-sauce-sans-latin-500-normal.woff2') format('woff2'); font-weight: 400 500; }
-@font-face { font-family: 'Open Sauce Sans'; src: url('fonts/open-sauce-sans-latin-600-normal.woff2') format('woff2'); font-weight: 600; }
-@font-face { font-family: 'Open Sauce Sans'; src: url('fonts/open-sauce-sans-latin-700-normal.woff2') format('woff2'); font-weight: 700 900; }
-@font-face { font-family: 'Instrument Serif'; font-style: italic; src: url('fonts/instrument-serif-400-italic.woff2') format('woff2'); font-weight: 400; }
+@font-face { font-family: 'Inter Tight'; src: url('fonts/InterTight-VF.ttf') format('truetype'); font-weight: 100 900; }
 :root {
-  --ground: #0A0A0A; --on-ground: #F3EEE1;
-  --paper: #F3EEE1; --on-paper: #0A0A0A;
-  --accent: #1B8A3F; --accent-deep: #0F5E29; --accent-lift: #3FB765;
-  --alarm: #1B8A3F;
-  --panel: #161616; --on-panel: #F3EEE1;
-  --font-display: 'Open Sauce Sans'; --font-body: 'Open Sauce Sans'; --font-mono: 'JetBrains Mono'; --font-accent: 'Instrument Serif';
+  --ground: #0E0E0E; --on-ground: #EDEEEE;
+  --paper: #EDEEEE; --on-paper: #0E0E0E;
+  --accent: #EA340E; --accent-deep: #B92A0B; --accent-lift: #FF5A33;
+  --alarm: #EA340E;
+  --panel: #161616; --on-panel: #EDEEEE; --muted: #8E8B82;
+  --font-display: 'Inter Tight'; --font-body: 'Inter Tight'; --font-mono: 'JetBrains Mono'; --font-accent: 'Inter Tight';
 }
-.disp { font-family: var(--font-display), sans-serif; font-weight: 700; letter-spacing: -0.03em; }
-.acc { font-family: var(--font-accent), serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; color: var(--accent); }
+.disp { font-family: var(--font-display), sans-serif; font-weight: 900; letter-spacing: -0.055em; text-transform: lowercase; }
+.acc { font-family: var(--font-accent), sans-serif; font-weight: 900; display: inline-block; transform: skewX(-12deg); color: var(--accent); }

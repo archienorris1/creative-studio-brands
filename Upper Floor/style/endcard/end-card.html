@@ -1,17 +1,15 @@
 <!doctype html><html><head><meta charset=utf-8><style>
-@font-face{font-family:'UF Sans';src:url('file:///Users/archienorris/Coding/Upper Floor/creative-studio/workspaces/Upper Floor/style/fonts/open-sauce-sans-latin-700-normal.woff2') format('woff2');font-weight:700}
-@font-face{font-family:'UF Sans';src:url('file:///Users/archienorris/Coding/Upper Floor/creative-studio/workspaces/Upper Floor/style/fonts/open-sauce-sans-latin-500-normal.woff2') format('woff2');font-weight:500}
-@font-face{font-family:'UF Serif';src:url('file:///Users/archienorris/Coding/Upper Floor/creative-studio/workspaces/Upper Floor/style/fonts/instrument-serif-400-italic.woff2') format('woff2');font-style:italic}
-html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0E0E0E;font-family:'UF Sans';-webkit-font-smoothing:antialiased;color:#F2F1EC}
-.logo{position:absolute;left:0;right:0;top:250px;margin:auto;width:300px}
+@font-face{font-family:'UF Sans';src:url('file:///Users/archienorris/Coding/Upper Floor/creative-studio/workspaces/Upper Floor/style/fonts/InterTight-VF.ttf') format('truetype');font-weight:100 900}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0E0E0E;font-family:'UF Sans';-webkit-font-smoothing:antialiased;color:#EDEEEE}
+.logo{position:absolute;left:0;right:0;top:230px;margin:auto;width:380px}
 .wrap{position:absolute;left:0;right:0;top:700px;text-align:center}
-.a{font-weight:700;font-size:120px;letter-spacing:-0.04em;line-height:1}
-.chip{display:inline-block;margin:38px 0 46px;padding:18px 54px 26px;border-radius:40px;background:#EA340E;font-weight:700;font-size:200px;letter-spacing:-0.04em;line-height:1}
-.c{font-weight:700;font-size:92px;letter-spacing:-0.035em;line-height:1.05}
-.acc{font-family:'UF Serif';font-style:italic;font-weight:400;color:#EA340E;font-size:1.2em;letter-spacing:0}
+.a{font-weight:800;font-size:130px;letter-spacing:-0.055em;line-height:.9}
+.chip{display:inline-block;margin:40px 0 48px;padding:14px 60px 30px;border-radius:999px;background:#EA340E;color:#0E0E0E;font-weight:900;font-size:210px;letter-spacing:-0.06em;line-height:1}
+.c{font-weight:800;font-size:96px;letter-spacing:-0.04em;word-spacing:.06em;line-height:.95}
+.acc{display:inline-block;margin-left:.12em;transform:skewX(-12deg);font-weight:900}
 </style><script src="file:///Users/archienorris/Coding/Upper Floor/creative-studio/.runtime/node/node_modules/gsap/dist/gsap.min.js"></script></head><body>
-<img class=logo id=lg src="file:///Users/archienorris/Coding/Upper Floor/creative-studio/workspaces/Upper Floor/style/logos/logo-white.png">
-<div class=wrap><div class=a id=a>comment</div><div class=chip id=b>BRAND</div><div class=c id=c>to apply for <span class=acc>free ads</span></div></div>
+<img class=logo id=lg src="file:///Users/archienorris/Coding/Upper Floor/creative-studio/workspaces/Upper Floor/style/logos/uf-logo-off.png">
+<div class=wrap><div class=a id=a>comment</div><div class=chip id=b>BRAND</div><div class=c id=c>to apply for <span class=acc>free ads.</span></div></div>
 <script>Promise.all([...document.fonts].map(f=>f.load())).then(()=>{const tl=gsap.timeline({paused:true});
 tl.from('#lg',{opacity:0,y:-20,duration:.35,ease:'power3.out'},0).from('#a',{opacity:0,y:30,duration:.3,ease:'power3.out'},.05)
 .from('#b',{opacity:0,scale:.86,duration:.35,ease:'back.out(1.6)'},.15).from('#c',{opacity:0,y:30,duration:.3,ease:'power3.out'},.3).set({},{},6);

@@ -1,0 +1,65 @@
+{
+  "brand": "Upper Floor",
+  "status": "DRAFT 2026-12-01: from the five carousel cards in ../references/carousel/cards/ and the approved short-style pack (Cream format bank, Instrument Serif accent). Archie approves before the first post.",
+  "size": [
+    1080,
+    1350
+  ],
+  "colours": {
+    "ground": "#F3EEE1",
+    "ink": "#0A0A0A",
+    "accent": "#1B8A3F",
+    "accent_on_dark": "#3FB866",
+    "muted": "#5E5A52",
+    "card": "#FFFFFF",
+    "rule": "#DCD5C4"
+  },
+  "fonts": {
+    "sans": {
+      "family": "Open Sauce Sans",
+      "files": {
+        "500": "fonts/open-sauce-sans-latin-500-normal.woff2",
+        "600": "fonts/open-sauce-sans-latin-600-normal.woff2",
+        "700": "fonts/open-sauce-sans-latin-700-normal.woff2"
+      }
+    },
+    "accent": {
+      "family": "Instrument Serif",
+      "style": "italic",
+      "files": {
+        "400": "fonts/instrument-serif-400-italic.woff2"
+      },
+      "rule": "one word or short phrase per headline, never a whole sentence"
+    }
+  },
+  "logo": {
+    "on_light": "logos/logo-black.png",
+    "on_dark": "logos/logo-white.png",
+    "height": 58,
+    "top": 36
+  },
+  "type": {
+    "cover_headline": 150,
+    "headline": 100,
+    "headline_min": 64,
+    "leading": 0.96,
+    "tracking": "-0.03em",
+    "body": 32,
+    "body_min": 25,
+    "body_leading": 1.32,
+    "label": 22
+  },
+  "grid": {
+    "side_margin": 86,
+    "safe_top": 150,
+    "safe_bottom": 120,
+    "headline_top": 176
+  },
+  "slides": {
+    "min": 6,
+    "max": 10
+  },
+  "page_cue": "SWIPE pill bottom right on every slide but the last",
+  "accent_use": "Green only for: the highlighted clause in body copy, the keyword tag, step numbers. Never two accents. Pictures may bring their own colour.",
+  "dark_slides": "Problem slide and CTA slide on Ink, type Cream, accent words in accent_on_dark."
+}

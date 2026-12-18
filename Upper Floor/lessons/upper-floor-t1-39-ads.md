@@ -1,6 +1,6 @@
 # Upper Floor - 39 ads one product Short
 
-Brand: Upper Floor · marked Done 2026-12-18 · 1 notes from you · 1 rounds · final: media/final-v5.mp4
+Brand: Upper Floor · marked Done 2026-12-18 · 1 notes from you · 1 rounds · final: media/final-v6.mp4
 Project: projects/upper-floor-t1-39-ads · frames: projects/upper-floor-t1-39-ads/review/retro/
 
 ## 1. at 0:49.7 on final-v4.mp4 · off-script
@@ -16,4 +16,4 @@ Before: projects/upper-floor-t1-39-ads/review/retro/01-2026-12-18T12_31_36.803Z-
 
 ## Same note on other videos
 
-- off-script on 3 videos: already rule 130 (no new offer; came up again here, so check it harder).
+- off-script on 3 videos: already rule 130, 144 (no new offer; came up again here, so check it harder).

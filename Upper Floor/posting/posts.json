@@ -3,7 +3,7 @@
   "id": "pmxszuspuet9",
   "project": "upper-floor-t1-39-ads",
   "version": "original",
-  "file": "media/final-v5.mp4",
+  "file": "media/final-v6.mp4",
   "cover": "media/thumb.jpg",
   "trial": true,
   "title": "39 ads one product Short",
@@ -21,21 +21,21 @@
   "state": "scheduled",
   "prepared": "done",
   "created_at": "2026-12-18T12:58:23.586Z",
-  "updated_at": "2026-12-18T13:53:18.988Z",
+  "updated_at": "2026-12-18T15:39:09.333Z",
   "drafting": null,
   "dm_sync": {
    "state": "live",
    "id": 1,
    "media": "next",
-   "at": "2026-12-18T15:18:53.144Z"
+   "at": "2026-12-18T15:39:09.342Z"
   },
   "draft_error": null,
   "drafted_at": "2026-12-18T12:59:35.524Z",
   "batch": "trials-upper-floor-t1-39-ads",
   "cloud": {
    "state": "ready",
-   "sig": "ade2f22c7cf6ec95",
-   "at": "2026-12-18T13:53:31.560Z"
+   "sig": "c963dcf2a1f2f1e1",
+   "at": "2026-12-18T15:39:32.853Z"
   },
   "dm_ask": true
  },
@@ -43,8 +43,8 @@
   "id": "pmxt1tfgs5hk1",
   "project": "upper-floor-t1-39-ads",
   "version": "hook-02",
-  "file": "media/trials/20261218-125540-hook-02.mp4",
-  "cover": "media/trials/20261218-125540-hook-02.jpg",
+  "file": "media/trials/20261218-151923-hook-02.mp4",
+  "cover": "media/trials/20261218-151923-hook-02.jpg",
   "trial": true,
   "title": "39 ads one product Short",
   "at": "2026-12-20T19:00",
@@ -59,19 +59,19 @@
   "collaborators": [],
   "batch": "trials-upper-floor-t1-39-ads",
   "state": "scheduled",
-  "updated_at": "2026-12-18T13:53:18.988Z",
+  "updated_at": "2026-12-18T15:39:09.333Z",
   "created_at": "2026-12-18T13:53:18.988Z",
   "auto": true,
   "dm_sync": {
    "state": "draft",
    "id": 2,
    "media": null,
-   "at": "2026-12-18T15:18:53.338Z"
+   "at": "2026-12-18T15:39:09.551Z"
   },
   "cloud": {
    "state": "ready",
-   "sig": "886df2385b7b5c93",
-   "at": "2026-12-18T13:53:40.214Z"
+   "sig": "e9a0b3dcfdd48570",
+   "at": "2026-12-18T15:39:57.964Z"
   },
   "dm_ask": true
  },
@@ -79,8 +79,8 @@
   "id": "pmxt1tfgszzj2",
   "project": "upper-floor-t1-39-ads",
   "version": "hook-03",
-  "file": "media/trials/20261218-125540-hook-03.mp4",
-  "cover": "media/trials/20261218-125540-hook-03.jpg",
+  "file": "media/trials/20261218-151923-hook-03.mp4",
+  "cover": "media/trials/20261218-151923-hook-03.jpg",
   "trial": true,
   "title": "39 ads one product Short",
   "at": "2026-12-20T20:00",
@@ -95,19 +95,19 @@
   "collaborators": [],
   "batch": "trials-upper-floor-t1-39-ads",
   "state": "scheduled",
-  "updated_at": "2026-12-18T13:53:18.988Z",
+  "updated_at": "2026-12-18T15:39:09.333Z",
   "created_at": "2026-12-18T13:53:18.988Z",
   "auto": true,
   "dm_sync": {
    "state": "draft",
    "id": 3,
    "media": null,
-   "at": "2026-12-18T15:18:53.490Z"
+   "at": "2026-12-18T15:39:10.240Z"
   },
   "cloud": {
    "state": "ready",
-   "sig": "159d0902df4d3811",
-   "at": "2026-12-18T13:53:49.728Z"
+   "sig": "e881871555fefe68",
+   "at": "2026-12-18T15:40:16.297Z"
   },
   "dm_ask": true
  },
@@ -115,8 +115,8 @@
   "id": "pmxt1tfgsldn3",
   "project": "upper-floor-t1-39-ads",
   "version": "hook-04",
-  "file": "media/trials/20261218-125540-hook-04.mp4",
-  "cover": "media/trials/20261218-125540-hook-04.jpg",
+  "file": "media/trials/20261218-151923-hook-04.mp4",
+  "cover": "media/trials/20261218-151923-hook-04.jpg",
   "trial": true,
   "title": "39 ads one product Short",
   "at": "2026-12-20T21:00",
@@ -131,19 +131,19 @@
   "collaborators": [],
   "batch": "trials-upper-floor-t1-39-ads",
   "state": "scheduled",
-  "updated_at": "2026-12-18T13:53:18.988Z",
+  "updated_at": "2026-12-18T15:39:09.333Z",
   "created_at": "2026-12-18T13:53:18.988Z",
   "auto": true,
   "dm_sync": {
    "state": "draft",
    "id": 4,
    "media": null,
-   "at": "2026-12-18T15:18:53.558Z"
+   "at": "2026-12-18T15:39:10.337Z"
   },
   "cloud": {
    "state": "ready",
-   "sig": "25dfc03adaed32ec",
-   "at": "2026-12-18T13:53:59.920Z"
+   "sig": "335d93f0c36780c1",
+   "at": "2026-12-18T15:40:32.883Z"
   },
   "dm_ask": true
  },
@@ -151,8 +151,8 @@
   "id": "pmxt1tfgsi6c4",
   "project": "upper-floor-t1-39-ads",
   "version": "hook-05",
-  "file": "media/trials/20261218-125540-hook-05.mp4",
-  "cover": "media/trials/20261218-125540-hook-05.jpg",
+  "file": "media/trials/20261218-151923-hook-05.mp4",
+  "cover": "media/trials/20261218-151923-hook-05.jpg",
   "trial": true,
   "title": "39 ads one product Short",
   "at": "2026-12-20T22:00",
@@ -167,19 +167,19 @@
   "collaborators": [],
   "batch": "trials-upper-floor-t1-39-ads",
   "state": "scheduled",
-  "updated_at": "2026-12-18T13:53:18.988Z",
+  "updated_at": "2026-12-18T15:39:09.333Z",
   "created_at": "2026-12-18T13:53:18.988Z",
   "auto": true,
   "dm_sync": {
    "state": "draft",
    "id": 5,
    "media": null,
-   "at": "2026-12-18T15:18:53.632Z"
+   "at": "2026-12-18T15:39:10.529Z"
   },
   "cloud": {
    "state": "ready",
-   "sig": "f5f58adf7dbc4084",
-   "at": "2026-12-18T13:54:11.924Z"
+   "sig": "19765a016030d03c",
+   "at": "2026-12-18T15:40:58.231Z"
   },
   "dm_ask": true
  },
@@ -211,7 +211,7 @@
    "state": "draft",
    "id": 6,
    "media": null,
-   "at": "2026-12-18T15:18:54.137Z"
+   "at": "2026-12-18T15:39:11.909Z"
   },
   "draft_error": null,
   "drafted_at": "2026-12-18T12:34:11.478Z",
@@ -250,7 +250,7 @@
    "state": "draft",
    "id": 7,
    "media": null,
-   "at": "2026-12-18T15:18:54.279Z"
+   "at": "2026-12-18T15:39:12.033Z"
   },
   "cloud": {
    "state": "ready",
@@ -286,7 +286,7 @@
    "state": "draft",
    "id": 8,
    "media": null,
-   "at": "2026-12-18T15:18:54.374Z"
+   "at": "2026-12-18T15:39:12.101Z"
   },
   "cloud": {
    "state": "ready",
@@ -322,7 +322,7 @@
    "state": "draft",
    "id": 9,
    "media": null,
-   "at": "2026-12-18T15:18:54.540Z"
+   "at": "2026-12-18T15:39:12.184Z"
   },
   "cloud": {
    "state": "ready",
@@ -358,7 +358,7 @@
    "state": "draft",
    "id": 10,
    "media": null,
-   "at": "2026-12-18T15:18:54.629Z"
+   "at": "2026-12-18T15:39:12.843Z"
   },
   "cloud": {
    "state": "ready",
@@ -395,7 +395,7 @@
    "state": "draft",
    "id": 11,
    "media": null,
-   "at": "2026-12-18T15:18:54.739Z"
+   "at": "2026-12-18T15:39:13.033Z"
   },
   "draft_error": null,
   "drafted_at": "2026-12-18T12:48:36.705Z",
@@ -434,7 +434,7 @@
    "state": "draft",
    "id": 12,
    "media": null,
-   "at": "2026-12-18T15:18:54.819Z"
+   "at": "2026-12-18T15:39:13.696Z"
   },
   "cloud": {
    "state": "ready",
@@ -470,7 +470,7 @@
    "state": "draft",
    "id": 13,
    "media": null,
-   "at": "2026-12-18T15:18:54.904Z"
+   "at": "2026-12-18T15:39:13.893Z"
   },
   "cloud": {
    "state": "ready",
@@ -506,7 +506,7 @@
    "state": "draft",
    "id": 14,
    "media": null,
-   "at": "2026-12-18T15:18:55.461Z"
+   "at": "2026-12-18T15:39:13.990Z"
   },
   "cloud": {
    "state": "ready",
@@ -542,7 +542,7 @@
    "state": "draft",
    "id": 15,
    "media": null,
-   "at": "2026-12-18T15:18:55.594Z"
+   "at": "2026-12-18T15:39:14.083Z"
   },
   "cloud": {
    "state": "ready",

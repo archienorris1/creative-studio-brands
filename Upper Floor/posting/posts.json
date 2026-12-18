@@ -24,9 +24,10 @@
   "updated_at": "2026-12-18T13:53:18.988Z",
   "drafting": null,
   "dm_sync": {
-   "state": "needs",
-   "note": "Add the public link to the giveaway",
-   "at": "2026-12-18T13:53:19.001Z"
+   "state": "live",
+   "id": 1,
+   "media": "next",
+   "at": "2026-12-18T14:41:05.883Z"
   },
   "draft_error": null,
   "drafted_at": "2026-12-18T12:59:35.524Z",
@@ -35,7 +36,8 @@
    "state": "ready",
    "sig": "ade2f22c7cf6ec95",
    "at": "2026-12-18T13:53:31.560Z"
-  }
+  },
+  "dm_ask": true
  },
  {
   "id": "pmxt1tfgs5hk1",
@@ -61,15 +63,17 @@
   "created_at": "2026-12-18T13:53:18.988Z",
   "auto": true,
   "dm_sync": {
-   "state": "needs",
-   "note": "Add the public link to the giveaway",
-   "at": "2026-12-18T13:53:19.001Z"
+   "state": "draft",
+   "id": 2,
+   "media": null,
+   "at": "2026-12-18T14:41:06.637Z"
   },
   "cloud": {
    "state": "ready",
    "sig": "886df2385b7b5c93",
    "at": "2026-12-18T13:53:40.214Z"
-  }
+  },
+  "dm_ask": true
  },
  {
   "id": "pmxt1tfgszzj2",
@@ -95,15 +99,17 @@
   "created_at": "2026-12-18T13:53:18.988Z",
   "auto": true,
   "dm_sync": {
-   "state": "needs",
-   "note": "Add the public link to the giveaway",
-   "at": "2026-12-18T13:53:19.001Z"
+   "state": "draft",
+   "id": 3,
+   "media": null,
+   "at": "2026-12-18T14:41:06.694Z"
   },
   "cloud": {
    "state": "ready",
    "sig": "159d0902df4d3811",
    "at": "2026-12-18T13:53:49.728Z"
-  }
+  },
+  "dm_ask": true
  },
  {
   "id": "pmxt1tfgsldn3",
@@ -129,15 +135,17 @@
   "created_at": "2026-12-18T13:53:18.988Z",
   "auto": true,
   "dm_sync": {
-   "state": "needs",
-   "note": "Add the public link to the giveaway",
-   "at": "2026-12-18T13:53:19.001Z"
+   "state": "draft",
+   "id": 4,
+   "media": null,
+   "at": "2026-12-18T14:41:06.829Z"
   },
   "cloud": {
    "state": "ready",
    "sig": "25dfc03adaed32ec",
    "at": "2026-12-18T13:53:59.920Z"
-  }
+  },
+  "dm_ask": true
  },
  {
   "id": "pmxt1tfgsi6c4",
@@ -163,15 +171,17 @@
   "created_at": "2026-12-18T13:53:18.988Z",
   "auto": true,
   "dm_sync": {
-   "state": "needs",
-   "note": "Add the public link to the giveaway",
-   "at": "2026-12-18T13:53:19.001Z"
+   "state": "draft",
+   "id": 5,
+   "media": null,
+   "at": "2026-12-18T14:41:06.893Z"
   },
   "cloud": {
    "state": "ready",
    "sig": "f5f58adf7dbc4084",
    "at": "2026-12-18T13:54:11.924Z"
-  }
+  },
+  "dm_ask": true
  },
  {
   "id": "pmxsyxrrdjxl",
@@ -198,9 +208,10 @@
   "updated_at": "2026-12-18T13:53:18.995Z",
   "drafting": null,
   "dm_sync": {
-   "state": "needs",
-   "note": "Add the public link to the giveaway",
-   "at": "2026-12-18T13:53:19.001Z"
+   "state": "draft",
+   "id": 6,
+   "media": null,
+   "at": "2026-12-18T14:41:06.955Z"
   },
   "draft_error": null,
   "drafted_at": "2026-12-18T12:34:11.478Z",
@@ -209,7 +220,8 @@
    "state": "ready",
    "sig": "068dfb3a8a6f8919",
    "at": "2026-12-18T13:54:27.994Z"
-  }
+  },
+  "dm_ask": true
  },
  {
   "id": "pmxt1tfgzks31",
@@ -235,15 +247,17 @@
   "created_at": "2026-12-18T13:53:18.995Z",
   "auto": true,
   "dm_sync": {
-   "state": "needs",
-   "note": "Add the public link to the giveaway",
-   "at": "2026-12-18T13:53:19.001Z"
+   "state": "draft",
+   "id": 7,
+   "media": null,
+   "at": "2026-12-18T14:41:07.008Z"
   },
   "cloud": {
    "state": "ready",
    "sig": "438927f30354aaca",
    "at": "2026-12-18T13:54:39.199Z"
-  }
+  },
+  "dm_ask": true
  },
  {
   "id": "pmxt1tfgz6g52",
@@ -269,15 +283,17 @@
   "created_at": "2026-12-18T13:53:18.995Z",
   "auto": true,
   "dm_sync": {
-   "state": "needs",
-   "note": "Add the public link to the giveaway",
-   "at": "2026-12-18T13:53:19.001Z"
+   "state": "draft",
+   "id": 8,
+   "media": null,
+   "at": "2026-12-18T14:41:07.162Z"
   },
   "cloud": {
    "state": "ready",
    "sig": "3d18f602cfcd2132",
    "at": "2026-12-18T13:54:51.073Z"
-  }
+  },
+  "dm_ask": true
  },
  {
   "id": "pmxt1tfgz1zg3",
@@ -303,15 +319,17 @@
   "created_at": "2026-12-18T13:53:18.995Z",
   "auto": true,
   "dm_sync": {
-   "state": "needs",
-   "note": "Add the public link to the giveaway",
-   "at": "2026-12-18T13:53:19.001Z"
+   "state": "draft",
+   "id": 9,
+   "media": null,
+   "at": "2026-12-18T14:41:07.217Z"
   },
   "cloud": {
    "state": "ready",
    "sig": "495d911038101a5d",
    "at": "2026-12-18T13:55:04.628Z"
-  }
+  },
+  "dm_ask": true
  },
  {
   "id": "pmxt1tfgzo3e4",
@@ -337,15 +355,17 @@
   "created_at": "2026-12-18T13:53:18.995Z",
   "auto": true,
   "dm_sync": {
-   "state": "needs",
-   "note": "Add the public link to the giveaway",
-   "at": "2026-12-18T13:53:19.001Z"
+   "state": "draft",
+   "id": 10,
+   "media": null,
+   "at": "2026-12-18T14:41:07.491Z"
   },
   "cloud": {
    "state": "ready",
    "sig": "c12b7cb7a661c2b1",
    "at": "2026-12-18T13:55:14.836Z"
-  }
+  },
+  "dm_ask": true
  },
  {
   "id": "pmxszgzjqlgb",
@@ -359,7 +379,7 @@
   "platforms": [
    "instagram"
   ],
-  "caption": "This 14-second nail ad has run for 349 days. One take, the product working in the first second, and new openings when it needs a refresh. BASK LA's ad, public on Meta; not an Upper Floor client.\n\nComment BRAND to apply for free ads.",
+  "caption": "This 14-second nail ad has run for 349 days. One take, the product working in the first second, and new openings when it needs a refresh. Ad: BASK LA, public on Meta. Not an Upper Floor client.\n\nComment BRAND to apply for free ads.",
   "keyword": "BRAND",
   "dm": "Hey, thanks so much for your interest. We'd love to create some free winning creative for you.\n\nWhat's your brands URL?\n\nAnd roughly how much are you spending on ads each month right now?",
   "resource": null,
@@ -369,21 +389,23 @@
   "state": "scheduled",
   "prepared": "done",
   "created_at": "2026-12-18T12:47:39.254Z",
-  "updated_at": "2026-12-18T13:53:19.000Z",
+  "updated_at": "2026-12-18T14:40:57.920Z",
   "drafting": null,
   "dm_sync": {
-   "state": "needs",
-   "note": "Add the public link to the giveaway",
-   "at": "2026-12-18T13:53:19.001Z"
+   "state": "draft",
+   "id": 11,
+   "media": null,
+   "at": "2026-12-18T14:41:07.543Z"
   },
   "draft_error": null,
   "drafted_at": "2026-12-18T12:48:36.705Z",
   "batch": "trials-upper-floor-f1-349-days",
   "cloud": {
    "state": "ready",
-   "sig": "b4667cb488d3afb3",
-   "at": "2026-12-18T13:55:24.141Z"
-  }
+   "sig": "cdfac9657d67d53d",
+   "at": "2026-12-18T14:40:58.532Z"
+  },
+  "dm_ask": true
  },
  {
   "id": "pmxt1tfh49ax1",
@@ -397,7 +419,7 @@
   "platforms": [
    "instagram"
   ],
-  "caption": "This 14-second nail ad has run for 349 days. One take, the product working in the first second, and new openings when it needs a refresh. BASK LA's ad, public on Meta; not an Upper Floor client.\n\nComment BRAND to apply for free ads.",
+  "caption": "This 14-second nail ad has run for 349 days. One take, the product working in the first second, and new openings when it needs a refresh. Ad: BASK LA, public on Meta. Not an Upper Floor client.\n\nComment BRAND to apply for free ads.",
   "keyword": "BRAND",
   "dm": "Hey, thanks so much for your interest. We'd love to create some free winning creative for you.\n\nWhat's your brands URL?\n\nAnd roughly how much are you spending on ads each month right now?",
   "resource": null,
@@ -405,19 +427,21 @@
   "collaborators": [],
   "batch": "trials-upper-floor-f1-349-days",
   "state": "scheduled",
-  "updated_at": "2026-12-18T13:53:19.000Z",
+  "updated_at": "2026-12-18T14:40:57.924Z",
   "created_at": "2026-12-18T13:53:19.000Z",
   "auto": true,
   "dm_sync": {
-   "state": "needs",
-   "note": "Add the public link to the giveaway",
-   "at": "2026-12-18T13:53:19.002Z"
+   "state": "draft",
+   "id": 12,
+   "media": null,
+   "at": "2026-12-18T14:41:07.688Z"
   },
   "cloud": {
    "state": "ready",
-   "sig": "25b096c900da4b22",
-   "at": "2026-12-18T13:55:33.257Z"
-  }
+   "sig": "dea61034c4f751e2",
+   "at": "2026-12-18T14:40:58.625Z"
+  },
+  "dm_ask": true
  },
  {
   "id": "pmxt1tfh439c2",
@@ -431,7 +455,7 @@
   "platforms": [
    "instagram"
   ],
-  "caption": "This 14-second nail ad has run for 349 days. One take, the product working in the first second, and new openings when it needs a refresh. BASK LA's ad, public on Meta; not an Upper Floor client.\n\nComment BRAND to apply for free ads.",
+  "caption": "This 14-second nail ad has run for 349 days. One take, the product working in the first second, and new openings when it needs a refresh. Ad: BASK LA, public on Meta. Not an Upper Floor client.\n\nComment BRAND to apply for free ads.",
   "keyword": "BRAND",
   "dm": "Hey, thanks so much for your interest. We'd love to create some free winning creative for you.\n\nWhat's your brands URL?\n\nAnd roughly how much are you spending on ads each month right now?",
   "resource": null,
@@ -439,14 +463,21 @@
   "collaborators": [],
   "batch": "trials-upper-floor-f1-349-days",
   "state": "scheduled",
-  "updated_at": "2026-12-18T13:53:19.000Z",
+  "updated_at": "2026-12-18T14:40:57.926Z",
   "created_at": "2026-12-18T13:53:19.000Z",
   "auto": true,
   "dm_sync": {
-   "state": "needs",
-   "note": "Add the public link to the giveaway",
-   "at": "2026-12-18T13:53:19.002Z"
-  }
+   "state": "draft",
+   "id": 13,
+   "media": null,
+   "at": "2026-12-18T14:41:07.748Z"
+  },
+  "cloud": {
+   "state": "ready",
+   "sig": "02c32e4fbf028fe2",
+   "at": "2026-12-18T14:40:58.837Z"
+  },
+  "dm_ask": true
  },
  {
   "id": "pmxt1tfh47l53",
@@ -460,7 +491,7 @@
   "platforms": [
    "instagram"
   ],
-  "caption": "This 14-second nail ad has run for 349 days. One take, the product working in the first second, and new openings when it needs a refresh. BASK LA's ad, public on Meta; not an Upper Floor client.\n\nComment BRAND to apply for free ads.",
+  "caption": "This 14-second nail ad has run for 349 days. One take, the product working in the first second, and new openings when it needs a refresh. Ad: BASK LA, public on Meta. Not an Upper Floor client.\n\nComment BRAND to apply for free ads.",
   "keyword": "BRAND",
   "dm": "Hey, thanks so much for your interest. We'd love to create some free winning creative for you.\n\nWhat's your brands URL?\n\nAnd roughly how much are you spending on ads each month right now?",
   "resource": null,
@@ -468,14 +499,21 @@
   "collaborators": [],
   "batch": "trials-upper-floor-f1-349-days",
   "state": "scheduled",
-  "updated_at": "2026-12-18T13:53:19.000Z",
+  "updated_at": "2026-12-18T14:40:57.927Z",
   "created_at": "2026-12-18T13:53:19.000Z",
   "auto": true,
   "dm_sync": {
-   "state": "needs",
-   "note": "Add the public link to the giveaway",
-   "at": "2026-12-18T13:53:19.002Z"
-  }
+   "state": "draft",
+   "id": 14,
+   "media": null,
+   "at": "2026-12-18T14:41:07.887Z"
+  },
+  "cloud": {
+   "state": "ready",
+   "sig": "a980132736d3d1b4",
+   "at": "2026-12-18T14:40:59.046Z"
+  },
+  "dm_ask": true
  },
  {
   "id": "pmxt1tfh4j7f4",
@@ -489,7 +527,7 @@
   "platforms": [
    "instagram"
   ],
-  "caption": "This 14-second nail ad has run for 349 days. One take, the product working in the first second, and new openings when it needs a refresh. BASK LA's ad, public on Meta; not an Upper Floor client.\n\nComment BRAND to apply for free ads.",
+  "caption": "This 14-second nail ad has run for 349 days. One take, the product working in the first second, and new openings when it needs a refresh. Ad: BASK LA, public on Meta. Not an Upper Floor client.\n\nComment BRAND to apply for free ads.",
   "keyword": "BRAND",
   "dm": "Hey, thanks so much for your interest. We'd love to create some free winning creative for you.\n\nWhat's your brands URL?\n\nAnd roughly how much are you spending on ads each month right now?",
   "resource": null,
@@ -497,13 +535,20 @@
   "collaborators": [],
   "batch": "trials-upper-floor-f1-349-days",
   "state": "scheduled",
-  "updated_at": "2026-12-18T13:53:19.000Z",
+  "updated_at": "2026-12-18T14:40:57.929Z",
   "created_at": "2026-12-18T13:53:19.000Z",
   "auto": true,
   "dm_sync": {
-   "state": "needs",
-   "note": "Add the public link to the giveaway",
-   "at": "2026-12-18T13:53:19.002Z"
-  }
+   "state": "draft",
+   "id": 15,
+   "media": null,
+   "at": "2026-12-18T14:41:07.952Z"
+  },
+  "cloud": {
+   "state": "ready",
+   "sig": "71120ce7ef60f389",
+   "at": "2026-12-18T14:40:59.140Z"
+  },
+  "dm_ask": true
  }
 ]

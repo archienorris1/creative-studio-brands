@@ -3,9 +3,11 @@
   "lang": "en-GB",
   "keyword_style": "pill",
   "colours": {
-    "strip": "#0E0E0E",
-    "accent": "#EA340E",
-    "ground": "#EDEEEE"
+    "strip": "#000000",
+    "accent": "#FC3401",
+    "on_accent": "#000000",
+    "ground": "#F5F2EB",
+    "graphite": "#272727"
   },
   "cta": {
     "title": "Want this done for your brand?",
@@ -15,14 +17,20 @@
   },
   "footer": "Upper Floor \u00b7 upperfloor.co \u00b7 @upperfloor.co",
   "status": "CTA confirmed by Archie 9 Dec 2026: link upperfloor.co/#book, line 'Creative that sells. Ads that scale.' (UF is no longer pitched as ecom-only).",
-  "logo_height": 34,
+  "logo_height": 40,
   "fonts": {
-    "family": "Inter Tight",
-    "file": "fonts/InterTight-VF.ttf",
-    "accent": "skewX(-12deg) weight 900"
+    "family": "Inter",
+    "file": "fonts/InterVariable.ttf",
+    "weights": {
+      "headline": 500,
+      "body": 400,
+      "cta": 600
+    },
+    "accent": "Signal Orange, weight 600, no slant"
   },
   "logo": {
     "on_dark": "logos/uf-logo-off.png",
     "on_light": "logos/uf-logo-ink.png"
-  }
+  },
+  "brand_kit": "18 Dec 2026: Archie's brand kit is the single source. Black text on orange buttons; wordmark never under 150px wide (use logos/uf-symbol-*.png in tight spots)."
 }

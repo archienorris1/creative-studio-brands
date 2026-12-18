@@ -1,15 +1,15 @@
-/* Upper Floor tokens for the motion library: new branding 18 Dec 2026 (ink stage, off-white cards, orange highlights only).
-   Upper Floor only. Old green tokens in ../_old-green-2026-12-18/motion/brand.css.
+/* Upper Floor tokens for the motion library: brand kit 18 Dec 2026 (black stage, warm paper cards, Signal Orange accents and colour blocks with black text).
+   Upper Floor only. Earlier packs: ../_pre-kit-2026-12-18/motion/brand.css and ../_old-green-2026-12-18/motion/brand.css.
    Mono (prompt text) is JetBrains Mono from Google Fonts at render time (OFL); nothing borrowed from another brand. */
 @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&display=block');
-@font-face { font-family: 'Inter Tight'; src: url('fonts/InterTight-VF.ttf') format('truetype'); font-weight: 100 900; }
+@font-face { font-family: 'Inter'; src: url('fonts/InterVariable.ttf') format('truetype'); font-weight: 100 900; }
 :root {
-  --ground: #0E0E0E; --on-ground: #EDEEEE;
-  --paper: #EDEEEE; --on-paper: #0E0E0E;
-  --accent: #EA340E; --accent-deep: #B92A0B; --accent-lift: #FF5A33;
-  --alarm: #EA340E;
-  --panel: #161616; --on-panel: #EDEEEE; --muted: #8E8B82;
-  --font-display: 'Inter Tight'; --font-body: 'Inter Tight'; --font-mono: 'JetBrains Mono'; --font-accent: 'Inter Tight';
+  --ground: #000000; --on-ground: #F5F2EB;
+  --paper: #F5F2EB; --on-paper: #000000;
+  --accent: #FC3401; --accent-deep: #C42900; --accent-lift: #FF5C33;
+  --alarm: #FC3401;
+  --panel: #272727; --on-accent: #000000; --on-panel: #F5F2EB; --muted: #8A857B;
+  --font-display: 'Inter'; --font-body: 'Inter'; --font-mono: 'JetBrains Mono'; --font-accent: 'Inter';
 }
-.disp { font-family: var(--font-display), sans-serif; font-weight: 900; letter-spacing: -0.055em; text-transform: lowercase; }
-.acc { font-family: var(--font-accent), sans-serif; font-weight: 900; display: inline-block; transform: skewX(-12deg); color: var(--accent); }
+.disp { font-family: var(--font-display), sans-serif; font-weight: 500; letter-spacing: -0.04em; }
+.acc { font-family: var(--font-accent), sans-serif; font-weight: 600; color: var(--accent); }

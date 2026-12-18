@@ -21,13 +21,13 @@
     },
     {
       "n": "UF4", "topic": "captions", "day": "all",
-      "rule": "Captions lowercase, in the brand font, one slanted keyword per line at most (like the logo).",
-      "check": "Caption plan: every line text == text.lower() (brand names excepted only if Archie says so); font = the Upper Floor caption font in style/; count of slanted words per line <= 1. FAIL per line."
+      "rule": "Captions lowercase, in Inter (brand kit), one orange keyword per line at most; no slanted or italic words (italics belong to the logo).",
+      "check": "Caption plan: every line text == text.lower() (brand names excepted only if Archie says so); font = the Upper Floor caption font in style/; count of orange emphasis words per line <= 1 and emphasisTransform is none. FAIL per line."
     },
     {
       "n": "UF5", "topic": "orange-highlights-only", "day": "all",
-      "rule": "Orange #EA340E only for highlights; never a full-frame background.",
-      "check": "Sample 1 frame per second: share of pixels within deltaE 10 of #EA340E <= 25% of the frame on every sample. FAIL above, with the timestamp."
+      "rule": "Signal Orange #FC3401 for highlights; a full orange colour block only on title cards and the end card, always with black text on it.",
+      "check": "Sample 1 frame per second: share of pixels within deltaE 10 of #FC3401 <= 25% of the frame on every sample outside title cards and the end card. FAIL above, with the timestamp."
     },
     {
       "n": "UF6", "topic": "music-under-voice", "day": "all",

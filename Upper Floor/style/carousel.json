@@ -1,52 +1,58 @@
 {
   "brand": "Upper Floor",
-  "status": "New branding 18 Dec 2026 (Archie: 'swap upper floor to our new branding'; reference: the content plan artifact). Old green draft kept in _old-green-2026-12-18/carousel.json. DRAFT 2026-12-01: from the five carousel cards in ../references/carousel/cards/ and the approved short-style pack (Cream format bank, Instrument Serif accent). Archie approves before the first post.",
+  "status": "Brand kit 18 Dec 2026 (Archie's complete kit, single source; earlier same-day pack in _pre-kit-2026-12-18/): Warm Paper or Black ground, Inter (500 headlines tight, 400 body, 600 labels/CTA), Signal Orange for highlights and colour blocks with black text on it. Logo = kit primary wordmark (150px+ wide), never retyped. New branding 18 Dec 2026 (Archie: 'swap upper floor to our new branding'; reference: the content plan artifact). Old green draft kept in _old-green-2026-12-18/carousel.json. DRAFT 2026-12-01: from the five carousel cards in ../references/carousel/cards/ and the approved short-style pack (Cream format bank, Instrument Serif accent). Archie approves before the first post.",
   "size": [
     1080,
     1350
   ],
   "colours": {
-    "ground": "#EDEEEE",
-    "ink": "#0E0E0E",
-    "accent": "#EA340E",
-    "accent_on_dark": "#EA340E",
-    "muted": "#8E8B82",
+    "ground": "#F5F2EB",
+    "ink": "#000000",
+    "accent": "#FC3401",
+    "accent_on_dark": "#FC3401",
+    "on_accent": "#000000",
+    "muted": "#6E6A62",
     "card": "#FFFFFF",
-    "rule": "#D6D3C9"
+    "rule": "#D8D2C6",
+    "graphite": "#272727"
   },
   "fonts": {
     "sans": {
-      "family": "Inter Tight",
+      "family": "Inter",
       "files": {
-        "100-900": "fonts/InterTight-VF.ttf"
+        "100-900": "fonts/InterVariable.ttf"
       },
       "weights": {
-        "body": 500,
-        "headline": 900
+        "body": 400,
+        "headline": 500,
+        "label": 600
       },
-      "tracking": "-0.055em headlines"
+      "tracking": "-0.04em headlines"
     },
     "accent": {
-      "family": "Inter Tight",
-      "style": "skewX(-12deg), weight 900",
+      "family": "Inter",
+      "style": "weight 600, colour Signal Orange (no slant, no serif)",
       "files": {
-        "100-900": "fonts/InterTight-VF.ttf"
+        "100-900": "fonts/InterVariable.ttf"
       },
-      "rule": "one word or short phrase per headline slanted like the logo, never a whole sentence"
+      "rule": "one word or short phrase per headline in orange, never a whole sentence; never imitate the logo's italic in type"
     }
   },
   "logo": {
     "on_light": "logos/uf-logo-ink.png",
     "on_dark": "logos/uf-logo-off.png",
-    "height": 58,
-    "top": 36
+    "on_orange": "logos/uf-logo-ink.png",
+    "min_width": 150,
+    "height": 72,
+    "top": 36,
+    "rule": "kit primary wordmark, never under 150px wide, never retyped, stretched, outlined or shadowed"
   },
   "type": {
     "cover_headline": 150,
     "headline": 100,
     "headline_min": 64,
     "leading": 0.96,
-    "tracking": "-0.03em",
+    "tracking": "-0.04em",
     "body": 32,
     "body_min": 25,
     "body_leading": 1.32,
@@ -63,6 +69,6 @@
     "max": 10
   },
   "page_cue": "SWIPE pill bottom right on every slide but the last",
-  "accent_use": "Green only for: the highlighted clause in body copy, the keyword tag, step numbers. Never two accents. Pictures may bring their own colour.",
-  "dark_slides": "Problem slide and CTA slide on Ink, type Cream, accent words in accent_on_dark."
+  "accent_use": "Signal Orange for: the highlighted word or clause, the keyword tag, step numbers, and full colour blocks (cover or CTA slide) with black text. Never small white text on orange. No gradients, decorative arrows, handwritten fonts or cute graphics.",
+  "dark_slides": "Problem slide on Black, type Warm Paper, accent words in orange. CTA slide may be a full Signal Orange block with black type."
 }

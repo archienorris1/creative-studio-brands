@@ -33,7 +33,7 @@
   "dm_sync": {
    "state": "needs",
    "note": "Add the public link to the giveaway",
-   "at": "2026-12-15T10:50:16.765Z"
+   "at": "2026-12-18T14:03:45.214Z"
   }
  },
  {
@@ -73,7 +73,7 @@
    "state": "live",
    "id": 1,
    "media": "18032696651871994",
-   "at": "2026-12-15T10:50:16.765Z"
+   "at": "2026-12-18T14:03:45.214Z"
   },
   "posting": null,
   "posted_to": {
@@ -129,7 +129,7 @@
    "state": "live",
    "id": 2,
    "media": "18039770561665556",
-   "at": "2026-12-15T10:50:16.889Z"
+   "at": "2026-12-18T14:03:45.486Z"
   },
   "post_tries": {},
   "post_errors": {},
@@ -185,7 +185,7 @@
    "state": "live",
    "id": 3,
    "media": "18152444524605015",
-   "at": "2026-12-15T10:50:17.320Z"
+   "at": "2026-12-18T14:03:45.665Z"
   },
   "post_tries": {},
   "post_errors": {},
@@ -241,7 +241,7 @@
    "state": "live",
    "id": 4,
    "media": "18167844007499645",
-   "at": "2026-12-15T10:50:17.434Z"
+   "at": "2026-12-18T14:03:46.267Z"
   },
   "post_tries": {},
   "post_errors": {},
@@ -297,7 +297,7 @@
    "state": "live",
    "id": 5,
    "media": "18462950587132350",
-   "at": "2026-12-15T10:50:17.561Z"
+   "at": "2026-12-18T14:03:46.388Z"
   },
   "post_tries": {},
   "post_errors": {},
@@ -319,5 +319,116 @@
   "ig_url": "https://www.instagram.com/reel/Dg55v-nqSSg/",
   "posted_at": "2026-12-15T10:50:16.763Z",
   "posted_by": "HellaChat"
+ },
+ {
+  "id": "pmxt20ld1cq5",
+  "project": "ab-systems-2026-wrapped-short",
+  "version": "original",
+  "file": "media/final-v2.mp4",
+  "cover": "media/thumb.jpg",
+  "trial": false,
+  "title": "Your business's 2026 Wrapped Short",
+  "at": "2026-12-19T08:00",
+  "platforms": [
+   "instagram",
+   "facebook"
+  ],
+  "caption": "Everyone's posting their Wrapped right now. Yours is nice. Your business had a year too.\n\nIt comes down to five numbers: enquiries in, replied to the same day, quoted, won, and where those wins came from. Could you pull those up in under a minute?\n\nThe gap between replying and winning is where next year's growth is sitting, and knowing your top source tells you where to spend in January.\n\nYou don't need fancy software for this. A spreadsheet is more than fine.\n\nComment WRAPPED and I'll send you the builder. Pop your five numbers in and it makes your year card.\n\n#ABSystems #SmallBusiness #2026Wrapped #BusinessOwner",
+  "keyword": "WRAPPED",
+  "dm": "Here's your Wrapped builder. Five numbers, and it makes your year card and shows where most enquiries dropped off. What was your best month this year?",
+  "resource": {
+   "title": "Your 2026 Wrapped builder",
+   "page": "https://claude.ai/artifact/PNVxhxKm46ZMQiRS3AmUJK",
+   "url": null
+  },
+  "post_from": null,
+  "collaborators": [],
+  "auto": false,
+  "state": "draft",
+  "prepared": "done",
+  "created_at": "2026-12-18T13:58:53.221Z",
+  "updated_at": "2026-12-18T13:58:53.221Z",
+  "drafting": null,
+  "dm_sync": {
+   "state": "needs",
+   "note": "Add the public link to the giveaway",
+   "at": "2026-12-18T14:03:46.532Z"
+  },
+  "draft_error": null,
+  "drafted_at": "2026-12-18T13:59:23.449Z"
+ },
+ {
+  "id": "pmxt21m6vb7a",
+  "project": "ab-systems-find-the-leak-short",
+  "version": "original",
+  "file": "media/final-v2.mp4",
+  "cover": "media/thumb.jpg",
+  "trial": false,
+  "title": "Find the leak before you buy the tool Short",
+  "at": "2026-12-19T18:00",
+  "platforms": [
+   "instagram",
+   "facebook"
+  ],
+  "caption": "Before you spend another penny on an AI tool, answer this first.\n\nPull up your last 10 enquiries. How many got a reply the same day? How many actually got a quote? And how many did you chase once that quote went out?\n\nAlmost half of UK small businesses use AI now, but only about one in five feel confident with it. Most are buying tools before they know what's actually broken. A chatbot won't fix a quote nobody has chased.\n\nNine times out of ten the fix is one boring step, not another app.\n\nComment LEAK and I'll send you the full leak finder.\n\n#ABSystems #SmallBusiness #BusinessOwner #AI",
+  "keyword": "LEAK",
+  "dm": "Here's the leak finder. Put in your last ten enquiries and it shows where they drop off and what to fix first. What kind of business is it for?",
+  "resource": {
+   "title": "The leak finder",
+   "page": "https://claude.ai/artifact/UCrTYUTprWBK2ELjgTqvb3",
+   "url": null
+  },
+  "post_from": null,
+  "collaborators": [],
+  "auto": false,
+  "state": "draft",
+  "prepared": "done",
+  "created_at": "2026-12-18T13:59:40.951Z",
+  "updated_at": "2026-12-18T13:59:40.951Z",
+  "drafting": null,
+  "dm_sync": {
+   "state": "needs",
+   "note": "Add the public link to the giveaway",
+   "at": "2026-12-18T14:03:46.532Z"
+  },
+  "draft_error": null,
+  "drafted_at": "2026-12-18T14:00:11.405Z"
+ },
+ {
+  "id": "pmxt26unvpq7",
+  "project": "ab-systems-who-tells-the-team-short",
+  "version": "original",
+  "file": "media/final-v3.mp4",
+  "cover": "media/thumb.jpg",
+  "trial": false,
+  "title": "The sale's closed, who tells the team Short",
+  "at": "2026-12-20T08:00",
+  "platforms": [
+   "instagram",
+   "facebook"
+  ],
+  "caption": "Most jobs don't go wrong in the sale. They go wrong in the hour after it closes.\n\nDeal's done, sales are buzzing. Then whoever does the work gets a forwarded email with half the details, and ends up ringing the client to ask what's already been said.\n\nThe first week is when a client decides if they picked the right people.\n\nThe fix is one sheet, filled in before day one, so the team isn't starting from a forwarded email.\n\nComment HANDOFF and I'll send you the handover sheet.\n\n#ABSystems #SmallBusiness #BusinessOwner #Sales",
+  "keyword": "HANDOFF",
+  "dm": "Here's the handover sheet. Pick your business type and it gives you the fields your team needs before day one. Who does the handover in your business right now?",
+  "resource": {
+   "title": "Won-job handover sheet",
+   "page": "https://claude.ai/artifact/2e74mEgSi9ffpK7wMPejuR",
+   "url": null
+  },
+  "post_from": null,
+  "collaborators": [],
+  "auto": false,
+  "state": "draft",
+  "prepared": "done",
+  "created_at": "2026-12-18T14:03:45.211Z",
+  "updated_at": "2026-12-18T14:03:45.211Z",
+  "drafting": null,
+  "dm_sync": {
+   "state": "needs",
+   "note": "Add the public link to the giveaway",
+   "at": "2026-12-18T14:03:46.532Z"
+  },
+  "draft_error": null,
+  "drafted_at": "2026-12-18T14:04:36.966Z"
  }
 ]

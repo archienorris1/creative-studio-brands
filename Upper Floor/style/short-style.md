@@ -1,3 +1,5 @@
+> **Brand kit 18 Dec 2026 (wins over everything below):** Archie's complete Upper Floor kit is the single source (`~/Downloads/Upper Floor Brand Kit`, Drive folder "Upper Floor Brand Kit", logos copied to `logos/kit/`). Signal Orange `#FC3401`, Black `#000000`, White, Warm Paper `#F5F2EB`, Graphite `#272727`. Inter only (`fonts/InterVariable.ttf`): 500 headlines with tight tracking, 400 body, 600 data and CTAs. Black text on orange, never small white text on orange. Logo = kit primary wordmark (`logos/uf-logo-*.png`), never under 150px wide (symbol `logos/uf-symbol-*.png` for small spots), never retyped in Inter, stretched, outlined or shadowed. Emphasis is an orange word, no slant and no serif. Bold, editorial, generous space, colour blocks; no handwritten fonts, decorative arrows, gradients or cute graphics. Read any older colour, font or slant below as these. Earlier packs: `_pre-kit-2026-12-18/`, `_old-green-2026-12-18/`.
+
 # Upper Floor: Short style (DRAFT, measured 2026-11-30; dark stage and warm room approved by Archie 2026-11-30)
 
 Measured from the 14 editing cards in `../references/short/cards/` (byjoeym, dash.directed, aiwithremy, kallawaymarketing) with `tools/refstudy.py`, plus the 16 ideas outliers for format and hooks. Status: DRAFT until Archie approves. Nothing here comes from AB Systems' pack.
@@ -15,14 +17,14 @@ The old green pack (Cream, Green #1B8A3F, Open Sauce Sans, Instrument Serif Ital
 
 | Role | Value |
 |---|---|
-| Ground (stage) | Ink `#0E0E0E` |
-| Ground (light cards, carousels) | Off-white `#EDEEEE` |
-| Accent, highlights only, 25% of the frame or less (UF5) | Orange `#EA340E` (never a full background on every post) |
-| Muted | Grey `#8E8B82` |
-| Type | Inter Tight (OFL, `fonts/InterTight-VF.ttf`, variable 100-900), heavy 800/900, lowercase, tight tracking (-0.04 to -0.055em) |
-| Accent type | the same Inter Tight 900 with one word slanted `skewX(-12deg)`, like "upper" in the logo; one word per line, never an italic serif |
-| Logo | `logos/uf-logo-off.png` (on Ink), `logos/uf-logo-ink.png` (on Off-white or Orange), `logos/uf-logo-orange.png` (on Ink, when it is the only orange in frame); lowercase "upper" slanted with "floor" above |
-| Captions on video | Off-white Inter Tight 800 with a soft shadow for legibility, the one slanted word in Orange (`captions.json`) |
+| Ground (stage) | Black `#000000` |
+| Ground (light cards, carousels) | Warm Paper `#F5F2EB` |
+| Accent (UF5) | Signal Orange `#FC3401`: highlights, plus full colour blocks on title and end cards with black text |
+| Secondary dark | Graphite `#272727` |
+| Type | Inter (OFL, `fonts/InterVariable.ttf`, variable 100-900): 500 headlines tight (-0.04em), 400 body, 600 data/CTA; captions lowercase |
+| Accent type | one word per line in Signal Orange, same font, no slant, no serif (italics belong to the logo) |
+| Logo | kit primary wordmark: `logos/uf-logo-off.png` (white, on Black), `logos/uf-logo-ink.png` (black, on Warm Paper or Orange), `logos/uf-logo-orange.png` (on Black); 150px wide minimum, else `logos/uf-symbol-*.png` |
+| Captions on video | Warm Paper Inter 600 lowercase with a soft shadow, one orange word per line (`captions.json`) |
 
 ## Sound set (18 Dec 2026)
 

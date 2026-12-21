@@ -1131,16 +1131,12 @@
   "cloud": {
    "state": "ready",
    "sig": "ae77c44f6f178b2a",
-   "at": "2026-12-21T11:07:29.746Z"
+   "at": "2026-12-21T11:10:12.331Z"
   },
   "posted_to": {},
-  "post_tries": {
-   "instagram": 3
-  },
-  "post_errors": {
-   "instagram": "User is performing too many actions"
-  },
-  "post_error": "instagram: User is performing too many actions"
+  "post_tries": null,
+  "post_errors": null,
+  "post_error": null
  },
  {
   "id": "pmxt3tj617sv2",
@@ -1181,16 +1177,12 @@
   "cloud": {
    "state": "ready",
    "sig": "91eeb917f5f4c546",
-   "at": "2026-12-21T11:07:30.586Z"
+   "at": "2026-12-21T11:10:12.494Z"
   },
   "posted_to": {},
-  "post_tries": {
-   "instagram": 3
-  },
-  "post_errors": {
-   "instagram": "User is performing too many actions"
-  },
-  "post_error": "instagram: User is performing too many actions"
+  "post_tries": null,
+  "post_errors": null,
+  "post_error": null
  },
  {
   "id": "pmxt3tj61thf3",
@@ -1231,16 +1223,12 @@
   "cloud": {
    "state": "ready",
    "sig": "50ccd56f0863373f",
-   "at": "2026-12-21T11:07:31.786Z"
+   "at": "2026-12-21T11:10:12.733Z"
   },
   "posted_to": {},
-  "post_tries": {
-   "instagram": 3
-  },
-  "post_errors": {
-   "instagram": "User is performing too many actions"
-  },
-  "post_error": "instagram: User is performing too many actions"
+  "post_tries": null,
+  "post_errors": null,
+  "post_error": null
  },
  {
   "id": "pmxt3tj617tl4",
@@ -1281,15 +1269,11 @@
   "cloud": {
    "state": "ready",
    "sig": "71c53cead34e2736",
-   "at": "2026-12-21T11:07:32.789Z"
+   "at": "2026-12-21T11:10:12.863Z"
   },
   "posted_to": {},
-  "post_tries": {
-   "instagram": 3
-  },
-  "post_errors": {
-   "instagram": "User is performing too many actions"
-  },
-  "post_error": "instagram: User is performing too many actions"
+  "post_tries": null,
+  "post_errors": null,
+  "post_error": null
  }
 ]

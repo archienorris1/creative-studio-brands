@@ -12,7 +12,9 @@ One of these, in plain words:
 
 **Hook** (one line, under 18 words). Pick from the hook list below and adapt it to the build. It must open a question the viewer wants answered.
 
-**Context** (30 to 70 words). The business, the problem, how they were doing it before. No jargon.
+**Supporting hook** (one line, straight after the hook; added 19 Dec 2026). Name the answer the owner is already guessing and rule it out ("You'd think it's the closers, but it's nearly always the five minutes after the form comes in"), or put a real cost or number on the hook. Context starts after it.
+
+**Context** (30 to 70 words). Open on one specific scene, time or object rather than a summary ("Someone fills in your form at two minutes past nine and doesn't get a call until half four"). The business, the problem, how they were doing it before. No jargon.
 
 **Why it matters** (30 to 70 words). What the problem was costing them. Why another business owner watching should care.
 
@@ -24,7 +26,7 @@ Repeat context, why it matters and mini hook for each step of the build. Long-fo
 
 ## Voice
 
-Plain English a 14-year-old could follow, said the way Archie actually talks: full, joined-up sentences (mostly 8 to 20 words) with contractions, linked by so, because, and, but. At most one short punchy line per script, never a run of 2 to 3 word sentences, which sound fake on camera and cut badly (Archie, 18 Dec 2026). Active voice. Specific numbers over adjectives. Contrarian about methods, never about people or competitors. Calm and confident, never confessional, ranty or hype.
+Plain English a 14-year-old could follow, said the way Archie actually talks: full, joined-up sentences (mostly 8 to 20 words) with contractions, linked by so, because, and, but. At most one short punchy line per script, never a run of 2 to 3 word sentences, which sound fake on camera and cut badly (Archie, 18 Dec 2026). Active voice. Specific numbers over adjectives. Contrarian about methods, never about people or competitors. Calm and confident, never confessional, ranty or hype. Peer, not guru: what he found running the teams, never "the hack nobody's telling you". One number per sentence. The CTA joins the payoff with "So", and nothing comes after it. How Archie really talks, from his raw takes: `styles/presenters/archie.md` in Creative Studio.
 
 ## Hooks
 
@@ -36,6 +38,12 @@ Adapt one per video. Never use the line word for word.
 4. They'll tell you [X] is crucial. Really it's about [Y].
 5. Fun fact you didn't know about [the topic]...
 6. I want you to think about this: [cost or time figure].
+7. The [one thing / three things] [owners / your team] [don't see / get wrong] about [X]. (knowledge gap)
+8. [Real company or creator] says [their take]. [Here's where that breaks.] (react to a real take, credited on screen)
+9. [Time] ago I was [running eight setters / making 3 videos a day], and [the moment it went wrong]. (time-anchored scene, then turn to the viewer in line 2)
+10. Two [trades / agencies] get the same [enquiry / lead] on Monday. One [does X], one [does Y]. (two businesses compared)
+
+Every hook speaks to the viewer's business; if it opens on Archie, the supporting hook turns to them. On-screen text is 6 words or fewer and adds the topic or stakes, never the said line copied. Borrow a new structure only from an outlier (views at least 5 times the creator's followers), never the words. Tier lists and rate-this formats get views but few follows: only when Archie asks.
 
 ## Not used
 

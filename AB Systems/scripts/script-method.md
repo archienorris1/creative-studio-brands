@@ -12,6 +12,8 @@ One of these, in plain words:
 
 **Hook** (one line, under 18 words). Pick from the hook list below and adapt it to the build. It must open a question the viewer wants answered.
 
+A Short gets **3 hooks** on one body (Archie, 21 Dec 2026, for AB and Upper Floor; was 5): hook 1 opens the body take, hooks 2 and 3 are filmed as their own openings, and they run as one round of trial reels over two evenings. Each hook opens on a visibly different first shot (Archie to camera, the real screen, a closer crop, the result), never just a different line, because Instagram marks near-copies down.
+
 **Supporting hook** (one line, straight after the hook; added 19 Dec 2026). Name the answer the owner is already guessing and rule it out ("You'd think it's the closers, but it's nearly always the five minutes after the form comes in"), or put a real cost or number on the hook. Context starts after it.
 
 **Context** (30 to 70 words). Open on one specific scene, time or object rather than a summary ("Someone fills in your form at two minutes past nine and doesn't get a call until half four"). The business, the problem, how they were doing it before. No jargon.

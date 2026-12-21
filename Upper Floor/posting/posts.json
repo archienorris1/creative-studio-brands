@@ -27,7 +27,7 @@
    "state": "live",
    "id": 1,
    "media": "17950659867376434",
-   "at": "2026-12-21T09:53:07.157Z"
+   "at": "2026-12-21T11:07:20.076Z"
   },
   "draft_error": null,
   "drafted_at": "2026-12-18T12:59:35.524Z",
@@ -80,7 +80,7 @@
    "state": "live",
    "id": 2,
    "media": "17991319155086412",
-   "at": "2026-12-21T09:53:09.309Z"
+   "at": "2026-12-21T11:07:20.244Z"
   },
   "cloud": {
    "state": "ready",
@@ -130,7 +130,7 @@
    "state": "live",
    "id": 3,
    "media": "18662655667060943",
-   "at": "2026-12-21T09:53:09.563Z"
+   "at": "2026-12-21T11:07:20.474Z"
   },
   "cloud": {
    "state": "ready",
@@ -180,7 +180,7 @@
    "state": "live",
    "id": 4,
    "media": "18134189075478951",
-   "at": "2026-12-21T09:53:09.660Z"
+   "at": "2026-12-21T11:07:20.553Z"
   },
   "cloud": {
    "state": "ready",
@@ -230,7 +230,7 @@
    "state": "live",
    "id": 5,
    "media": "18125742317058889",
-   "at": "2026-12-21T09:53:09.739Z"
+   "at": "2026-12-21T11:07:20.674Z"
   },
   "cloud": {
    "state": "ready",
@@ -281,7 +281,7 @@
    "state": "live",
    "id": 6,
    "media": "next",
-   "at": "2026-12-21T09:53:09.840Z"
+   "at": "2026-12-21T11:07:20.786Z"
   },
   "draft_error": null,
   "drafted_at": "2026-12-18T12:34:11.478Z",
@@ -320,7 +320,7 @@
    "state": "draft",
    "id": 7,
    "media": null,
-   "at": "2026-12-21T09:53:09.930Z"
+   "at": "2026-12-21T11:07:20.904Z"
   },
   "cloud": {
    "state": "ready",
@@ -356,7 +356,7 @@
    "state": "draft",
    "id": 8,
    "media": null,
-   "at": "2026-12-21T09:53:10.020Z"
+   "at": "2026-12-21T11:07:21.013Z"
   },
   "cloud": {
    "state": "ready",
@@ -392,7 +392,7 @@
    "state": "draft",
    "id": 9,
    "media": null,
-   "at": "2026-12-21T09:53:10.106Z"
+   "at": "2026-12-21T11:07:21.108Z"
   },
   "cloud": {
    "state": "ready",
@@ -428,7 +428,7 @@
    "state": "draft",
    "id": 10,
    "media": null,
-   "at": "2026-12-21T09:53:10.180Z"
+   "at": "2026-12-21T11:07:21.183Z"
   },
   "cloud": {
    "state": "ready",
@@ -456,13 +456,24 @@
   "cover": "media/trials/20261218-151923-hook-02.jpg",
   "trial": false,
   "at": "2026-12-22T18:00",
-  "auto": false,
-  "state": "draft",
+  "auto": true,
+  "state": "scheduled",
   "prepared": "trial-winner",
   "feed_of": "upper-floor-t1-39-ads",
   "note": "Trial winner: Hook 2 (160 views, 4.6 s avg watch). Feed post for Tue 22. Open it, check, and save to put it on the calendar.",
   "created_at": "2026-12-21T10:15:06.000Z",
-  "updated_at": "2026-12-21T10:15:06.000Z"
+  "updated_at": "2026-12-21T11:07:20.071Z",
+  "cloud": {
+   "state": "ready",
+   "sig": "199790d2b2781425",
+   "at": "2026-12-21T11:07:21.639Z"
+  },
+  "dm_sync": {
+   "state": "draft",
+   "id": 16,
+   "media": null,
+   "at": "2026-12-21T11:07:21.284Z"
+  }
  },
  {
   "id": "pmxszgzjqlgb",
@@ -492,7 +503,7 @@
    "state": "draft",
    "id": 11,
    "media": null,
-   "at": "2026-12-21T09:53:10.263Z"
+   "at": "2026-12-21T11:07:21.420Z"
   },
   "draft_error": null,
   "drafted_at": "2026-12-18T12:48:36.705Z",
@@ -531,7 +542,7 @@
    "state": "draft",
    "id": 12,
    "media": null,
-   "at": "2026-12-21T09:53:10.356Z"
+   "at": "2026-12-21T11:07:21.522Z"
   },
   "cloud": {
    "state": "ready",
@@ -567,7 +578,7 @@
    "state": "draft",
    "id": 13,
    "media": null,
-   "at": "2026-12-21T09:53:10.461Z"
+   "at": "2026-12-21T11:07:21.621Z"
   },
   "cloud": {
    "state": "ready",
@@ -603,7 +614,7 @@
    "state": "draft",
    "id": 14,
    "media": null,
-   "at": "2026-12-21T09:53:10.533Z"
+   "at": "2026-12-21T11:07:21.726Z"
   },
   "cloud": {
    "state": "ready",
@@ -639,7 +650,7 @@
    "state": "draft",
    "id": 15,
    "media": null,
-   "at": "2026-12-21T09:53:10.602Z"
+   "at": "2026-12-21T11:07:21.822Z"
   },
   "cloud": {
    "state": "ready",

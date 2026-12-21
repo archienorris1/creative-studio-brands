@@ -33,7 +33,7 @@
   "dm_sync": {
    "state": "needs",
    "note": "Add the public link to the giveaway",
-   "at": "2026-12-21T09:53:10.676Z"
+   "at": "2026-12-21T11:07:38.028Z"
   }
  },
  {
@@ -73,7 +73,7 @@
    "state": "live",
    "id": 1,
    "media": "18032696651871994",
-   "at": "2026-12-21T09:53:10.677Z"
+   "at": "2026-12-21T11:07:38.028Z"
   },
   "posting": null,
   "posted_to": {
@@ -129,7 +129,7 @@
    "state": "live",
    "id": 2,
    "media": "18039770561665556",
-   "at": "2026-12-21T09:53:10.824Z"
+   "at": "2026-12-21T11:07:38.128Z"
   },
   "post_tries": {},
   "post_errors": {},
@@ -185,7 +185,7 @@
    "state": "live",
    "id": 3,
    "media": "18152444524605015",
-   "at": "2026-12-21T09:53:11.064Z"
+   "at": "2026-12-21T11:07:38.303Z"
   },
   "post_tries": {},
   "post_errors": {},
@@ -241,7 +241,7 @@
    "state": "live",
    "id": 4,
    "media": "18167844007499645",
-   "at": "2026-12-21T09:53:11.200Z"
+   "at": "2026-12-21T11:07:38.409Z"
   },
   "post_tries": {},
   "post_errors": {},
@@ -297,7 +297,7 @@
    "state": "live",
    "id": 5,
    "media": "18462950587132350",
-   "at": "2026-12-21T09:53:11.319Z"
+   "at": "2026-12-21T11:07:38.526Z"
   },
   "post_tries": {},
   "post_errors": {},
@@ -354,7 +354,7 @@
    "state": "live",
    "id": 6,
    "media": "18135131770833791",
-   "at": "2026-12-21T09:53:11.505Z"
+   "at": "2026-12-21T11:07:38.653Z"
   },
   "draft_error": null,
   "drafted_at": "2026-12-18T14:00:11.405Z",
@@ -414,7 +414,7 @@
    "state": "live",
    "id": 7,
    "media": "17985051504149448",
-   "at": "2026-12-21T09:53:11.631Z"
+   "at": "2026-12-21T11:07:38.767Z"
   },
   "cloud": {
    "state": "ready",
@@ -470,7 +470,7 @@
    "state": "live",
    "id": 8,
    "media": "17963106357328358",
-   "at": "2026-12-21T09:53:11.735Z"
+   "at": "2026-12-21T11:07:38.874Z"
   },
   "cloud": {
    "state": "ready",
@@ -526,7 +526,7 @@
    "state": "live",
    "id": 9,
    "media": "18123688102785324",
-   "at": "2026-12-21T09:53:11.851Z"
+   "at": "2026-12-21T11:07:38.995Z"
   },
   "cloud": {
    "state": "ready",
@@ -582,7 +582,7 @@
    "state": "live",
    "id": 10,
    "media": "18069708212536463",
-   "at": "2026-12-21T09:53:11.966Z"
+   "at": "2026-12-21T11:07:39.097Z"
   },
   "cloud": {
    "state": "ready",
@@ -638,7 +638,7 @@
    "state": "live",
    "id": 11,
    "media": "18284740060305319",
-   "at": "2026-12-21T09:53:12.088Z"
+   "at": "2026-12-21T11:07:39.215Z"
   },
   "draft_error": null,
   "drafted_at": "2026-12-18T14:04:36.966Z",
@@ -663,190 +663,6 @@
   "ig_url": "https://www.instagram.com/reel/DhLf8NESPB7/",
   "posted_at": "2026-12-21T09:53:09.293Z",
   "posted_by": "HellaChat"
- },
- {
-  "id": "pmxt3tj61frl1",
-  "project": "ab-systems-who-tells-the-team-short",
-  "version": "hook-01",
-  "file": "media/trials/20261218-135315-hook-01.mp4",
-  "cover": "media/trials/20261218-135315-hook-01.jpg",
-  "trial": true,
-  "title": "The sale's closed, who tells the team Short",
-  "at": "2026-12-20T19:00",
-  "platforms": [
-   "instagram"
-  ],
-  "caption": "Most jobs don't go wrong in the sale. They go wrong in the hour after it closes.\n\nDeal's done, sales are buzzing. Then whoever does the work gets a forwarded email with half the details, and ends up ringing the client to ask what's already been said.\n\nThe first week is when a client decides if they picked the right people.\n\nThe fix is one sheet, filled in before day one, so the team isn't starting from a forwarded email.\n\nComment HANDOFF and I'll send you the handover sheet.\n\n#ABSystems #SmallBusiness #BusinessOwner #Sales",
-  "keyword": "HANDOFF",
-  "dm": "Here's the handover sheet. Pick your business type and it gives you the fields your team needs before day one. Who does the handover in your business right now?",
-  "dm_ask": false,
-  "resource": {
-   "title": "Won-job handover sheet",
-   "file": null,
-   "url": "https://hellachat.archie-419.workers.dev/g/handoff",
-   "page": "https://claude.ai/artifact/2e74mEgSi9ffpK7wMPejuR",
-   "published": "2026-12-18T14:51:17.640Z"
-  },
-  "post_from": null,
-  "collaborators": [],
-  "batch": "trials-ab-systems-who-tells-the-team-short",
-  "state": "scheduled",
-  "updated_at": "2026-12-18T14:51:17.640Z",
-  "created_at": "2026-12-18T14:49:23.017Z",
-  "auto": true,
-  "dm_sync": {
-   "state": "live",
-   "id": 12,
-   "media": "next",
-   "at": "2026-12-21T09:53:12.211Z"
-  },
-  "cloud": null,
-  "posted_to": {},
-  "post_tries": {
-   "instagram": 3
-  },
-  "post_errors": {
-   "instagram": "User is performing too many actions"
-  },
-  "post_error": "instagram: User is performing too many actions"
- },
- {
-  "id": "pmxt3tj617sv2",
-  "project": "ab-systems-who-tells-the-team-short",
-  "version": "hook-02",
-  "file": "media/trials/20261218-135315-hook-02.mp4",
-  "cover": "media/trials/20261218-135315-hook-02.jpg",
-  "trial": true,
-  "title": "The sale's closed, who tells the team Short",
-  "at": "2026-12-20T20:00",
-  "platforms": [
-   "instagram"
-  ],
-  "caption": "Most jobs don't go wrong in the sale. They go wrong in the hour after it closes.\n\nDeal's done, sales are buzzing. Then whoever does the work gets a forwarded email with half the details, and ends up ringing the client to ask what's already been said.\n\nThe first week is when a client decides if they picked the right people.\n\nThe fix is one sheet, filled in before day one, so the team isn't starting from a forwarded email.\n\nComment HANDOFF and I'll send you the handover sheet.\n\n#ABSystems #SmallBusiness #BusinessOwner #Sales",
-  "keyword": "HANDOFF",
-  "dm": "Here's the handover sheet. Pick your business type and it gives you the fields your team needs before day one. Who does the handover in your business right now?",
-  "dm_ask": false,
-  "resource": {
-   "title": "Won-job handover sheet",
-   "file": null,
-   "url": "https://hellachat.archie-419.workers.dev/g/handoff",
-   "page": "https://claude.ai/artifact/2e74mEgSi9ffpK7wMPejuR",
-   "published": "2026-12-18T14:51:19.208Z"
-  },
-  "post_from": null,
-  "collaborators": [],
-  "batch": "trials-ab-systems-who-tells-the-team-short",
-  "state": "scheduled",
-  "updated_at": "2026-12-18T14:51:19.208Z",
-  "created_at": "2026-12-18T14:49:23.017Z",
-  "auto": true,
-  "dm_sync": {
-   "state": "draft",
-   "id": 13,
-   "media": null,
-   "at": "2026-12-21T09:53:12.368Z"
-  },
-  "cloud": null,
-  "posted_to": {},
-  "post_tries": {
-   "instagram": 3
-  },
-  "post_errors": {
-   "instagram": "User is performing too many actions"
-  },
-  "post_error": "instagram: User is performing too many actions"
- },
- {
-  "id": "pmxt3tj61thf3",
-  "project": "ab-systems-who-tells-the-team-short",
-  "version": "hook-03",
-  "file": "media/trials/20261218-135315-hook-03.mp4",
-  "cover": "media/trials/20261218-135315-hook-03.jpg",
-  "trial": true,
-  "title": "The sale's closed, who tells the team Short",
-  "at": "2026-12-20T21:00",
-  "platforms": [
-   "instagram"
-  ],
-  "caption": "Most jobs don't go wrong in the sale. They go wrong in the hour after it closes.\n\nDeal's done, sales are buzzing. Then whoever does the work gets a forwarded email with half the details, and ends up ringing the client to ask what's already been said.\n\nThe first week is when a client decides if they picked the right people.\n\nThe fix is one sheet, filled in before day one, so the team isn't starting from a forwarded email.\n\nComment HANDOFF and I'll send you the handover sheet.\n\n#ABSystems #SmallBusiness #BusinessOwner #Sales",
-  "keyword": "HANDOFF",
-  "dm": "Here's the handover sheet. Pick your business type and it gives you the fields your team needs before day one. Who does the handover in your business right now?",
-  "dm_ask": false,
-  "resource": {
-   "title": "Won-job handover sheet",
-   "file": null,
-   "url": "https://hellachat.archie-419.workers.dev/g/handoff",
-   "page": "https://claude.ai/artifact/2e74mEgSi9ffpK7wMPejuR",
-   "published": "2026-12-18T14:51:20.783Z"
-  },
-  "post_from": null,
-  "collaborators": [],
-  "batch": "trials-ab-systems-who-tells-the-team-short",
-  "state": "scheduled",
-  "updated_at": "2026-12-18T14:51:20.783Z",
-  "created_at": "2026-12-18T14:49:23.017Z",
-  "auto": true,
-  "dm_sync": {
-   "state": "draft",
-   "id": 14,
-   "media": null,
-   "at": "2026-12-21T09:53:12.560Z"
-  },
-  "cloud": null,
-  "posted_to": {},
-  "post_tries": {
-   "instagram": 3
-  },
-  "post_errors": {
-   "instagram": "User is performing too many actions"
-  },
-  "post_error": "instagram: User is performing too many actions"
- },
- {
-  "id": "pmxt3tj617tl4",
-  "project": "ab-systems-who-tells-the-team-short",
-  "version": "hook-04",
-  "file": "media/trials/20261218-135315-hook-04.mp4",
-  "cover": "media/trials/20261218-135315-hook-04.jpg",
-  "trial": true,
-  "title": "The sale's closed, who tells the team Short",
-  "at": "2026-12-20T22:00",
-  "platforms": [
-   "instagram"
-  ],
-  "caption": "Most jobs don't go wrong in the sale. They go wrong in the hour after it closes.\n\nDeal's done, sales are buzzing. Then whoever does the work gets a forwarded email with half the details, and ends up ringing the client to ask what's already been said.\n\nThe first week is when a client decides if they picked the right people.\n\nThe fix is one sheet, filled in before day one, so the team isn't starting from a forwarded email.\n\nComment HANDOFF and I'll send you the handover sheet.\n\n#ABSystems #SmallBusiness #BusinessOwner #Sales",
-  "keyword": "HANDOFF",
-  "dm": "Here's the handover sheet. Pick your business type and it gives you the fields your team needs before day one. Who does the handover in your business right now?",
-  "dm_ask": false,
-  "resource": {
-   "title": "Won-job handover sheet",
-   "file": null,
-   "url": "https://hellachat.archie-419.workers.dev/g/handoff",
-   "page": "https://claude.ai/artifact/2e74mEgSi9ffpK7wMPejuR",
-   "published": "2026-12-18T14:51:22.102Z"
-  },
-  "post_from": null,
-  "collaborators": [],
-  "batch": "trials-ab-systems-who-tells-the-team-short",
-  "state": "scheduled",
-  "updated_at": "2026-12-18T14:51:22.102Z",
-  "created_at": "2026-12-18T14:49:23.017Z",
-  "auto": true,
-  "dm_sync": {
-   "state": "draft",
-   "id": 15,
-   "media": null,
-   "at": "2026-12-21T09:53:12.678Z"
-  },
-  "cloud": null,
-  "posted_to": {},
-  "post_tries": {
-   "instagram": 3
-  },
-  "post_errors": {
-   "instagram": "User is performing too many actions"
-  },
-  "post_error": "instagram: User is performing too many actions"
  },
  {
   "id": "pmxt3pfn6mew",
@@ -879,10 +695,10 @@
   "updated_at": "2026-12-18T14:51:23.690Z",
   "drafting": null,
   "dm_sync": {
-   "state": "draft",
-   "id": 16,
-   "media": null,
-   "at": "2026-12-21T09:53:12.796Z"
+   "state": "error",
+   "note": "\"CS · pmxt3tj61frl1\" is already waiting for the next post.",
+   "media": "next",
+   "at": "2026-12-21T11:07:39.348Z"
   },
   "draft_error": null,
   "drafted_at": "2026-12-18T14:46:39.338Z",
@@ -928,7 +744,7 @@
    "state": "draft",
    "id": 17,
    "media": null,
-   "at": "2026-12-21T09:53:12.963Z"
+   "at": "2026-12-21T11:07:39.442Z"
   },
   "cloud": {
    "state": "ready",
@@ -970,7 +786,7 @@
    "state": "draft",
    "id": 18,
    "media": null,
-   "at": "2026-12-21T09:53:13.065Z"
+   "at": "2026-12-21T11:07:39.549Z"
   },
   "cloud": {
    "state": "ready",
@@ -1012,7 +828,7 @@
    "state": "draft",
    "id": 19,
    "media": null,
-   "at": "2026-12-21T09:53:13.191Z"
+   "at": "2026-12-21T11:07:39.657Z"
   },
   "cloud": {
    "state": "ready",
@@ -1054,7 +870,7 @@
    "state": "draft",
    "id": 20,
    "media": null,
-   "at": "2026-12-21T09:53:13.293Z"
+   "at": "2026-12-21T11:07:39.757Z"
   },
   "cloud": {
    "state": "ready",
@@ -1096,7 +912,7 @@
    "state": "draft",
    "id": 21,
    "media": null,
-   "at": "2026-12-21T09:53:13.398Z"
+   "at": "2026-12-21T11:07:39.859Z"
   },
   "draft_error": null,
   "drafted_at": "2026-12-18T13:59:23.449Z",
@@ -1142,7 +958,7 @@
    "state": "draft",
    "id": 22,
    "media": null,
-   "at": "2026-12-21T09:53:13.507Z"
+   "at": "2026-12-21T11:07:39.964Z"
   },
   "cloud": {
    "state": "ready",
@@ -1184,7 +1000,7 @@
    "state": "draft",
    "id": 23,
    "media": null,
-   "at": "2026-12-21T09:53:13.680Z"
+   "at": "2026-12-21T11:07:40.077Z"
   },
   "cloud": {
    "state": "ready",
@@ -1226,7 +1042,7 @@
    "state": "draft",
    "id": 24,
    "media": null,
-   "at": "2026-12-21T09:53:13.809Z"
+   "at": "2026-12-21T11:07:40.186Z"
   },
   "cloud": {
    "state": "ready",
@@ -1268,12 +1084,212 @@
    "state": "draft",
    "id": 25,
    "media": null,
-   "at": "2026-12-21T09:53:13.908Z"
+   "at": "2026-12-21T11:07:40.296Z"
   },
   "cloud": {
    "state": "ready",
    "sig": "fdafd02229687fdf",
    "at": "2026-12-18T18:11:41.436Z"
   }
+ },
+ {
+  "id": "pmxt3tj61frl1",
+  "project": "ab-systems-who-tells-the-team-short",
+  "version": "hook-01",
+  "file": "media/trials/20261218-135315-hook-01.mp4",
+  "cover": "media/trials/20261218-135315-hook-01.jpg",
+  "trial": true,
+  "title": "The sale's closed, who tells the team Short",
+  "at": "2026-12-23T19:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "Most jobs don't go wrong in the sale. They go wrong in the hour after it closes.\n\nDeal's done, sales are buzzing. Then whoever does the work gets a forwarded email with half the details, and ends up ringing the client to ask what's already been said.\n\nThe first week is when a client decides if they picked the right people.\n\nThe fix is one sheet, filled in before day one, so the team isn't starting from a forwarded email.\n\nComment HANDOFF and I'll send you the handover sheet.\n\n#ABSystems #SmallBusiness #BusinessOwner #Sales",
+  "keyword": "HANDOFF",
+  "dm": "Here's the handover sheet. Pick your business type and it gives you the fields your team needs before day one. Who does the handover in your business right now?",
+  "dm_ask": false,
+  "resource": {
+   "title": "Won-job handover sheet",
+   "file": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/handoff",
+   "page": "https://claude.ai/artifact/2e74mEgSi9ffpK7wMPejuR",
+   "published": "2026-12-18T14:51:17.640Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-who-tells-the-team-short",
+  "state": "scheduled",
+  "updated_at": "2026-12-21T11:07:28.398Z",
+  "created_at": "2026-12-18T14:49:23.017Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "live",
+   "id": 12,
+   "media": null,
+   "at": "2026-12-21T11:07:40.398Z"
+  },
+  "cloud": {
+   "state": "ready",
+   "sig": "ae77c44f6f178b2a",
+   "at": "2026-12-21T11:07:29.746Z"
+  },
+  "posted_to": {},
+  "post_tries": {
+   "instagram": 3
+  },
+  "post_errors": {
+   "instagram": "User is performing too many actions"
+  },
+  "post_error": "instagram: User is performing too many actions"
+ },
+ {
+  "id": "pmxt3tj617sv2",
+  "project": "ab-systems-who-tells-the-team-short",
+  "version": "hook-02",
+  "file": "media/trials/20261218-135315-hook-02.mp4",
+  "cover": "media/trials/20261218-135315-hook-02.jpg",
+  "trial": true,
+  "title": "The sale's closed, who tells the team Short",
+  "at": "2026-12-23T20:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "Most jobs don't go wrong in the sale. They go wrong in the hour after it closes.\n\nDeal's done, sales are buzzing. Then whoever does the work gets a forwarded email with half the details, and ends up ringing the client to ask what's already been said.\n\nThe first week is when a client decides if they picked the right people.\n\nThe fix is one sheet, filled in before day one, so the team isn't starting from a forwarded email.\n\nComment HANDOFF and I'll send you the handover sheet.\n\n#ABSystems #SmallBusiness #BusinessOwner #Sales",
+  "keyword": "HANDOFF",
+  "dm": "Here's the handover sheet. Pick your business type and it gives you the fields your team needs before day one. Who does the handover in your business right now?",
+  "dm_ask": false,
+  "resource": {
+   "title": "Won-job handover sheet",
+   "file": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/handoff",
+   "page": "https://claude.ai/artifact/2e74mEgSi9ffpK7wMPejuR",
+   "published": "2026-12-18T14:51:19.208Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-who-tells-the-team-short",
+  "state": "scheduled",
+  "updated_at": "2026-12-21T11:07:28.433Z",
+  "created_at": "2026-12-18T14:49:23.017Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "draft",
+   "id": 13,
+   "media": null,
+   "at": "2026-12-21T11:07:40.532Z"
+  },
+  "cloud": {
+   "state": "ready",
+   "sig": "91eeb917f5f4c546",
+   "at": "2026-12-21T11:07:30.586Z"
+  },
+  "posted_to": {},
+  "post_tries": {
+   "instagram": 3
+  },
+  "post_errors": {
+   "instagram": "User is performing too many actions"
+  },
+  "post_error": "instagram: User is performing too many actions"
+ },
+ {
+  "id": "pmxt3tj61thf3",
+  "project": "ab-systems-who-tells-the-team-short",
+  "version": "hook-03",
+  "file": "media/trials/20261218-135315-hook-03.mp4",
+  "cover": "media/trials/20261218-135315-hook-03.jpg",
+  "trial": true,
+  "title": "The sale's closed, who tells the team Short",
+  "at": "2026-12-23T21:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "Most jobs don't go wrong in the sale. They go wrong in the hour after it closes.\n\nDeal's done, sales are buzzing. Then whoever does the work gets a forwarded email with half the details, and ends up ringing the client to ask what's already been said.\n\nThe first week is when a client decides if they picked the right people.\n\nThe fix is one sheet, filled in before day one, so the team isn't starting from a forwarded email.\n\nComment HANDOFF and I'll send you the handover sheet.\n\n#ABSystems #SmallBusiness #BusinessOwner #Sales",
+  "keyword": "HANDOFF",
+  "dm": "Here's the handover sheet. Pick your business type and it gives you the fields your team needs before day one. Who does the handover in your business right now?",
+  "dm_ask": false,
+  "resource": {
+   "title": "Won-job handover sheet",
+   "file": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/handoff",
+   "page": "https://claude.ai/artifact/2e74mEgSi9ffpK7wMPejuR",
+   "published": "2026-12-18T14:51:20.783Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-who-tells-the-team-short",
+  "state": "scheduled",
+  "updated_at": "2026-12-21T11:07:28.455Z",
+  "created_at": "2026-12-18T14:49:23.017Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "draft",
+   "id": 14,
+   "media": null,
+   "at": "2026-12-21T11:07:40.640Z"
+  },
+  "cloud": {
+   "state": "ready",
+   "sig": "50ccd56f0863373f",
+   "at": "2026-12-21T11:07:31.786Z"
+  },
+  "posted_to": {},
+  "post_tries": {
+   "instagram": 3
+  },
+  "post_errors": {
+   "instagram": "User is performing too many actions"
+  },
+  "post_error": "instagram: User is performing too many actions"
+ },
+ {
+  "id": "pmxt3tj617tl4",
+  "project": "ab-systems-who-tells-the-team-short",
+  "version": "hook-04",
+  "file": "media/trials/20261218-135315-hook-04.mp4",
+  "cover": "media/trials/20261218-135315-hook-04.jpg",
+  "trial": true,
+  "title": "The sale's closed, who tells the team Short",
+  "at": "2026-12-23T22:00",
+  "platforms": [
+   "instagram"
+  ],
+  "caption": "Most jobs don't go wrong in the sale. They go wrong in the hour after it closes.\n\nDeal's done, sales are buzzing. Then whoever does the work gets a forwarded email with half the details, and ends up ringing the client to ask what's already been said.\n\nThe first week is when a client decides if they picked the right people.\n\nThe fix is one sheet, filled in before day one, so the team isn't starting from a forwarded email.\n\nComment HANDOFF and I'll send you the handover sheet.\n\n#ABSystems #SmallBusiness #BusinessOwner #Sales",
+  "keyword": "HANDOFF",
+  "dm": "Here's the handover sheet. Pick your business type and it gives you the fields your team needs before day one. Who does the handover in your business right now?",
+  "dm_ask": false,
+  "resource": {
+   "title": "Won-job handover sheet",
+   "file": null,
+   "url": "https://hellachat.archie-419.workers.dev/g/handoff",
+   "page": "https://claude.ai/artifact/2e74mEgSi9ffpK7wMPejuR",
+   "published": "2026-12-18T14:51:22.102Z"
+  },
+  "post_from": null,
+  "collaborators": [],
+  "batch": "trials-ab-systems-who-tells-the-team-short",
+  "state": "scheduled",
+  "updated_at": "2026-12-21T11:07:28.481Z",
+  "created_at": "2026-12-18T14:49:23.017Z",
+  "auto": true,
+  "dm_sync": {
+   "state": "draft",
+   "id": 15,
+   "media": null,
+   "at": "2026-12-21T11:07:40.748Z"
+  },
+  "cloud": {
+   "state": "ready",
+   "sig": "71c53cead34e2736",
+   "at": "2026-12-21T11:07:32.789Z"
+  },
+  "posted_to": {},
+  "post_tries": {
+   "instagram": 3
+  },
+  "post_errors": {
+   "instagram": "User is performing too many actions"
+  },
+  "post_error": "instagram: User is performing too many actions"
  }
 ]

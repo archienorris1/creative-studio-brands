@@ -33,7 +33,7 @@
   "dm_sync": {
    "state": "needs",
    "note": "Add the public link to the giveaway",
-   "at": "2026-12-21T11:07:38.028Z"
+   "at": "2026-12-22T22:03:13.819Z"
   }
  },
  {
@@ -73,7 +73,7 @@
    "state": "live",
    "id": 1,
    "media": "18032696651871994",
-   "at": "2026-12-21T11:07:38.028Z"
+   "at": "2026-12-22T22:03:13.819Z"
   },
   "posting": null,
   "posted_to": {
@@ -129,7 +129,7 @@
    "state": "live",
    "id": 2,
    "media": "18039770561665556",
-   "at": "2026-12-21T11:07:38.128Z"
+   "at": "2026-12-22T22:03:13.951Z"
   },
   "post_tries": {},
   "post_errors": {},
@@ -185,7 +185,7 @@
    "state": "live",
    "id": 3,
    "media": "18152444524605015",
-   "at": "2026-12-21T11:07:38.303Z"
+   "at": "2026-12-22T22:03:14.130Z"
   },
   "post_tries": {},
   "post_errors": {},
@@ -241,7 +241,7 @@
    "state": "live",
    "id": 4,
    "media": "18167844007499645",
-   "at": "2026-12-21T11:07:38.409Z"
+   "at": "2026-12-22T22:03:14.256Z"
   },
   "post_tries": {},
   "post_errors": {},
@@ -297,7 +297,7 @@
    "state": "live",
    "id": 5,
    "media": "18462950587132350",
-   "at": "2026-12-21T11:07:38.526Z"
+   "at": "2026-12-22T22:03:14.399Z"
   },
   "post_tries": {},
   "post_errors": {},
@@ -354,7 +354,7 @@
    "state": "live",
    "id": 6,
    "media": "18135131770833791",
-   "at": "2026-12-21T11:07:38.653Z"
+   "at": "2026-12-22T22:03:14.522Z"
   },
   "draft_error": null,
   "drafted_at": "2026-12-18T14:00:11.405Z",
@@ -414,7 +414,7 @@
    "state": "live",
    "id": 7,
    "media": "17985051504149448",
-   "at": "2026-12-21T11:07:38.767Z"
+   "at": "2026-12-22T22:03:14.645Z"
   },
   "cloud": {
    "state": "ready",
@@ -470,7 +470,7 @@
    "state": "live",
    "id": 8,
    "media": "17963106357328358",
-   "at": "2026-12-21T11:07:38.874Z"
+   "at": "2026-12-22T22:03:14.747Z"
   },
   "cloud": {
    "state": "ready",
@@ -526,7 +526,7 @@
    "state": "live",
    "id": 9,
    "media": "18123688102785324",
-   "at": "2026-12-21T11:07:38.995Z"
+   "at": "2026-12-22T22:03:14.860Z"
   },
   "cloud": {
    "state": "ready",
@@ -582,7 +582,7 @@
    "state": "live",
    "id": 10,
    "media": "18069708212536463",
-   "at": "2026-12-21T11:07:39.097Z"
+   "at": "2026-12-22T22:03:14.997Z"
   },
   "cloud": {
    "state": "ready",
@@ -638,7 +638,7 @@
    "state": "live",
    "id": 11,
    "media": "18284740060305319",
-   "at": "2026-12-21T11:07:39.215Z"
+   "at": "2026-12-22T22:03:15.125Z"
   },
   "draft_error": null,
   "drafted_at": "2026-12-18T14:04:36.966Z",
@@ -689,16 +689,16 @@
   "post_from": null,
   "collaborators": [],
   "auto": true,
-  "state": "scheduled",
+  "state": "posted",
   "prepared": "done",
   "created_at": "2026-12-18T14:46:11.826Z",
   "updated_at": "2026-12-18T14:51:23.690Z",
   "drafting": null,
   "dm_sync": {
-   "state": "error",
-   "note": "\"CS · pmxt3tj61frl1\" is already waiting for the next post.",
-   "media": "next",
-   "at": "2026-12-21T11:07:39.348Z"
+   "state": "live",
+   "id": 16,
+   "media": "17949581046094793",
+   "at": "2026-12-22T22:03:15.248Z"
   },
   "draft_error": null,
   "drafted_at": "2026-12-18T14:46:39.338Z",
@@ -708,7 +708,21 @@
    "state": "ready",
    "sig": "ddedc4f41d8d4dc1",
    "at": "2026-12-18T14:50:21.949Z"
-  }
+  },
+  "posted_to": {
+   "instagram": {
+    "ig_media_id": "17949581046094793",
+    "ig_url": "https://www.instagram.com/reel/DhOEo-7uU3h/",
+    "at": "2026-12-21T18:01:32.597Z"
+   }
+  },
+  "post_tries": {},
+  "post_errors": {},
+  "post_error": null,
+  "ig_media_id": "17949581046094793",
+  "ig_url": "https://www.instagram.com/reel/DhOEo-7uU3h/",
+  "posted_at": "2026-12-22T17:33:18.837Z",
+  "posted_by": "HellaChat"
  },
  {
   "id": "pmxt3tj66lax1",
@@ -736,21 +750,35 @@
   "post_from": null,
   "collaborators": [],
   "batch": "trials-ab-systems-sales-team-again-short",
-  "state": "scheduled",
+  "state": "posted",
   "updated_at": "2026-12-18T14:51:25.296Z",
   "created_at": "2026-12-18T14:49:23.022Z",
   "auto": true,
   "dm_sync": {
-   "state": "draft",
+   "state": "live",
    "id": 17,
-   "media": null,
-   "at": "2026-12-21T11:07:39.442Z"
+   "media": "18058329107598785",
+   "at": "2026-12-22T22:03:15.353Z"
   },
   "cloud": {
    "state": "ready",
    "sig": "ce7eed726de3bdd4",
    "at": "2026-12-18T14:50:28.032Z"
-  }
+  },
+  "posted_to": {
+   "instagram": {
+    "ig_media_id": "18058329107598785",
+    "ig_url": "https://www.instagram.com/reel/DhOLgqVMD2L/",
+    "at": "2026-12-21T19:02:32.454Z"
+   }
+  },
+  "post_tries": {},
+  "post_errors": {},
+  "post_error": null,
+  "ig_media_id": "18058329107598785",
+  "ig_url": "https://www.instagram.com/reel/DhOLgqVMD2L/",
+  "posted_at": "2026-12-22T17:33:18.840Z",
+  "posted_by": "HellaChat"
  },
  {
   "id": "pmxt3tj66edo2",
@@ -778,21 +806,35 @@
   "post_from": null,
   "collaborators": [],
   "batch": "trials-ab-systems-sales-team-again-short",
-  "state": "scheduled",
+  "state": "posted",
   "updated_at": "2026-12-18T14:51:26.620Z",
   "created_at": "2026-12-18T14:49:23.022Z",
   "auto": true,
   "dm_sync": {
-   "state": "draft",
+   "state": "live",
    "id": 18,
-   "media": null,
-   "at": "2026-12-21T11:07:39.549Z"
+   "media": "18185562397428986",
+   "at": "2026-12-22T22:03:15.483Z"
   },
   "cloud": {
    "state": "ready",
    "sig": "c67cd0c760dc74f0",
    "at": "2026-12-18T14:50:33.958Z"
-  }
+  },
+  "posted_to": {
+   "instagram": {
+    "ig_media_id": "18185562397428986",
+    "ig_url": "https://www.instagram.com/reel/DhOSfMohO_G/",
+    "at": "2026-12-21T20:02:32.559Z"
+   }
+  },
+  "post_tries": {},
+  "post_errors": {},
+  "post_error": null,
+  "ig_media_id": "18185562397428986",
+  "ig_url": "https://www.instagram.com/reel/DhOSfMohO_G/",
+  "posted_at": "2026-12-22T17:33:18.843Z",
+  "posted_by": "HellaChat"
  },
  {
   "id": "pmxt3tj66tuw3",
@@ -820,21 +862,35 @@
   "post_from": null,
   "collaborators": [],
   "batch": "trials-ab-systems-sales-team-again-short",
-  "state": "scheduled",
+  "state": "posted",
   "updated_at": "2026-12-18T14:51:28.323Z",
   "created_at": "2026-12-18T14:49:23.022Z",
   "auto": true,
   "dm_sync": {
-   "state": "draft",
+   "state": "live",
    "id": 19,
-   "media": null,
-   "at": "2026-12-21T11:07:39.657Z"
+   "media": "18131125273905005",
+   "at": "2026-12-22T22:03:15.583Z"
   },
   "cloud": {
    "state": "ready",
    "sig": "f90e0ccabb3c5ea4",
    "at": "2026-12-18T14:50:39.902Z"
-  }
+  },
+  "posted_to": {
+   "instagram": {
+    "ig_media_id": "18131125273905005",
+    "ig_url": "https://www.instagram.com/reel/DhOZPlvAZYZ/",
+    "at": "2026-12-21T21:02:32.569Z"
+   }
+  },
+  "post_tries": {},
+  "post_errors": {},
+  "post_error": null,
+  "ig_media_id": "18131125273905005",
+  "ig_url": "https://www.instagram.com/reel/DhOZPlvAZYZ/",
+  "posted_at": "2026-12-22T17:33:18.844Z",
+  "posted_by": "HellaChat"
  },
  {
   "id": "pmxt3tj66zmr4",
@@ -862,21 +918,35 @@
   "post_from": null,
   "collaborators": [],
   "batch": "trials-ab-systems-sales-team-again-short",
-  "state": "scheduled",
+  "state": "posted",
   "updated_at": "2026-12-18T14:51:29.741Z",
   "created_at": "2026-12-18T14:49:23.022Z",
   "auto": true,
   "dm_sync": {
-   "state": "draft",
+   "state": "live",
    "id": 20,
-   "media": null,
-   "at": "2026-12-21T11:07:39.757Z"
+   "media": "18204959857380768",
+   "at": "2026-12-22T22:03:15.710Z"
   },
   "cloud": {
    "state": "ready",
    "sig": "6e55bcc8cf2eeff1",
    "at": "2026-12-18T14:50:45.653Z"
-  }
+  },
+  "posted_to": {
+   "instagram": {
+    "ig_media_id": "18204959857380768",
+    "ig_url": "https://www.instagram.com/reel/DhOgG95R8Cb/",
+    "at": "2026-12-21T22:01:32.341Z"
+   }
+  },
+  "post_tries": {},
+  "post_errors": {},
+  "post_error": null,
+  "ig_media_id": "18204959857380768",
+  "ig_url": "https://www.instagram.com/reel/DhOgG95R8Cb/",
+  "posted_at": "2026-12-22T17:33:18.845Z",
+  "posted_by": "HellaChat"
  },
  {
   "id": "pmxt20ld1cq5",
@@ -903,16 +973,16 @@
   "post_from": null,
   "collaborators": [],
   "auto": true,
-  "state": "scheduled",
+  "state": "posted",
   "prepared": "done",
   "created_at": "2026-12-18T13:58:53.221Z",
   "updated_at": "2026-12-18T18:11:40.240Z",
   "drafting": null,
   "dm_sync": {
-   "state": "draft",
+   "state": "live",
    "id": 21,
-   "media": null,
-   "at": "2026-12-21T11:07:39.859Z"
+   "media": "17948215944379287",
+   "at": "2026-12-22T22:03:15.845Z"
   },
   "draft_error": null,
   "drafted_at": "2026-12-18T13:59:23.449Z",
@@ -922,7 +992,21 @@
    "state": "ready",
    "sig": "bcb33fa03945b9e9",
    "at": "2026-12-18T18:11:40.739Z"
-  }
+  },
+  "posted_to": {
+   "instagram": {
+    "ig_media_id": "17948215944379287",
+    "ig_url": "https://www.instagram.com/reel/DhQpby0hbxp/",
+    "at": "2026-12-22T18:01:32.510Z"
+   }
+  },
+  "post_tries": {},
+  "post_errors": {},
+  "post_error": null,
+  "ig_media_id": "17948215944379287",
+  "ig_url": "https://www.instagram.com/reel/DhQpby0hbxp/",
+  "posted_at": "2026-12-22T18:02:13.291Z",
+  "posted_by": "HellaChat"
  },
  {
   "id": "pmxt3tj6iti01",
@@ -950,21 +1034,35 @@
   "post_from": null,
   "collaborators": [],
   "batch": "trials-ab-systems-2026-wrapped-short",
-  "state": "scheduled",
+  "state": "posted",
   "updated_at": "2026-12-18T18:11:40.245Z",
   "created_at": "2026-12-18T14:49:23.034Z",
   "auto": true,
   "dm_sync": {
-   "state": "draft",
+   "state": "live",
    "id": 22,
-   "media": null,
-   "at": "2026-12-21T11:07:39.964Z"
+   "media": "18153397081598253",
+   "at": "2026-12-22T22:03:15.943Z"
   },
   "cloud": {
    "state": "ready",
    "sig": "9592ac27431efa5a",
    "at": "2026-12-18T18:11:40.885Z"
-  }
+  },
+  "posted_to": {
+   "instagram": {
+    "ig_media_id": "18153397081598253",
+    "ig_url": "https://www.instagram.com/reel/DhQwXkbh1Pe/",
+    "at": "2026-12-22T19:02:32.480Z"
+   }
+  },
+  "post_tries": {},
+  "post_errors": {},
+  "post_error": null,
+  "ig_media_id": "18153397081598253",
+  "ig_url": "https://www.instagram.com/reel/DhQwXkbh1Pe/",
+  "posted_at": "2026-12-22T19:03:13.378Z",
+  "posted_by": "HellaChat"
  },
  {
   "id": "pmxt3tj6izt02",
@@ -992,21 +1090,35 @@
   "post_from": null,
   "collaborators": [],
   "batch": "trials-ab-systems-2026-wrapped-short",
-  "state": "scheduled",
+  "state": "posted",
   "updated_at": "2026-12-18T18:11:40.247Z",
   "created_at": "2026-12-18T14:49:23.034Z",
   "auto": true,
   "dm_sync": {
-   "state": "draft",
+   "state": "live",
    "id": 23,
-   "media": null,
-   "at": "2026-12-21T11:07:40.077Z"
+   "media": "18122559401006383",
+   "at": "2026-12-22T22:03:16.069Z"
   },
   "cloud": {
    "state": "ready",
    "sig": "0fc9e3ebb28a7185",
    "at": "2026-12-18T18:11:41.078Z"
-  }
+  },
+  "posted_to": {
+   "instagram": {
+    "ig_media_id": "18122559401006383",
+    "ig_url": "https://www.instagram.com/reel/DhQ3K5gveln/",
+    "at": "2026-12-22T20:01:32.708Z"
+   }
+  },
+  "post_tries": {},
+  "post_errors": {},
+  "post_error": null,
+  "ig_media_id": "18122559401006383",
+  "ig_url": "https://www.instagram.com/reel/DhQ3K5gveln/",
+  "posted_at": "2026-12-22T20:02:13.613Z",
+  "posted_by": "HellaChat"
  },
  {
   "id": "pmxt3tj6ig703",
@@ -1034,21 +1146,35 @@
   "post_from": null,
   "collaborators": [],
   "batch": "trials-ab-systems-2026-wrapped-short",
-  "state": "scheduled",
+  "state": "posted",
   "updated_at": "2026-12-18T18:11:40.249Z",
   "created_at": "2026-12-18T14:49:23.034Z",
   "auto": true,
   "dm_sync": {
-   "state": "draft",
+   "state": "live",
    "id": 24,
-   "media": null,
-   "at": "2026-12-21T11:07:40.186Z"
+   "media": "17999455662077137",
+   "at": "2026-12-22T22:03:16.171Z"
   },
   "cloud": {
    "state": "ready",
    "sig": "91c09c4d4bbf7a52",
    "at": "2026-12-18T18:11:41.295Z"
-  }
+  },
+  "posted_to": {
+   "instagram": {
+    "ig_media_id": "17999455662077137",
+    "ig_url": "https://www.instagram.com/reel/DhQ-Cbjq9Nd/",
+    "at": "2026-12-22T21:01:32.506Z"
+   }
+  },
+  "post_tries": {},
+  "post_errors": {},
+  "post_error": null,
+  "ig_media_id": "17999455662077137",
+  "ig_url": "https://www.instagram.com/reel/DhQ-Cbjq9Nd/",
+  "posted_at": "2026-12-22T21:02:13.524Z",
+  "posted_by": "HellaChat"
  },
  {
   "id": "pmxt3tj6icbg4",
@@ -1076,21 +1202,35 @@
   "post_from": null,
   "collaborators": [],
   "batch": "trials-ab-systems-2026-wrapped-short",
-  "state": "scheduled",
+  "state": "posted",
   "updated_at": "2026-12-18T18:11:40.251Z",
   "created_at": "2026-12-18T14:49:23.034Z",
   "auto": true,
   "dm_sync": {
-   "state": "draft",
+   "state": "live",
    "id": 25,
-   "media": null,
-   "at": "2026-12-21T11:07:40.296Z"
+   "media": "18115910813185491",
+   "at": "2026-12-22T22:03:16.271Z"
   },
   "cloud": {
    "state": "ready",
    "sig": "fdafd02229687fdf",
    "at": "2026-12-18T18:11:41.436Z"
-  }
+  },
+  "posted_to": {
+   "instagram": {
+    "ig_media_id": "18115910813185491",
+    "ig_url": "https://www.instagram.com/reel/DhRE5elF8FI/",
+    "at": "2026-12-22T22:02:32.388Z"
+   }
+  },
+  "post_tries": {},
+  "post_errors": {},
+  "post_error": null,
+  "ig_media_id": "18115910813185491",
+  "ig_url": "https://www.instagram.com/reel/DhRE5elF8FI/",
+  "posted_at": "2026-12-22T22:03:13.813Z",
+  "posted_by": "HellaChat"
  },
  {
   "id": "pmxt3tj61frl1",
@@ -1125,8 +1265,8 @@
   "dm_sync": {
    "state": "live",
    "id": 12,
-   "media": null,
-   "at": "2026-12-21T11:07:40.398Z"
+   "media": "next",
+   "at": "2026-12-22T22:03:16.408Z"
   },
   "cloud": {
    "state": "ready",
@@ -1172,7 +1312,7 @@
    "state": "draft",
    "id": 13,
    "media": null,
-   "at": "2026-12-21T11:07:40.532Z"
+   "at": "2026-12-22T22:03:16.571Z"
   },
   "cloud": {
    "state": "ready",
@@ -1218,7 +1358,7 @@
    "state": "draft",
    "id": 14,
    "media": null,
-   "at": "2026-12-21T11:07:40.640Z"
+   "at": "2026-12-22T22:03:16.690Z"
   },
   "cloud": {
    "state": "ready",
@@ -1264,7 +1404,7 @@
    "state": "draft",
    "id": 15,
    "media": null,
-   "at": "2026-12-21T11:07:40.748Z"
+   "at": "2026-12-22T22:03:16.839Z"
   },
   "cloud": {
    "state": "ready",

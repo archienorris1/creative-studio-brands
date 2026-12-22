@@ -58,6 +58,26 @@
       "n": "UF11", "topic": "friday-teardown", "day": "fri",
       "rule": "Ad full screen, freeze frames marked up with circles, arrows and timestamps, plus a stat card (\"ran 197 days\").",
       "check": "Ad full frame >= 50% of runtime; >= 2 freeze frames each with at least one circle or arrow and a timestamp label; 1 stat card whose number has a source link (Ad Library / Foreplay)."
+    },
+    {
+      "n": "UF12", "topic": "face-hook", "day": "all",
+      "rule": "One hook in every round of three opens on Archie, eyes on the lens, with the ad on the top half or the product in his hand from frame 1. The other two open on the ad or result (Archie, 22 Dec 2026, after Jack's notes: one hook in three, not most reels). On that hook, the ad or product in shot with him meets UF1.",
+      "check": "Frame at 0.0 s of each hook version: exactly one shows Archie's face, with the ad or product visible in the same frame. FAIL if none does."
+    },
+    {
+      "n": "UF13", "topic": "first-shot-matches", "day": "all",
+      "rule": "The first picture is the exact thing the hook names (belt = the belt, never the hot water bottle from another part of the ad) (Jack, 22 Dec 2026).",
+      "check": "Write down the noun in line 1 and the object in the frames at 0.0, 0.5 and 1.0 s of every hook version. FAIL if they differ."
+    },
+    {
+      "n": "UF14", "topic": "split-screen", "day": "all",
+      "rule": "When Archie explains, use the split: ad, screen or diagram on the top half, Archie on the bottom half, captions on the seam. Full screen when the text or diagram needs room and for any ad he names (UF3). Upper Floor's kit only (Jack, 22 Dec 2026, on trial).",
+      "check": "Split beats use kind \"split\" in tools/uf_short.py; stills show his whole face clear of the captions and nothing cropped that has to be read."
+    },
+    {
+      "n": "UF15", "topic": "diagram-builds", "day": "all",
+      "rule": "Diagrams build as he talks: each part lands on its word and each connector draws as he makes the link. Never open on the finished diagram. Plain kit lines, no decorative arrows (Jack, 22 Dec 2026).",
+      "check": "Each part's start is within 0.15 s of its word in words.json, and the first frame of the diagram beat shows at most one part."
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
- "at": "2026-12-30T10:46:35+00:00",
+ "at": "2026-12-31T11:12:42+00:00",
  "median_views": {
   "instagram": 0,
   "youtube": 0
  },
  "posts": [],
  "errors": {
-  "instagram": "<urlopen error [Errno 54] Connection reset by peer>"
+  "instagram": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
  }
 }
